@@ -57,6 +57,15 @@ def main():
     cats = json.load(open(region_dir / "categories.json", encoding="utf-8"))
     cat_slugs = {s for c in cats for s in c["slugs"]}
 
+    # 解剖資料庫已裁決「不對應任何構造」的測試（coverage_decisions.json 的 <region>.no_structure）：
+    # TSV 裡這些列的構造編號是空的，略過、不產生解剖列；沒有裁決的空列照樣算錯（2026-10-25 膝部加入時新增）
+    dec_path = ANATOMY_REPO / "coverage_decisions.json"
+    decided = set()
+    if dec_path.exists():
+        dec = json.load(open(dec_path, encoding="utf-8"))
+        reg = dec.get(args.region)
+        decided = set(reg.get("no_structure", [])) if isinstance(reg, dict) else set()
+    skipped = []
     tests, used, problems = {}, set(), []
     with open(coverage, encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
@@ -71,7 +80,10 @@ def main():
         if slug not in cat_slugs:
             problems.append(f"slug 不在 {args.region}/categories.json 裡：{slug}")
         if not ids:
-            problems.append(f"{slug} 沒有任何構造編號")
+            if slug in decided:
+                skipped.append(slug)
+                continue
+            problems.append(f"{slug} 沒有任何構造編號（也不在 coverage_decisions.json 的 {args.region}.no_structure 裡）")
         for sid in ids:
             if sid not in all_structs:
                 problems.append(f"{slug} 的構造編號不在 structures.json 裡：{sid}")
@@ -89,7 +101,9 @@ def main():
     dst.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     n_pairs = sum(len(v) for v in tests.values())
     print(f"寫入 {dst.relative_to(BASE.parent)}：{len(tests)} 個 slug、{len(out['structures'])} 個構造、{n_pairs} 組 (slug, 構造) 配對")
-    missing = sorted(cat_slugs - set(tests))
+    if skipped:
+        print(f"略過 {len(skipped)} 個已裁決不對應構造的 slug（不顯示解剖列）：{skipped}")
+    missing = sorted(cat_slugs - set(tests) - set(skipped))
     if missing:
         print(f"提醒：{args.region} 有 {len(missing)} 個 slug 沒有對照（這些卡片不會顯示解剖列）：{missing}")
     unused = sorted(set(all_structs) - used)

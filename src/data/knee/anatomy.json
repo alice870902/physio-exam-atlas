@@ -1,0 +1,370 @@
+{
+ "base_url": "https://anatomy-atlas.alice870902.workers.dev/#s-",
+ "structures": {
+  "anterior-cruciate-ligament": {
+   "zh": "前十字韌帶",
+   "en": "Anterior cruciate ligament"
+  },
+  "anterolateral-ligament": {
+   "zh": "前外側韌帶",
+   "en": "Anterolateral ligament"
+  },
+  "biceps-femoris": {
+   "zh": "股二頭肌（長頭、短頭）",
+   "en": "Biceps femoris (long and short heads)"
+  },
+  "distal-femur": {
+   "zh": "股骨遠端（股骨髁、滑車、上髁、內收肌結節）",
+   "en": "Distal femur (condyles, trochlea, epicondyles, adductor tubercle)"
+  },
+  "fibular-head": {
+   "zh": "腓骨頭（腓骨近端）",
+   "en": "Fibular head (proximal fibula)"
+  },
+  "gastrocnemius": {
+   "zh": "腓腸肌（內、外側頭）",
+   "en": "Gastrocnemius (medial and lateral heads)"
+  },
+  "infrapatellar-fat-pad": {
+   "zh": "髕下脂肪墊（Hoffa 脂肪墊）",
+   "en": "Infrapatellar fat pad (Hoffa's fat pad)"
+  },
+  "lateral-collateral-ligament": {
+   "zh": "外側副韌帶（腓側副韌帶）",
+   "en": "Lateral (fibular) collateral ligament"
+  },
+  "lateral-meniscus": {
+   "zh": "外側半月板",
+   "en": "Lateral meniscus"
+  },
+  "medial-collateral-ligament": {
+   "zh": "內側副韌帶（淺層、深層、後斜韌帶）",
+   "en": "Medial collateral ligament (superficial, deep, posterior oblique ligament)"
+  },
+  "medial-meniscus": {
+   "zh": "內側半月板",
+   "en": "Medial meniscus"
+  },
+  "mpfl-retinaculum": {
+   "zh": "內側髕股韌帶與髕骨支持帶",
+   "en": "Medial patellofemoral ligament and patellar retinacula"
+  },
+  "patella": {
+   "zh": "髕骨",
+   "en": "Patella"
+  },
+  "patellar-tendon": {
+   "zh": "髕骨肌腱（髕韌帶）",
+   "en": "Patellar tendon (patellar ligament)"
+  },
+  "patellofemoral-joint": {
+   "zh": "髕股關節（含股骨滑車軟骨）",
+   "en": "Patellofemoral joint (incl. femoral trochlear cartilage)"
+  },
+  "pes-anserinus": {
+   "zh": "鵝足（縫匠肌、股薄肌、半腱肌與鵝足滑囊）",
+   "en": "Pes anserinus (sartorius, gracilis, semitendinosus and pes anserine bursa)"
+  },
+  "popliteus": {
+   "zh": "膕肌",
+   "en": "Popliteus"
+  },
+  "posterior-cruciate-ligament": {
+   "zh": "後十字韌帶",
+   "en": "Posterior cruciate ligament"
+  },
+  "posterolateral-corner": {
+   "zh": "後外側角（膕腓韌帶、弓狀韌帶）",
+   "en": "Posterolateral corner (popliteofibular ligament, arcuate ligament)"
+  },
+  "proximal-tibia": {
+   "zh": "脛骨近端（脛骨平台、脛骨粗隆、Gerdy 結節）",
+   "en": "Proximal tibia (tibial plateau, tibial tuberosity, Gerdy's tubercle)"
+  },
+  "proximal-tibiofibular-joint": {
+   "zh": "近端脛腓關節",
+   "en": "Proximal tibiofibular joint"
+  },
+  "quadriceps-femoris": {
+   "zh": "股四頭肌（股直肌、股外側肌、股內側肌、股中間肌）",
+   "en": "Quadriceps femoris (rectus femoris, vastus lateralis, medialis, intermedius)"
+  },
+  "semimembranosus": {
+   "zh": "半膜肌",
+   "en": "Semimembranosus"
+  },
+  "suprapatellar-recess": {
+   "zh": "髕上隱窩（髕上囊）",
+   "en": "Suprapatellar recess (suprapatellar bursa)"
+  },
+  "tfl-iliotibial-band": {
+   "zh": "闊筋膜張肌與髂脛束",
+   "en": "Tensor fasciae latae and iliotibial band"
+  },
+  "tibiofemoral-joint": {
+   "zh": "脛股關節（含關節囊）",
+   "en": "Tibiofemoral joint (capsule)"
+  }
+ },
+ "tests": {
+  "knee-active-range-of-motion": [
+   "distal-femur",
+   "patella",
+   "tibiofemoral-joint"
+  ],
+  "knee-passive-range-of-motion": [
+   "patellofemoral-joint",
+   "tibiofemoral-joint"
+  ],
+  "knee-resisted-isometric-testing": [
+   "biceps-femoris",
+   "gastrocnemius",
+   "proximal-tibiofibular-joint",
+   "semimembranosus"
+  ],
+  "myotomes-lower-limb": [
+   "gastrocnemius"
+  ],
+  "knee-pain-differential-diagnosis-itbs-pfps-jumpers-knee": [
+   "distal-femur",
+   "lateral-meniscus",
+   "medial-meniscus",
+   "patellar-tendon",
+   "patellofemoral-joint",
+   "tfl-iliotibial-band"
+  ],
+  "radiographic-knee-oa": [
+   "tibiofemoral-joint"
+  ],
+  "ottawa-knee-rules": [
+   "fibular-head",
+   "patella"
+  ],
+  "brush-test": [
+   "suprapatellar-recess",
+   "tibiofemoral-joint"
+  ],
+  "patellar-tap-test": [
+   "patella",
+   "suprapatellar-recess",
+   "tibiofemoral-joint"
+  ],
+  "bounce-home-test": [
+   "lateral-meniscus",
+   "medial-meniscus",
+   "suprapatellar-recess",
+   "tibiofemoral-joint"
+  ],
+  "lachman-test": [
+   "anterior-cruciate-ligament",
+   "posterior-cruciate-ligament"
+  ],
+  "anterior-drawer-test": [
+   "anterior-cruciate-ligament",
+   "posterior-cruciate-ligament"
+  ],
+  "lateral-pivot-shift-test": [
+   "anterior-cruciate-ligament",
+   "anterolateral-ligament",
+   "tfl-iliotibial-band"
+  ],
+  "lever-sign": [
+   "anterior-cruciate-ligament",
+   "distal-femur",
+   "proximal-tibia"
+  ],
+  "jerk-test-knee": [
+   "anterior-cruciate-ligament",
+   "anterolateral-ligament",
+   "proximal-tibia"
+  ],
+  "losee-test": [
+   "anterior-cruciate-ligament",
+   "fibular-head",
+   "proximal-tibia"
+  ],
+  "martens-test": [
+   "anterior-cruciate-ligament",
+   "proximal-tibia"
+  ],
+  "dejour-test": [
+   "anterior-cruciate-ligament",
+   "medial-collateral-ligament",
+   "proximal-tibia"
+  ],
+  "jolt-test": [
+   "anterior-cruciate-ligament",
+   "fibular-head",
+   "proximal-tibia"
+  ],
+  "slocum-test": [
+   "anterior-cruciate-ligament",
+   "anterolateral-ligament"
+  ],
+  "cross-over-test": [
+   "anterior-cruciate-ligament",
+   "anterolateral-ligament"
+  ],
+  "giving-way-test": [
+   "anterior-cruciate-ligament",
+   "anterolateral-ligament"
+  ],
+  "lemaire-jolt-test": [
+   "anterior-cruciate-ligament",
+   "biceps-femoris",
+   "fibular-head"
+  ],
+  "posterior-drawer-test": [
+   "posterior-cruciate-ligament"
+  ],
+  "posterior-sag-sign": [
+   "posterior-cruciate-ligament",
+   "proximal-tibia"
+  ],
+  "quadriceps-active-test": [
+   "posterior-cruciate-ligament",
+   "quadriceps-femoris"
+  ],
+  "reverse-lachman-test": [
+   "posterior-cruciate-ligament",
+   "posterolateral-corner"
+  ],
+  "dial-test": [
+   "anterior-cruciate-ligament",
+   "lateral-collateral-ligament",
+   "popliteus",
+   "posterior-cruciate-ligament",
+   "posterolateral-corner"
+  ],
+  "reverse-pivot-shift-test": [
+   "lateral-collateral-ligament",
+   "popliteus",
+   "posterolateral-corner",
+   "proximal-tibia",
+   "tfl-iliotibial-band"
+  ],
+  "frog-leg-test": [
+   "anterior-cruciate-ligament",
+   "lateral-collateral-ligament",
+   "posterolateral-corner",
+   "tibiofemoral-joint"
+  ],
+  "valgus-stress-test": [
+   "medial-collateral-ligament",
+   "tibiofemoral-joint"
+  ],
+  "varus-stress-test": [
+   "lateral-collateral-ligament",
+   "tibiofemoral-joint"
+  ],
+  "mcl-cluster": [
+   "medial-collateral-ligament"
+  ],
+  "mcmurray-test": [
+   "lateral-meniscus",
+   "medial-meniscus"
+  ],
+  "thessaly-test": [
+   "lateral-meniscus",
+   "medial-meniscus"
+  ],
+  "apleys-test": [
+   "lateral-meniscus",
+   "medial-meniscus",
+   "tibiofemoral-joint"
+  ],
+  "eges-test": [
+   "lateral-meniscus",
+   "medial-meniscus"
+  ],
+  "joint-line-tenderness": [
+   "lateral-meniscus",
+   "medial-meniscus",
+   "tibiofemoral-joint"
+  ],
+  "duck-walk-test": [
+   "lateral-meniscus",
+   "medial-meniscus"
+  ],
+  "finochietto-test": [
+   "lateral-meniscus",
+   "medial-meniscus"
+  ],
+  "patellofemoral-pain-diagnosis": [
+   "distal-femur",
+   "patellofemoral-joint",
+   "quadriceps-femoris"
+  ],
+  "patellofemoral-pain-cluster": [
+   "patellofemoral-joint"
+  ],
+  "clarkes-sign": [
+   "patellofemoral-joint"
+  ],
+  "decline-step-down-test": [
+   "patellofemoral-joint",
+   "quadriceps-femoris"
+  ],
+  "patellar-apprehension-test": [
+   "mpfl-retinaculum",
+   "patella",
+   "patellofemoral-joint"
+  ],
+  "moving-patellar-apprehension-test": [
+   "distal-femur",
+   "mpfl-retinaculum",
+   "patella",
+   "patellofemoral-joint"
+  ],
+  "hoffas-test": [
+   "infrapatellar-fat-pad",
+   "patella",
+   "proximal-tibia"
+  ],
+  "patellar-tendon-palpation": [
+   "patella",
+   "patellar-tendon"
+  ],
+  "royal-london-hospital-test-knee": [
+   "patellar-tendon"
+  ],
+  "nobles-test": [
+   "distal-femur",
+   "tfl-iliotibial-band"
+  ],
+  "rennes-test": [
+   "distal-femur",
+   "tfl-iliotibial-band"
+  ],
+  "hop-test-cluster": [
+   "anterior-cruciate-ligament"
+  ],
+  "drop-jump-test": [
+   "anterior-cruciate-ligament",
+   "patella"
+  ],
+  "acl-rehab": [
+   "anterior-cruciate-ligament",
+   "patellar-tendon",
+   "patellofemoral-joint",
+   "quadriceps-femoris"
+  ],
+  "itb-syndrome-rehab": [
+   "tfl-iliotibial-band"
+  ],
+  "best-hamstring-exercises": [
+   "biceps-femoris",
+   "pes-anserinus",
+   "semimembranosus"
+  ],
+  "nordic-hamstring-curl-variations": [
+   "biceps-femoris",
+   "pes-anserinus"
+  ],
+  "askling-protocol": [
+   "biceps-femoris",
+   "pes-anserinus",
+   "semimembranosus"
+  ]
+ }
+}
