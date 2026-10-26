@@ -1,0 +1,382 @@
+{
+ "base_url": "https://anatomy-atlas.alice870902.workers.dev/#s-",
+ "structures": {
+  "acetabular-labrum": {
+   "zh": "髖臼盂唇",
+   "en": "Acetabular labrum"
+  },
+  "deep-external-rotators": {
+   "zh": "深層外旋肌（上下孖肌、閉孔內外肌、股方肌）",
+   "en": "Deep external rotators (gemelli, obturator internus and externus, quadratus femoris)"
+  },
+  "deep-gluteal-space": {
+   "zh": "深臀空間（臀下空間）",
+   "en": "Deep gluteal (subgluteal) space"
+  },
+  "gluteus-maximus": {
+   "zh": "臀大肌",
+   "en": "Gluteus maximus"
+  },
+  "gluteus-medius": {
+   "zh": "臀中肌",
+   "en": "Gluteus medius"
+  },
+  "gluteus-minimus": {
+   "zh": "臀小肌",
+   "en": "Gluteus minimus"
+  },
+  "greater-trochanteric-bursae": {
+   "zh": "大轉子周圍滑囊（臀大肌下、臀中肌下、臀小肌下滑囊）",
+   "en": "Greater trochanteric bursae (subgluteus maximus, medius, minimus)"
+  },
+  "hip-adductors": {
+   "zh": "內收肌群（長收肌、短收肌、大收肌、恥骨肌）",
+   "en": "Hip adductors (adductor longus, brevis, magnus, pectineus)"
+  },
+  "hip-bone": {
+   "zh": "髖骨（髂骨、坐骨、恥骨；含 ASIS、AIIS、PSIS、坐骨結節）",
+   "en": "Hip bone (ilium, ischium, pubis)"
+  },
+  "hip-joint": {
+   "zh": "髖關節（含關節囊與前滑膜隱窩）",
+   "en": "Hip joint (incl. capsule and anterior synovial recess)"
+  },
+  "iliopsoas": {
+   "zh": "髂腰肌（腰大肌、髂肌；含肌腱與髂腰肌滑囊）",
+   "en": "Iliopsoas (psoas major, iliacus; incl. tendon and iliopsoas bursa)"
+  },
+  "inguinal-ligament": {
+   "zh": "腹股溝韌帶（含腹股溝管）",
+   "en": "Inguinal ligament (incl. inguinal canal)"
+  },
+  "ischiofemoral-space": {
+   "zh": "坐骨股骨間隙（含股方肌間隙）",
+   "en": "Ischiofemoral space (incl. quadratus femoris space)"
+  },
+  "ligamentum-teres": {
+   "zh": "圓韌帶（股骨頭韌帶）",
+   "en": "Ligamentum teres (ligament of the head of the femur)"
+  },
+  "pes-anserinus": {
+   "zh": "鵝足（縫匠肌、股薄肌、半腱肌與鵝足滑囊）",
+   "en": "Pes anserinus (sartorius, gracilis, semitendinosus and pes anserine bursa)"
+  },
+  "piriformis": {
+   "zh": "梨狀肌",
+   "en": "Piriformis"
+  },
+  "proximal-femur": {
+   "zh": "股骨近端（股骨頭、股骨頸、大轉子、小轉子）",
+   "en": "Proximal femur (head, neck, greater and lesser trochanters)"
+  },
+  "proximal-hamstring-tendons": {
+   "zh": "腿後肌近端肌腱（坐骨結節）",
+   "en": "Proximal hamstring tendons (ischial tuberosity)"
+  },
+  "pubic-symphysis": {
+   "zh": "恥骨聯合",
+   "en": "Pubic symphysis"
+  },
+  "quadriceps-femoris": {
+   "zh": "股四頭肌（股直肌、股外側肌、股內側肌、股中間肌）",
+   "en": "Quadriceps femoris (rectus femoris, vastus lateralis, medialis, intermedius)"
+  },
+  "rectus-abdominis-distal": {
+   "zh": "腹直肌（遠端與恥骨附著）",
+   "en": "Rectus abdominis (distal, pubic insertion)"
+  },
+  "sacroiliac-joint": {
+   "zh": "薦髂關節",
+   "en": "Sacroiliac joint"
+  },
+  "sacrum-coccyx": {
+   "zh": "薦骨與尾骨（含薦骨裂孔）",
+   "en": "Sacrum and coccyx (incl. sacral hiatus)"
+  },
+  "sciatic-nerve": {
+   "zh": "坐骨神經",
+   "en": "Sciatic nerve"
+  },
+  "tfl-iliotibial-band": {
+   "zh": "闊筋膜張肌與髂脛束",
+   "en": "Tensor fasciae latae and iliotibial band"
+  }
+ },
+ "tests": {
+  "hip-active-range-of-motion": [
+   "hip-joint"
+  ],
+  "hip-passive-range-of-motion": [
+   "hip-bone",
+   "hip-joint"
+  ],
+  "hip-resisted-isometric-testing": [
+   "gluteus-maximus",
+   "proximal-hamstring-tendons",
+   "quadriceps-femoris"
+  ],
+  "single-leg-stance-assessment": [
+   "gluteus-maximus"
+  ],
+  "hip-osteoarthritis-diagnosis": [
+   "hip-joint"
+  ],
+  "groin-pain-classification": [
+   "hip-adductors",
+   "hip-joint",
+   "iliopsoas",
+   "inguinal-ligament",
+   "pubic-symphysis"
+  ],
+  "faddir-test": [
+   "acetabular-labrum",
+   "hip-joint",
+   "proximal-femur"
+  ],
+  "patricks-test": [
+   "hip-joint",
+   "sacroiliac-joint"
+  ],
+  "external-rotation-stinchfield-test": [
+   "hip-adductors",
+   "hip-bone",
+   "rectus-abdominis-distal"
+  ],
+  "anterior-labral-tear-test": [
+   "acetabular-labrum",
+   "hip-joint",
+   "iliopsoas"
+  ],
+  "posterior-labral-tear-test": [
+   "acetabular-labrum",
+   "hip-joint"
+  ],
+  "hip-prone-instability-test": [
+   "acetabular-labrum",
+   "hip-joint",
+   "ligamentum-teres"
+  ],
+  "thomas-test": [
+   "iliopsoas",
+   "tfl-iliotibial-band"
+  ],
+  "obers-test": [
+   "gluteus-medius",
+   "gluteus-minimus",
+   "hip-joint",
+   "tfl-iliotibial-band"
+  ],
+  "elys-test": [
+   "hip-bone",
+   "quadriceps-femoris"
+  ],
+  "90-90-straight-leg-raise-test": [
+   "proximal-hamstring-tendons"
+  ],
+  "tripod-sign": [
+   "proximal-hamstring-tendons"
+  ],
+  "phelps-test": [
+   "hip-adductors",
+   "pes-anserinus"
+  ],
+  "trendelenburg-sign": [
+   "gluteus-medius",
+   "gluteus-minimus",
+   "hip-bone"
+  ],
+  "single-leg-stance-test": [
+   "gluteus-medius",
+   "gluteus-minimus",
+   "proximal-femur"
+  ],
+  "piriformis-test": [
+   "deep-external-rotators",
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "active-piriformis-test": [
+   "deep-gluteal-space",
+   "piriformis",
+   "proximal-femur",
+   "sacrum-coccyx",
+   "sciatic-nerve"
+  ],
+  "seated-piriformis-stretch-test": [
+   "deep-external-rotators",
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "fair-test": [
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "freiberg-sign": [
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "pace-maneuver": [
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "beatty-maneuver": [
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "cluster-of-laslett": [
+   "sacroiliac-joint"
+  ],
+  "thigh-thrust-test": [
+   "sacroiliac-joint"
+  ],
+  "distraction-test": [
+   "sacroiliac-joint"
+  ],
+  "sacroiliac-compression-test": [
+   "hip-bone",
+   "sacroiliac-joint"
+  ],
+  "sacral-thrust-test": [
+   "sacroiliac-joint",
+   "sacrum-coccyx"
+  ],
+  "gaenslens-test": [
+   "sacroiliac-joint"
+  ],
+  "yeoman-test": [
+   "sacroiliac-joint"
+  ],
+  "gillet-test": [
+   "hip-bone",
+   "sacroiliac-joint",
+   "sacrum-coccyx"
+  ],
+  "sacroiliac-joint-play": [
+   "sacroiliac-joint",
+   "sacrum-coccyx"
+  ],
+  "sacroiliac-joint-nutation": [
+   "sacroiliac-joint",
+   "sacrum-coccyx"
+  ],
+  "sacroiliac-joint-counternutation": [
+   "sacroiliac-joint",
+   "sacrum-coccyx"
+  ],
+  "top-5-gluteus-maximus-exercises": [
+   "gluteus-maximus"
+  ],
+  "top-5-glutes-medius-exercises": [
+   "gluteus-medius",
+   "hip-bone"
+  ],
+  "copenhagen-adduction-exercise": [
+   "hip-adductors"
+  ],
+  "sacroiliac-joint-pain-exercises": [
+   "hip-bone",
+   "iliopsoas",
+   "proximal-hamstring-tendons",
+   "quadriceps-femoris",
+   "sacroiliac-joint"
+  ],
+  "weber-barstow-maneuver": [
+   "hip-bone"
+  ],
+  "cluster-of-sutlive": [
+   "hip-joint"
+  ],
+  "mccarthy-test": [
+   "acetabular-labrum",
+   "hip-joint"
+  ],
+  "foot-progression-angle-walking-test": [
+   "proximal-femur"
+  ],
+  "heer-test": [
+   "acetabular-labrum",
+   "hip-joint",
+   "ligamentum-teres"
+  ],
+  "ab-heer-test": [
+   "acetabular-labrum",
+   "hip-joint",
+   "ligamentum-teres"
+  ],
+  "kendall-test": [
+   "quadriceps-femoris"
+  ],
+  "backsaver-sit-and-reach-test": [
+   "proximal-hamstring-tendons"
+  ],
+  "greater-trochanter-palpation": [
+   "deep-external-rotators",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "gluteus-minimus",
+   "greater-trochanteric-bursae",
+   "piriformis",
+   "proximal-femur",
+   "quadriceps-femoris"
+  ],
+  "resisted-external-derotation-test": [
+   "gluteus-medius",
+   "gluteus-minimus",
+   "proximal-femur"
+  ],
+  "fader-test": [
+   "gluteus-medius",
+   "gluteus-minimus"
+  ],
+  "add-test": [
+   "gluteus-medius",
+   "gluteus-minimus"
+  ],
+  "heel-contralateral-knee-maneuver": [
+   "deep-gluteal-space",
+   "piriformis",
+   "sciatic-nerve"
+  ],
+  "long-stride-walking-test": [
+   "deep-external-rotators",
+   "hip-bone",
+   "ischiofemoral-space",
+   "proximal-femur",
+   "proximal-hamstring-tendons",
+   "sciatic-nerve"
+  ],
+  "ischiofemoral-impingement-test": [
+   "deep-external-rotators",
+   "ischiofemoral-space"
+  ],
+  "puranen-orava-test": [
+   "hip-bone",
+   "proximal-hamstring-tendons"
+  ],
+  "bent-knee-stretch-test": [
+   "proximal-hamstring-tendons"
+  ],
+  "modified-bent-knee-stretch-test": [
+   "proximal-hamstring-tendons"
+  ],
+  "sign-of-the-buttock": [
+   "proximal-hamstring-tendons"
+  ],
+  "resisted-cross-body-sit-up-test": [
+   "hip-adductors",
+   "hip-bone",
+   "rectus-abdominis-distal"
+  ],
+  "straight-leg-sit-up-test": [
+   "hip-adductors",
+   "hip-bone",
+   "rectus-abdominis-distal"
+  ]
+ }
+}
