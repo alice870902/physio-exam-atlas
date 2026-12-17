@@ -162,13 +162,14 @@ def main():
         "tests": len(tests), "regions": len(regions),
         "topics": sum(len(r["cats"]) for r in regions),
         "with_accuracy": sum(1 for t in tests if t["has_acc"]),   # sensitivity present and not "not reported"
+        "with_video": sum(1 for t in tests if t["youtube_ids"]),   # text-only wiki pages have no embedded video
     }
     sample = next(t for t in tests if t["slug"] == SAMPLE_SLUG)
     data = {"regions": regions, "themes": themes, "tests": tests, "stats": stats, "sample": sample["region"] + "/" + sample["slug"]}
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     html = (BASE / "site_template.html").read_text(encoding="utf-8")
     for k, v in {"__DATA__": payload, "__N_TESTS__": str(stats["tests"]), "__N_REGIONS__": str(stats["regions"]),
-                 "__N_TOPICS__": str(stats["topics"]), "__N_ACC__": str(stats["with_accuracy"])}.items():
+                 "__N_TOPICS__": str(stats["topics"]), "__N_ACC__": str(stats["with_accuracy"]), "__N_VIDEO__": str(stats["with_video"])}.items():
         assert k in html, k
         html = html.replace(k, v)
     # 解剖對照對帳：index.html 裡每個解剖資料庫連結前綴出現的次數，必須等於 anatomy.json 的 (slug, 構造) 配對數
