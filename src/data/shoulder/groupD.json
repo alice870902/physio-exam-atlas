@@ -34,7 +34,8 @@
       "specificity": null,
       "lr_plus": null,
       "lr_minus": null,
-      "source": "Reliability only: kappa 0.48-0.61 (moderate to substantial), McClure et al. 2009, J Athl Train"
+      "source": "Reliability only: kappa 0.48-0.61 (moderate to substantial), McClure et al. 2009, J Athl Train",
+      "reliability": "κ 0.48 - 0.61, inter- or intra-rater not stated (McClure et al. 2009)"
     },
     "notes": "Only reliability, not validity, has been reported. Alternatives include Kibler's four-type classification and a simple yes/no judgement.",
     "status": "ok"
@@ -54,7 +55,8 @@
       "specificity": null,
       "lr_plus": null,
       "lr_minus": null,
-      "source": "Reliability only: inter-rater kappa 0.53 (scapular plane) and 0.62 (sagittal plane), Rabin et al. 2006, JOSPT"
+      "source": "Reliability only: inter-rater kappa 0.53 (scapular plane) and 0.62 (sagittal plane), Rabin et al. 2006, JOSPT",
+      "reliability": "inter-rater κ 0.53 scapular plane, 0.62 sagittal plane (Rabin et al. 2006)"
     },
     "notes": "A positive result supports adding scapular stabilization exercises to the program.",
     "status": "ok"

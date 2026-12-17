@@ -390,7 +390,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px;border-top:1px soli
   <div class="wrap">
     <div class="head">
       <div><div class="num">04 / 診斷準確度總表</div><h2>敏感度、特異度、概似比，一張表查完</h2></div>
-      <p>點欄位標題排序，未報告的排最後；點測試名跳到該測試的筆記。數字請以出處欄的原始論文為準。「信度」與「近年研究」兩欄目前只有膝部（試點）。</p>
+      <p>點欄位標題排序，未報告的排最後；點測試名跳到該測試的筆記。數字請以出處欄的原始論文為準。「信度」與「近年研究」兩欄目前只有膝部與肩部。</p>
     </div>
     <div class="board">
       <div class="filters">
@@ -559,7 +559,7 @@ function recentCard(t){
       <label>用哪一列的 LR <select class="lrsel" aria-label="選擇 LR 來源">${lrRows.map(([r, i]) => `<option value="${i}">${esc(r.cite)}（${esc(r.scope)}）${r.lrp ? '　LR+ ' + esc(r.lrp) : ''}${r.lrn ? '　LR− ' + esc(r.lrn) : ''}</option>`).join('')}</select></label></div>
     <div class="out">輸入驗前機率後顯示驗後機率</div>
     <p class="source">只用論文報告的 LR，不由敏感度／特異度自行推算；驗前機率依病人情境自行判斷，本站不提供預設值。</p></div>` : '';
-  return `<div class="card wide recent">${head}<div class="scroll"><table><thead><tr><th>研究</th><th>族群／次群</th><th>敏感度</th><th>特異度</th><th>LR+</th><th>LR−</th><th>備註</th></tr></thead><tbody>${rows}</tbody></table></div>${calc}
+  return `<div class="card wide recent">${head}<div class="scroll"><table><thead><tr><th>研究</th><th>族群／次群</th><th>敏感度</th><th>特異度</th><th>LR+</th><th>LR−</th><th>備註</th></tr></thead><tbody>${rows}</tbody></table></div>${R.note ? `<p class="source">${esc(R.note)}</p>` : ''}${calc}
     <p class="source">與上方 Physiotutors 數字並列、不取代；多篇統合分析常納入同一批原始研究，各列不是獨立證據，不能平均。</p></div>`;
 }
 function postProb(p, lr){ const o = p / (100 - p) * lr; return 100 * o / (1 + o); }

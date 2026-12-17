@@ -94,7 +94,8 @@
       "specificity": "50%",
       "lr_plus": "not reported (~1.8 derived)",
       "lr_minus": "not reported (~0.24 derived)",
-      "source": "ElMaraghy et al. 2008; updated values Devereaux & ElMaraghy 2013; ICC 0.79"
+      "source": "ElMaraghy et al. 2008; updated values Devereaux & ElMaraghy 2013; ICC 0.79",
+      "reliability": "inter-rater ICC 0.794 (updated values, 2013 study)"
     },
     "notes": "Weak as a stand-alone test; pair with the Hook test or Ludington's test.",
     "status": "ok"
@@ -114,7 +115,8 @@
       "specificity": "Active compression 46-64%; tunnel palpation 65-79%; throwing test 65-79%",
       "lr_plus": "not reported",
       "lr_minus": "not reported",
-      "source": "Taylor et al. 2017 (Arthroscopy)"
+      "source": "Taylor et al. 2017 (Arthroscopy)",
+      "reliability": "inter-rater 'substantial to almost perfect', no number given (Taylor et al. 2016)"
     },
     "notes": "The two high-sensitivity tests help rule out biceps-labrum lesions; evidence rated moderate as only one study has evaluated the trio.",
     "status": "ok"
@@ -314,7 +316,8 @@
       "specificity": "not reported",
       "lr_plus": "not reported",
       "lr_minus": "not reported",
-      "source": "Werner et al. 2014 (JSES) - reliability only; smartphone inclinometer most reliable"
+      "source": "Werner et al. 2014 (JSES) - reliability only; smartphone inclinometer most reliable",
+      "reliability": "inter-rater 'substantial' in healthy subjects and 'significant' in symptomatic individuals, smartphone inclinometer best; no numbers given (Werner et al. 2014)"
     },
     "notes": "Dominant/non-dominant side differences are common and not necessarily symptomatic; endpoint differs with and without scapular fixation.",
     "status": "ok"

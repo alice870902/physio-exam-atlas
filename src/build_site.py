@@ -183,7 +183,8 @@ def main():
     # a slug may legitimately appear in two regions (myotomes-lower-limb: knee + lumbar; 5 fracture/UMN pages: knee/lumbar + screen; ULTT1: wrist + cervical; 5 TOS pages: thoracic + shoulder); keys stay unique per region
     keys = [f"{t['region']}/{t['slug']}" for t in tests]
     assert len(keys) == len(set(keys)), "duplicate region/slug"
-    # 近年研究（2026-12-17 膝部試點）：2015 年以後的 SR/MA，與原頁數字並列、不覆蓋；slug 必須存在、每列至少一個數字
+    # 近年研究（2026-12-17 膝部試點、12-18 肩部）：2015 年以後的 SR/MA，與原頁數字並列、不覆蓋；slug 必須存在、每列至少一個數字；
+    # 各測試可帶自己的 checked（檢索日期），沒帶的用檔案層級的 checked
     recent = json.load(open(BASE / "data" / "recent_evidence.json", encoding="utf-8"))
     slugs = {t["slug"] for t in tests}
     for s, v in recent["tests"].items():
@@ -196,7 +197,7 @@ def main():
                 raise SystemExit(f"recent_evidence.json: {s} 的 {row.get('cite')} 沒有 PMID")
     for t in tests:
         if t["slug"] in recent["tests"]:
-            t["recent"] = recent["tests"][t["slug"]] | {"checked": recent["checked"], "criteria": recent["criteria"]}
+            t["recent"] = {"checked": recent["checked"], "criteria": recent["criteria"]} | recent["tests"][t["slug"]]
     themes = []
     for th in THEMES:
         n = sum(1 for t in tests if t["theme"] == th["id"])

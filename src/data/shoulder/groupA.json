@@ -34,7 +34,8 @@
       "specificity": "56-67%",
       "lr_plus": "not reported",
       "lr_minus": "not reported",
-      "source": "Hegedus et al. 2012; Gismervik et al. 2017; inter-rater reliability kappa 0.38 (Cadogan et al. 2011)"
+      "source": "Hegedus et al. 2012; Gismervik et al. 2017; inter-rater reliability kappa 0.38 (Cadogan et al. 2011)",
+      "reliability": "inter-rater 0.38 (Cadogan et al. 2011)"
     },
     "notes": "Low inter-rater reliability limits stand-alone value; typically combined with Neer test and painful arc sign.",
     "status": "ok"
@@ -314,7 +315,8 @@
       "specificity": "n/a",
       "lr_plus": "n/a",
       "lr_minus": "n/a",
-      "source": "Inter-rater reliability kappa 0.47 (Meakins et al. 2018)"
+      "source": "Inter-rater reliability kappa 0.47 (Meakins et al. 2018)",
+      "reliability": "inter-rater κ 0.47 (Meakins et al. 2018)"
     },
     "notes": "Developed because provocation tests have poor specificity; reliability is only moderate, so interpret cautiously.",
     "status": "ok"
@@ -334,7 +336,8 @@
       "specificity": "n/a",
       "lr_plus": "n/a",
       "lr_minus": "n/a",
-      "source": "Reliability ICC 0.86 and 0.78 (Vafadar et al. 2016)"
+      "source": "Reliability ICC 0.86 and 0.78 (Vafadar et al. 2016)",
+      "reliability": "laser-pointer method: ICC 0.86 and 0.78 (Vafadar et al. 2016); ⚠ the page labels both values 'inter-rater'"
     },
     "notes": "Moderate clinical value because protocols vary between studies; useful for baseline and follow-up tracking.",
     "status": "ok"

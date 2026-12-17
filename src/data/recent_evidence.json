@@ -1,5 +1,5 @@
 {
- "_about": "近年研究：2015 年以後發表的系統性回顧／統合分析（PubMed 檢索 2026-12-17）。數值照論文原文抄錄、不換算；與 Physiotutors 原頁數字並列、不覆蓋。檢索式、逐字比對腳本與對照表在私人資料夾，不進本 repo。",
+ "_about": "近年研究：2015 年以後發表的系統性回顧／統合分析（PubMed 檢索；各測試的檢索日期見 checked，沒寫的是 2026-12-17）。數值照論文原文抄錄、不換算；與 Physiotutors 原頁數字並列、不覆蓋。檢索式、逐字比對腳本與對照表在私人資料夾，不進本 repo。",
  "checked": "2026-12-17",
  "criteria": "2015 年以後的系統性回顧／統合分析",
  "tests": {
@@ -621,6 +621,955 @@
   "hoovers-sign": {
    "rows": [],
    "note": "Patwal 2023 系統性回顧（PMID 36868109）涵蓋功能性無力的徵象，但摘要沒有 Hoover 的個別數字；PubMed Central 沒有全文，全文未查。"
+  },
+  "compression-rotation-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "全文",
+     "sn": "0.43",
+     "sn_ci": "0.31, 0.56",
+     "sp": "0.89",
+     "sp_ci": "0.67, 0.97",
+     "lrp": "3.91",
+     "lrn": "0.64"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "yergasons-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 3 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.20",
+     "sn_ci": "0.13, 0.30",
+     "sp": "0.92",
+     "sp_ci": "0.81, 0.97",
+     "lrp": "2.50",
+     "lrn": "0.87"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 3 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.45",
+     "sn_ci": "0.33—0.58",
+     "sp": "0.86",
+     "sp_ci": "0.76—0.92",
+     "lrp": "3.12",
+     "lrp_ci": "1.73—5.62",
+     "lrn": "0.69",
+     "lrn_ci": "0.57—0.84"
+    },
+    {
+     "pmid": "31243466",
+     "cite": "Bélanger 2019",
+     "journal": "J Rehabil Med",
+     "doi": "10.2340/16501977-2563",
+     "n": "納入 30 篇",
+     "scope": "肱二頭肌長頭近端病變（不含 SLAP）",
+     "note": "摘要只給 LR；PubMed Central 沒有全文",
+     "flags": [],
+     "level": "摘要",
+     "lrp": "2.56",
+     "lrn": "0.70"
+    }
+   ],
+   "note": "另有 Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "apprehension-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶（不是前側不穩定）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.74",
+     "sn_ci": "0.61, 0.84",
+     "sp": "0.45",
+     "sp_ci": "0.35, 0.55",
+     "lrp": "1.35",
+     "lrn": "0.58"
+    }
+   ],
+   "note": "前側不穩定方面 2015 年後沒有找到統合分析；表中是診斷 SLAP 的數字。",
+   "checked": "2026-12-18"
+  },
+  "crank-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "全文",
+     "sn": "0.46",
+     "sn_ci": "0.33, 0.60",
+     "sp": "0.72",
+     "sp_ci": "0.54, 0.85",
+     "lrp": "1.64",
+     "lrn": "0.75"
+    }
+   ],
+   "note": "另有 Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "speeds-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 3 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.20",
+     "sn_ci": "0.11, 0.32",
+     "sp": "0.88",
+     "sp_ci": "0.73, 0.95",
+     "lrp": "1.67",
+     "lrn": "0.91"
+    }
+   ],
+   "note": "另有 Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。Bélanger 2019、Courage 2023 的摘要也沒有 Speed 的個別數字。",
+   "checked": "2026-12-18"
+  },
+  "relocation-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶（不是前側不穩定）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.61",
+     "sn_ci": "0.48, 0.72",
+     "sp": "0.47",
+     "sp_ci": "0.37, 0.57",
+     "lrp": "1.15",
+     "lrn": "0.83"
+    }
+   ],
+   "note": "前側不穩定方面 2015 年後沒有找到統合分析；表中是診斷 SLAP 的數字。",
+   "checked": "2026-12-18"
+  },
+  "shoulder-relocation-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶（不是前側不穩定）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.61",
+     "sn_ci": "0.48, 0.72",
+     "sp": "0.47",
+     "sp_ci": "0.37, 0.57",
+     "lrp": "1.15",
+     "lrn": "0.83"
+    }
+   ],
+   "note": "前側不穩定方面 2015 年後沒有找到統合分析；表中是診斷 SLAP 的數字。",
+   "checked": "2026-12-18"
+  },
+  "obrien-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 3 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.66",
+     "sn_ci": "0.55, 0.75",
+     "sp": "0.36",
+     "sp_ci": "0.21, 0.55",
+     "lrp": "1.03",
+     "lrn": "0.94"
+    },
+    {
+     "pmid": "31534482",
+     "cite": "Davis 2019",
+     "journal": "Shoulder Elbow",
+     "doi": "10.1177/1758573218811656",
+     "n": "納入 18 篇",
+     "scope": "SLAP 病灶",
+     "note": "數字是百分比；PubMed Central 有收錄但沒有內文，只讀摘要",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "摘要",
+     "sn": "71.5",
+     "sn_ci": "68.8, 74.0",
+     "sp": "51.9",
+     "sp_ci": "50.7, 53.1"
+    }
+   ],
+   "note": "另有 Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "anterior-slide-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "SLAP 病灶",
+     "note": "LR 為作者由合併敏感度／特異度換算；LR+ 小於 1、LR− 大於 1（原表如此）",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.10",
+     "sn_ci": "0.04, 0.23",
+     "sp": "0.85",
+     "sp_ci": "0.73, 0.93",
+     "lrp": "0.67",
+     "lrn": "1.06"
+    }
+   ],
+   "note": "另有 Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "hawkins-kennedy-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "全文",
+     "sn": "0.58",
+     "sn_ci": "0.50, 0.66",
+     "sp": "0.67",
+     "sp_ci": "0.47, 0.83",
+     "lrp": "1.76",
+     "lrn": "0.63"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 7 篇",
+     "scope": "旋轉肌袖撕裂",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.75",
+     "sn_ci": "0.58—0.87",
+     "sp": "0.51",
+     "sp_ci": "0.27—0.75",
+     "lrp": "1.44",
+     "lrp_ci": "1.10—1.87",
+     "lrn": "0.56",
+     "lrn_ci": "0.40—0.77"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 8 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.71",
+     "sn_ci": "0.60—0.80",
+     "sp": "0.59",
+     "sp_ci": "0.43—0.73",
+     "lrp": "1.64",
+     "lrp_ci": "1.22—2.19",
+     "lrn": "0.53",
+     "lrn_ci": "0.39—0.71"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "neer-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "全文",
+     "sn": "0.59",
+     "sn_ci": "0.52, 0.67",
+     "sp": "0.60",
+     "sp_ci": "0.40, 0.77",
+     "lrp": "1.48",
+     "lrn": "0.68"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 6 篇",
+     "scope": "旋轉肌袖撕裂",
+     "note": "原表 LR+ 印成「1.4 0」",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.56",
+     "sn_ci": "0.45—0.65",
+     "sp": "0.64",
+     "sp_ci": "0.38—0.83",
+     "lrp": "1.40",
+     "lrp_ci": "0.98—2.00",
+     "lrn": "0.78",
+     "lrn_ci": "0.62—0.97"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 7 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.73",
+     "sn_ci": "0.63—0.81",
+     "sp": "0.52",
+     "sp_ci": "0.27—0.76",
+     "lrp": "1.54",
+     "lrp_ci": "1.09—2.18",
+     "lrn": "0.47",
+     "lrn_ci": "0.41—0.54"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "empty-can-test": {
+   "rows": [
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "任何全層旋轉肌袖撕裂（無力＝陽性）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.74",
+     "sn_ci": "0.39, 0.92",
+     "sp": "0.77",
+     "sp_ci": "0.69, 0.83",
+     "lrp": "3.22",
+     "lrn": "0.63"
+    },
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 2 篇",
+     "scope": "只算棘上肌全層撕裂（無力＝陽性）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.60",
+     "sn_ci": "0.46, 0.72",
+     "sp": "0.70",
+     "sp_ci": "0.61, 0.78",
+     "lrp": "2.00",
+     "lrn": "0.57"
+    },
+    {
+     "pmid": "28122541",
+     "cite": "Gismervik 2017",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-017-1400-0",
+     "n": "合併 3 篇",
+     "scope": "任何旋轉肌袖撕裂（無力＝陽性）",
+     "note": "LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.60",
+     "sn_ci": "0.52, 0.68",
+     "sp": "0.63",
+     "sp_ci": "0.55, 0.71",
+     "lrp": "1.62",
+     "lrn": "0.63"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 9 篇",
+     "scope": "旋轉肌袖撕裂",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.717",
+     "sn_ci": "0.59—0.82",
+     "sp": "0.57",
+     "sp_ci": "0.44—0.69",
+     "lrp": "1.58",
+     "lrp_ci": "1.15—2.17",
+     "lrn": "0.52",
+     "lrn_ci": "0.31—0.86"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 4 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.60",
+     "sn_ci": "0.50—0.70",
+     "sp": "0.57",
+     "sp_ci": "0.29—0.82",
+     "lrp": "1.36",
+     "lrp_ci": "0.83—2.22",
+     "lrn": "0.72",
+     "lrn_ci": "0.52—1.01"
+    },
+    {
+     "pmid": "32725446",
+     "cite": "Lädermann 2021",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-020-06136-9",
+     "n": "納入 14 篇",
+     "scope": "後上旋轉肌袖撕裂",
+     "note": "摘要只給敏感度；PubMed Central 沒有全文",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.77",
+     "sn_ci": "0.67-0.85"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "lateral-rotation-lag-sign": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 3 篇",
+     "scope": "旋轉肌袖撕裂；外展 90° 做（同本頁做法）",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.17",
+     "sn_ci": "0.06—0.39",
+     "sp": "0.99",
+     "sp_ci": "0.93—1.00",
+     "lrp": "6.91",
+     "lrp_ci": "2.59—18.45",
+     "lrn": "0.88",
+     "lrn_ci": "0.78—0.99"
+    },
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 3 篇",
+     "scope": "旋轉肌袖撕裂；手臂在體側 0° 做（與本頁做法不同）",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.38",
+     "sn_ci": "0.13—0.71",
+     "sp": "0.89",
+     "sp_ci": "0.46—0.99",
+     "lrp": "2.80",
+     "lrp_ci": "0.80—9.74",
+     "lrn": "0.78",
+     "lrn_ci": "0.62—0.97"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "internal-rotation-lag-sign": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 4 篇",
+     "scope": "旋轉肌袖撕裂",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.525",
+     "sn_ci": "0.10—0.91",
+     "sp": "0.92",
+     "sp_ci": "0.84—0.96",
+     "lrp": "4.23",
+     "lrp_ci": "2.63—6.79",
+     "lrn": "0.77",
+     "lrn_ci": "0.57—0.99"
+    },
+    {
+     "pmid": "35146034",
+     "cite": "Lädermann 2021",
+     "journal": "Orthop J Sports Med",
+     "doi": "10.1177/23259671211042011",
+     "n": "納入 13 篇",
+     "scope": "肩胛下肌撕裂",
+     "note": "",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.32",
+     "sn_ci": "0.13-0.61",
+     "sp": "0.92",
+     "sp_ci": "0.73-0.98"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "bear-hug-test": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "表列 4 篇、內文寫 3 篇",
+     "scope": "任何旋轉肌袖撕裂（不限肩胛下肌）",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.84",
+     "sn_ci": "0.32—0.98",
+     "sp": "0.28",
+     "sp_ci": "0.02—0.89",
+     "lrp": "1.29",
+     "lrp_ci": "0.98—1.69",
+     "lrn": "0.74",
+     "lrn_ci": "0.57—0.94"
+    },
+    {
+     "pmid": "35146034",
+     "cite": "Lädermann 2021",
+     "journal": "Orthop J Sports Med",
+     "doi": "10.1177/23259671211042011",
+     "n": "納入 13 篇",
+     "scope": "肩胛下肌撕裂",
+     "note": "",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.55",
+     "sn_ci": "0.28-0.79",
+     "sp": "0.94",
+     "sp_ci": "0.80-0.99"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "lift-off-sign": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 5 篇",
+     "scope": "任何旋轉肌袖撕裂（不限肩胛下肌）",
+     "note": "LR− 大於 1（原表如此）",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.19",
+     "sn_ci": "0.14—0.26",
+     "sp": "0.95",
+     "sp_ci": "0.65—1.00",
+     "lrp": "2.91",
+     "lrp_ci": "0.59—14.40",
+     "lrn": "1.04",
+     "lrn_ci": "0.77—1.39"
+    },
+    {
+     "pmid": "35146034",
+     "cite": "Lädermann 2021",
+     "journal": "Orthop J Sports Med",
+     "doi": "10.1177/23259671211042011",
+     "n": "納入 13 篇",
+     "scope": "肩胛下肌撕裂",
+     "note": "敏感度的信賴區間只畫在森林圖（圖 5），沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.33",
+     "sp": "0.94",
+     "sp_ci": "0.81-0.98"
+    },
+    {
+     "pmid": "37009599",
+     "cite": "Saremi 2023",
+     "journal": "Front Surg",
+     "doi": "10.3389/fsurg.2023.916694",
+     "n": "內文寫 4 篇、表列 5 篇",
+     "scope": "肩胛下肌撕裂",
+     "note": "作者把這組叫「臨床檢查」，討論段說用的是 lift-off test",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.49",
+     "sn_ci": "0.31; 0.67",
+     "sp": "0.89",
+     "sp_ci": "0.73; 0.96"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "drop-arm-sign": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 5 篇",
+     "scope": "旋轉肌袖撕裂",
+     "note": "LR− 大於 1（原表如此）",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.26",
+     "sn_ci": "0.11—0.51",
+     "sp": "0.85",
+     "sp_ci": "0.20—0.99",
+     "lrp": "1.97",
+     "lrp_ci": "0.30—12.93",
+     "lrn": "1.24",
+     "lrn_ci": "0.77—2.00"
+    },
+    {
+     "pmid": "32725446",
+     "cite": "Lädermann 2021",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-020-06136-9",
+     "n": "納入 14 篇",
+     "scope": "後上旋轉肌袖撕裂",
+     "note": "摘要說特異度是幾個測試中最好的，但沒給數字；PubMed Central 沒有全文",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.38",
+     "sn_ci": "0.01-0.98"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "painful-arc-sign": {
+   "rows": [
+    {
+     "pmid": "39702033",
+     "cite": "Zhao 2024",
+     "journal": "BMC Musculoskelet Disord",
+     "doi": "10.1186/s12891-024-08144-z",
+     "n": "合併 6 篇",
+     "scope": "肩峰下夾擠症候群",
+     "note": "",
+     "flags": [],
+     "level": "全文",
+     "sn": "0.59",
+     "sn_ci": "0.43—0.74",
+     "sp": "0.61",
+     "sp_ci": "0.37—0.81",
+     "lrp": "1.57",
+     "lrp_ci": "1.07—2.31",
+     "lrn": "0.63",
+     "lrn_ci": "0.46—0.86"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "belly-press": {
+   "rows": [
+    {
+     "pmid": "35146034",
+     "cite": "Lädermann 2021",
+     "journal": "Orthop J Sports Med",
+     "doi": "10.1177/23259671211042011",
+     "n": "納入 13 篇",
+     "scope": "肩胛下肌撕裂",
+     "note": "合併敏感度只畫在森林圖（圖 3），內文只說低於 0.60，沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sp": "0.94",
+     "sp_ci": "0.77-0.99"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "dynamic-labral-shear-test": {
+   "rows": [],
+   "note": "Dean 2023 統合分析（PMID 35997579）合併了這個測試，但摘要沒有數字、PubMed Central 沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "passive-compression-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到含這個測試的統合分析（Gismervik 2017 與 Dean 2023 兩篇 SLAP 統合分析列出的測試都不含它）。",
+   "checked": "2026-12-18"
+  },
+  "labral-tension-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到含這個測試的統合分析（Gismervik 2017 與 Dean 2023 兩篇 SLAP 統合分析列出的測試都不含它）。",
+   "checked": "2026-12-18"
+  },
+  "passive-distraction-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到含這個測試的統合分析（Gismervik 2017 與 Dean 2023 兩篇 SLAP 統合分析列出的測試都不含它）。",
+   "checked": "2026-12-18"
+  },
+  "resisted-supination-external-rotation-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到含這個測試的統合分析（Gismervik 2017 與 Dean 2023 兩篇 SLAP 統合分析列出的測試都不含它）。",
+   "checked": "2026-12-18"
+  },
+  "biceps-load-i-test": {
+   "rows": [],
+   "note": "Dean 2023 統合分析（PMID 35997579）摘要列有「Kim 2」測試（n = 3），可能是 Kim 提出的 biceps load 測試之一，無法從摘要確認；摘要沒有數字、PubMed Central 沒有全文，未讀到數字。Gismervik 2017 列的測試不含它。",
+   "checked": "2026-12-18"
+  },
+  "biceps-load-ii-test": {
+   "rows": [],
+   "note": "Dean 2023 統合分析（PMID 35997579）摘要列有「Kim 2」測試（n = 3），可能是 Kim 提出的 biceps load 測試之一，無法從摘要確認；摘要沒有數字、PubMed Central 沒有全文，未讀到數字。Gismervik 2017 列的測試不含它。",
+   "checked": "2026-12-18"
+  },
+  "slap-lesion-cluster-2": {
+   "rows": [],
+   "note": "原頁引用的 Rosas 2017 系統性回顧用單篇研究的數字推算測試組合，沒有合併估計，所以不列；2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "adson-test": {
+   "rows": [],
+   "note": "2015 年後找到兩篇系統性回顧，都沒有合併數字：Dessureault-Dober 2018（PMID 30871714）、Osman 2025（PMID 41220456，只談 Adson）。",
+   "checked": "2026-12-18"
+  },
+  "roos-test": {
+   "rows": [],
+   "note": "2015 年後只找到 Dessureault-Dober 2018 系統性回顧（PMID 30871714），沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "tinel-sign-tos": {
+   "rows": [],
+   "note": "2015 年後只找到 Dessureault-Dober 2018 系統性回顧（PMID 30871714），沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "ac-joint-pain": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "cross-body-adduction-test": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "ac-joint-line-tenderness": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "paxinos-sign": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "ac-resisted-extension-test": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "ac-joint-cluster": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。",
+   "checked": "2026-12-18"
+  },
+  "diagnosis-of-a-symptomatic-ac-joint": {
+   "rows": [],
+   "note": "2015 年後只找到 Krill 2018 系統性回顧（PMID 29210329），它用單篇研究的數字推算測試組合，沒有合併估計，所以不列。原頁的數字就出自這篇。",
+   "checked": "2026-12-18"
+  },
+  "3-pack-examination": {
+   "rows": [],
+   "note": "2015 年後兩篇肱二頭肌長頭統合分析（Bélanger 2019，PMID 31243466；Courage 2023，PMID 36114842）的摘要沒有這個測試的數字，PubMed Central 都沒有全文，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "biceps-squeeze-test": {
+   "rows": [],
+   "note": "這是測遠端二頭肌斷裂的測試。2015 年後只找到 Zwerus 2018 肘部系統性回顧（PMID 28249855），沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "biceps-crease-interval": {
+   "rows": [],
+   "note": "這是測遠端二頭肌斷裂的測試。2015 年後只找到 Zwerus 2018 肘部系統性回顧（PMID 28249855），沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "upper-cut-test": {
+   "rows": [],
+   "note": "2015 年後兩篇肱二頭肌長頭統合分析（Bélanger 2019，PMID 31243466；Courage 2023，PMID 36114842）的摘要沒有這個測試的數字，PubMed Central 都沒有全文，未讀到數字。Rosas 2017 系統性回顧推算測試組合、沒有合併估計。",
+   "checked": "2026-12-18"
+  },
+  "jerk-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Dhir 2018 系統性回顧（PMID 29356622）談後側不穩定的測試，摘要沒有數字。",
+   "checked": "2026-12-18"
+  },
+  "kims-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Dhir 2018 系統性回顧（PMID 29356622）談後側不穩定的測試，摘要沒有數字。",
+   "checked": "2026-12-18"
+  },
+  "posterior-impingement-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Dhir 2018 系統性回顧（PMID 29356622）談後側不穩定，提到 posterior impingement sign，摘要沒有數字。",
+   "checked": "2026-12-18"
+  },
+  "coracoid-pain-test": {
+   "rows": [],
+   "note": "2015 年後只找到 Schiltz 2023 冰凍肩系統性回顧（PMID 37737049），沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "release-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "anterior-shoulder-instability-cluster": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "load-and-shift-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "porcellini-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "yocum-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "full-can-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "whipple-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "infraspinatus-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "rent-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "hornblowers-sign": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "shoulder-shrug-sign": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
   }
  }
 }

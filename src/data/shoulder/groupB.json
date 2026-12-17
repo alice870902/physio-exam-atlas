@@ -94,7 +94,8 @@
       "specificity": "not reported",
       "lr_plus": "not reported",
       "lr_minus": "not reported",
-      "source": "Inter-rater reliability kappa 0.48 (moderate), Eshoj et al. 2018, BMJ Open"
+      "source": "Inter-rater reliability kappa 0.48 (moderate), Eshoj et al. 2018, BMJ Open",
+      "reliability": "inter-rater κ 0.48 (Eshoj et al. 2018; the page spells it Eshoi)"
     },
     "notes": "A bilateral sulcus is far less meaningful than a unilateral one on the symptomatic side; no diagnostic accuracy data are available.",
     "status": "ok"
@@ -114,7 +115,8 @@
       "specificity": "89.2%",
       "lr_plus": "not reported (~3.5 calculated)",
       "lr_minus": "not reported (~0.70 calculated)",
-      "source": "Morey et al. 2016 (posterior labral tears); inter-rater kappa 0.48, Eshoj et al. 2018"
+      "source": "Morey et al. 2016 (posterior labral tears); inter-rater kappa 0.48, Eshoj et al. 2018",
+      "reliability": "inter-rater κ 0.48 (Eshoj et al. 2018; the page spells it Eshoi)"
     },
     "notes": "Anterior laxity often coexists with posterior capsule tightness and vice versa; low sensitivity means a negative test does not exclude instability.",
     "status": "ok"
@@ -394,7 +396,8 @@
       "specificity": "99%",
       "lr_plus": "not reported (~100 calculated)",
       "lr_minus": "not reported (~0 calculated)",
-      "source": "Morey et al. 2016, Musculoskeletal Surgery"
+      "source": "Morey et al. 2016, Musculoskeletal Surgery",
+      "reliability": "inter-examiner 'above point 8', no exact number given (Morey et al. 2016)"
     },
     "notes": "Outperformed the Jerk, Kim's and Load-and-Shift tests with high inter-examiner reliability in the original study, but the figures come from a single unvalidated study, so value is rated moderate.",
     "status": "ok"
