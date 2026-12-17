@@ -65,7 +65,7 @@
   "structure": "Posterolateral corner: lateral collateral ligament, popliteus tendon and popliteofibular ligament are the key stabilizers. PLC injuries follow blows to the anteromedial knee, hyperextension or non-contact varus stress and usually accompany ACL/PCL tears (only 28% isolated).",
   "procedure": "Original version prone (also possible supine or sitting). Knees flexed 30°, ankles in maximal dorsiflexion to limit ankle rotation; cup both heels with fingers along the talocalcaneal contours, maximally externally rotate both heels and measure the foot-thigh angle side to side. Repeat at 90° knee flexion.",
   "positive": "Side difference ≥ 10° of external rotation. Increased rotation at 30° but not at 90° = isolated PLC injury (an intact PCL restrains rotation at 90°); increased at both 30° and 90° = PLC plus PCL injury.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Krause et al. 2013, intra-tester 0.83-0.89, inter-tester 0.74-0.83 in healthy persons with a handheld inclinometer; validity unknown"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Krause et al. 2013, intra-tester 0.83-0.89, inter-tester 0.74-0.83 in healthy persons with a handheld inclinometer; validity unknown", "reliability": "intra-tester 0.83 to 0.89; inter-tester 0.74 to 0.83 (Krause et al. 2013; healthy persons, handheld inclinometer)"},
   "notes": "Page makes no recommendation on clinical utility because validity is unknown. Other PLC tests: reverse pivot shift, frog leg.",
   "status": "ok"
  },
@@ -93,7 +93,7 @@
   "structure": "Lateral collateral ligament, lateral joint line and posterolateral corner. PLC injuries are rarely isolated and can follow failed ACL reconstruction.",
   "procedure": "Patient supine, both knees flexed 90° with the soles touching (frog position). Place the hypothenar of each hand on the anteromedial tibia, middle fingers palpating the LCL, joint line and PLC, and apply varus to both knees simultaneously.",
   "positive": "Noticeably greater palpable lateral gapping on the affected side than on the unaffected side.",
-  "accuracy": {"sensitivity": "91.7%", "specificity": "94.5%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Gomes et al. 2016 (vs varus stress test and MRI; inter-rater kappa 0.86); not yet confirmed by other studies"},
+  "accuracy": {"sensitivity": "91.7%", "specificity": "94.5%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Gomes et al. 2016 (vs varus stress test and MRI; inter-rater kappa 0.86); not yet confirmed by other studies", "reliability": "inter-rater κ 0.86 (Gomes et al. 2016)"},
   "notes": "Page rates moderate clinical value for now. Norris & McNicholas 2017 (letter) argue the position loads the LCL but, with the femur externally rotated and the tibia relatively internally rotated, cannot properly stress the popliteus/popliteofibular structures, so PLC injuries without LCL involvement may be missed. Other PLC tests: dial, reverse pivot shift.",
   "status": "ok"
  },

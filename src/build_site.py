@@ -136,6 +136,7 @@ def load_region(r):
                 "acc": {k: acc.get(k, "not reported") for k in ("sensitivity", "specificity", "lr_plus", "lr_minus", "source")},
                 "num": {k: first_number(acc.get(k, "")) for k in ("sensitivity", "specificity", "lr_plus", "lr_minus")},
                 "has_acc": has_value(acc.get("sensitivity", "")),
+                "rel": acc.get("reliability", ""),   # kappa／ICC 等信度，照 Physiotutors 原頁；目前只有膝部填了（2026-12-17 試點）
                 "zh": {k: z[k + "_zh"] for k in ("purpose", "structure", "procedure", "positive", "notes")},
                 "en": {k: a.get(k, "") for k in ("purpose", "structure", "procedure", "positive", "notes")},
                 "tags": z.get("tags", []),
@@ -154,6 +155,20 @@ def main():
     # a slug may legitimately appear in two regions (myotomes-lower-limb: knee + lumbar; 5 fracture/UMN pages: knee/lumbar + screen; ULTT1: wrist + cervical; 5 TOS pages: thoracic + shoulder); keys stay unique per region
     keys = [f"{t['region']}/{t['slug']}" for t in tests]
     assert len(keys) == len(set(keys)), "duplicate region/slug"
+    # 近年研究（2026-12-17 膝部試點）：2015 年以後的 SR/MA，與原頁數字並列、不覆蓋；slug 必須存在、每列至少一個數字
+    recent = json.load(open(BASE / "data" / "recent_evidence.json", encoding="utf-8"))
+    slugs = {t["slug"] for t in tests}
+    for s, v in recent["tests"].items():
+        if s not in slugs:
+            raise SystemExit(f"recent_evidence.json: slug 不存在: {s}")
+        for row in v["rows"]:
+            if not any(row.get(k) for k in ("sn", "sp", "lrp", "lrn")):
+                raise SystemExit(f"recent_evidence.json: {s} 的 {row.get('cite')} 沒有任何數字")
+            if not row.get("pmid", "").isdigit():
+                raise SystemExit(f"recent_evidence.json: {s} 的 {row.get('cite')} 沒有 PMID")
+    for t in tests:
+        if t["slug"] in recent["tests"]:
+            t["recent"] = recent["tests"][t["slug"]] | {"checked": recent["checked"], "criteria": recent["criteria"]}
     themes = []
     for th in THEMES:
         n = sum(1 for t in tests if t["theme"] == th["id"])
@@ -163,6 +178,8 @@ def main():
         "topics": sum(len(r["cats"]) for r in regions),
         "with_accuracy": sum(1 for t in tests if t["has_acc"]),   # sensitivity present and not "not reported"
         "with_video": sum(1 for t in tests if t["youtube_ids"]),   # text-only wiki pages have no embedded video
+        "with_recent": sum(1 for t in tests if t.get("recent", {}).get("rows")),
+        "with_rel": sum(1 for t in tests if t["rel"]),
     }
     sample = next(t for t in tests if t["slug"] == SAMPLE_SLUG)
     data = {"regions": regions, "themes": themes, "tests": tests, "stats": stats, "sample": sample["region"] + "/" + sample["slug"]}

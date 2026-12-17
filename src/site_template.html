@@ -179,6 +179,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .card .lbl{font-size:12px;color:var(--muted);display:block;margin-bottom:2px}
 .acc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px}
 .acc div{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:10px 10px 8px;text-align:center}
+.acc div{min-width:0;overflow-wrap:anywhere}   /* 2026-12-17：長字串（如槓桿徵象）在手機上不再撐寬整頁 */
+@media (max-width:760px){.acc{grid-template-columns:repeat(2,1fr)}}
 .acc div b{display:block;font-family:var(--serif);font-size:1.45rem;line-height:1.1}
 .acc div b.na{color:var(--muted);font-size:.95rem;font-family:var(--sans);padding:6px 0}
 .acc div span{font-size:11.5px;color:var(--muted)}
@@ -208,6 +210,30 @@ td.name small{display:block;color:var(--muted);font-size:12px}
 td.src{color:var(--muted);font-size:12.5px;max-width:320px}
 td.th{white-space:nowrap}
 td.n{white-space:normal;min-width:110px;max-width:260px}
+td.rel{color:var(--muted);font-size:12.5px;max-width:240px}
+td.rc{white-space:nowrap;font-size:13px}
+td.rc a{color:var(--teal);font-weight:700}
+.na{color:var(--muted)}
+/* 近年研究卡（2026-12-17 膝部試點）與驗後機率計算 */
+.seg>.card{min-width:0}   /* 讓寬表格在卡片內捲動，不撐開整欄 */
+.recent .scroll{overflow-x:auto;max-width:100%}
+.recent table{min-width:640px;font-size:13px}
+.recent thead th{position:static;cursor:default;font-size:11.5px;color:var(--muted);padding:6px 8px}
+.recent tbody td{padding:7px 8px}
+.recent td small{display:block;color:var(--muted);font-size:11.5px}
+.recent td.cite a{font-weight:700;color:var(--teal)}
+.recent td.nt{color:var(--muted);font-size:12px;max-width:220px}
+.recent .flag{display:inline-block;margin:4px 4px 0 0;padding:1px 8px;border-radius:999px;background:var(--orange-soft);color:var(--orange);font-size:11px}
+.recent .flag.ok{background:var(--teal-soft);color:var(--teal)}
+.calc{margin-top:14px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:10px}
+.calc .row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px}
+.calc input,.calc select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+.calc input{width:7em}
+.calc label{max-width:100%}
+.calc select{max-width:100%;width:100%}
+@media (min-width:761px){.calc select{width:auto}}
+.calc .out{font-size:14.5px}
+.calc .out b{font-family:var(--serif);font-size:1.3rem;margin:0 2px}
 
 /* ---------- sources ---------- */
 .srcgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -348,7 +374,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px;border-top:1px soli
   <div class="wrap">
     <div class="head">
       <div><div class="num">04 / 診斷準確度總表</div><h2>敏感度、特異度、概似比，一張表查完</h2></div>
-      <p>點欄位標題排序，未報告的排最後；點測試名跳到該測試的筆記。數字請以出處欄的原始論文為準。</p>
+      <p>點欄位標題排序，未報告的排最後；點測試名跳到該測試的筆記。數字請以出處欄的原始論文為準。「信度」與「近年研究」兩欄目前只有膝部（試點）。</p>
     </div>
     <div class="board">
       <div class="filters">
@@ -361,7 +387,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px;border-top:1px soli
         <table id="accTable">
           <thead><tr>
             <th data-k="name">測試</th><th data-k="region">部位</th><th data-k="theme">主題</th>
-            <th data-k="sensitivity">敏感度</th><th data-k="specificity">特異度</th><th data-k="lr_plus">LR+</th><th data-k="lr_minus">LR−</th><th data-k="source">出處</th>
+            <th data-k="sensitivity">敏感度</th><th data-k="specificity">特異度</th><th data-k="lr_plus">LR+</th><th data-k="lr_minus">LR−</th><th data-k="rel">信度</th><th data-k="recent">近年研究</th><th data-k="source">出處</th>
           </tr></thead>
           <tbody></tbody>
         </table>
@@ -493,10 +519,43 @@ function renderDetail(el, t){
     <div class="card"><h4>${L.pos}</h4><p>${esc(B.positive)}</p></div>
     <div class="card"><h4>${L.a}</h4>
       <div class="acc"><div>${num(t.acc.sensitivity)}<span>敏感度 Sn</span></div><div>${num(t.acc.specificity)}<span>特異度 Sp</span></div><div>${num(t.acc.lr_plus)}<span>LR+</span></div><div>${num(t.acc.lr_minus)}<span>LR−</span></div></div>
-      <div class="source">出處：${esc(t.acc.source || '未報告')}</div></div>
+      <div class="source">出處：${esc(t.acc.source || '未報告')}</div>${t.rel ? `<div class="source">信度：${esc(t.rel)}</div>` : ''}</div>
+    ${recentCard(t)}
     <div class="card wide"><h4>${L.n}</h4>${notes(B.notes)}</div>
   </div>`;
   el.querySelectorAll('.langbtn').forEach(b => b.addEventListener('click', () => { lang = b.dataset.lang; renderDetail(el, t); }));
+  el.querySelectorAll('.calc').forEach(c => bindCalc(c, t));
+}
+/* 近年研究：2015 年以後的 SR/MA，與原頁數字並列；數值照論文原文（0.79 不換算成 79%） */
+function rv(x, ci){ return x ? `${esc(x)}${ci ? `<small>（${esc(ci)}）</small>` : ''}` : '<span class="na">—</span>'; }
+function recentCard(t){
+  const R = t.recent; if (!R) return '';
+  const head = `<h4>${lang === 'en' ? 'Recent evidence' : '近年研究'}<i>${esc(R.criteria)}・${esc(R.checked)} 檢索</i></h4>`;
+  if (!R.rows.length) return `<div class="card wide recent">${head}<p class="source">${esc(R.note)}</p></div>`;
+  const rows = R.rows.map(r => `<tr>
+    <td class="cite"><a href="https://pubmed.ncbi.nlm.nih.gov/${esc(r.pmid)}/" target="_blank" rel="noopener">${esc(r.cite)}</a><small>${esc(r.journal)}${r.n ? '・' + esc(r.n) : ''}</small>${r.flags.map(f => `<span class="flag${f === '原頁已引用' ? ' ok' : ''}">${esc(f)}</span>`).join('')}</td>
+    <td>${esc(r.scope)}</td><td>${rv(r.sn, r.sn_ci)}</td><td>${rv(r.sp, r.sp_ci)}</td><td>${rv(r.lrp, r.lrp_ci)}</td><td>${rv(r.lrn, r.lrn_ci)}</td>
+    <td class="nt">${r.note ? esc(r.note) + '；' : ''}讀到：${esc(r.level)}</td></tr>`).join('');
+  const lrRows = R.rows.map((r, i) => [r, i]).filter(([r]) => r.lrp || r.lrn);
+  const calc = lrRows.length ? `<div class="calc">
+    <div class="row"><b>驗後機率計算</b></div>
+    <div class="row"><label>驗前機率 <input class="pre" type="number" min="0.1" max="99.9" step="0.1" placeholder="輸入" aria-label="驗前機率（%）"> %</label>
+      <label>用哪一列的 LR <select class="lrsel" aria-label="選擇 LR 來源">${lrRows.map(([r, i]) => `<option value="${i}">${esc(r.cite)}（${esc(r.scope)}）${r.lrp ? '　LR+ ' + esc(r.lrp) : ''}${r.lrn ? '　LR− ' + esc(r.lrn) : ''}</option>`).join('')}</select></label></div>
+    <div class="out">輸入驗前機率後顯示驗後機率</div>
+    <p class="source">只用論文報告的 LR，不由敏感度／特異度自行推算；驗前機率依病人情境自行判斷，本站不提供預設值。</p></div>` : '';
+  return `<div class="card wide recent">${head}<div class="scroll"><table><thead><tr><th>研究</th><th>族群／次群</th><th>敏感度</th><th>特異度</th><th>LR+</th><th>LR−</th><th>備註</th></tr></thead><tbody>${rows}</tbody></table></div>${calc}
+    <p class="source">與上方 Physiotutors 數字並列、不取代；多篇統合分析常納入同一批原始研究，各列不是獨立證據，不能平均。</p></div>`;
+}
+function postProb(p, lr){ const o = p / (100 - p) * lr; return 100 * o / (1 + o); }
+function bindCalc(c, t){
+  const pre = c.querySelector('.pre'), sel = c.querySelector('.lrsel'), out = c.querySelector('.out');
+  const upd = () => {
+    const p = parseFloat(pre.value), r = t.recent.rows[+sel.value];
+    if (!(p > 0 && p < 100)) { out.textContent = '輸入 0–100 之間的驗前機率後顯示驗後機率'; return; }
+    const f = x => postProb(p, parseFloat(x)).toFixed(1);
+    out.innerHTML = [r.lrp ? `測試陽性 → 驗後機率 <b>${f(r.lrp)}%</b>（LR+ ${esc(r.lrp)}）` : '', r.lrn ? `測試陰性 → 驗後機率 <b>${f(r.lrn)}%</b>（LR− ${esc(r.lrn)}）` : ''].filter(Boolean).join('<br>');
+  };
+  pre.addEventListener('input', upd); sel.addEventListener('change', upd);
 }
 
 /* ---------- generic list panel ---------- */
@@ -577,24 +636,31 @@ function cmp(a, b){
     if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;   // "not reported" always last
     return (x - y) * sortDir;
   }
-  const v = t => sortK === 'name' ? t.name_zh : sortK === 'region' ? regionById[t.region].zh : sortK === 'theme' ? themeById[t.theme].zh : (t.acc.source || '');
+  if (sortK === 'recent') {   // 預設降冪＝篇數多的在前；「查無」0 篇、沒查過 −1
+    const x = t => t.recent ? new Set(t.recent.rows.map(r => r.pmid)).size : -1;
+    return (x(a) - x(b)) * sortDir;
+  }
+  if (sortK === 'rel') { if (!a.rel && !b.rel) return 0; if (!a.rel) return 1; if (!b.rel) return -1; }
+  const v = t => sortK === 'rel' ? t.rel : sortK === 'name' ? t.name_zh : sortK === 'region' ? regionById[t.region].zh : sortK === 'theme' ? themeById[t.theme].zh : (t.acc.source || '');
   return v(a).localeCompare(v(b), 'zh-Hant') * sortDir;
 }
 function cell(t, k){ const v = t.acc[k]; return t.num[k] == null ? `<td class="n na">${esc(v || '未報告')}</td>` : `<td class="n">${esc(v)}</td>`; }
 function runAcc(){
   const q = $('aq').value.trim().toLowerCase(), r = $('aRegion').value, only = $('aAcc').value === '1';
-  const items = T.filter(t => (!r || t.region === r) && (!only || t.has_acc) && (!q || (t.title_zh + ' ' + t.title_src + ' ' + (t.acc.source||'')).toLowerCase().includes(q))).sort(cmp);
+  const items = T.filter(t => (!r || t.region === r) && (!only || t.has_acc) && (!q || (t.title_zh + ' ' + t.title_src + ' ' + (t.acc.source||'') + ' ' + t.rel).toLowerCase().includes(q))).sort(cmp);
   $('accCount').textContent = `${items.length} / ${T.length} 列`;
   $('accTable').querySelector('tbody').innerHTML = items.map(t => `<tr>
     <td class="name"><a href="#test-${t.region}/${t.slug}">${esc(t.name_zh)}</a><small>${esc(t.title_en)}</small></td>
     <td class="th">${esc(regionById[t.region].zh)}</td><td class="th">${esc(themeById[t.theme].zh.split('（')[0])}</td>
     ${cell(t,'sensitivity')}${cell(t,'specificity')}${cell(t,'lr_plus')}${cell(t,'lr_minus')}
+    <td class="rel">${t.rel ? esc(t.rel) : '<span class="na">—</span>'}</td>
+    <td class="rc">${!t.recent ? '<span class="na">—</span>' : t.recent.rows.length ? `<a href="#test-${t.region}/${t.slug}">${new Set(t.recent.rows.map(r => r.pmid)).size} 篇</a>` : '<span class="na">查無</span>'}</td>
     <td class="src">${esc(t.acc.source || '未報告')}</td></tr>`).join('');
   $('accTable').querySelectorAll('th').forEach(th => th.setAttribute('aria-sort', th.dataset.k === sortK ? (sortDir === 1 ? 'ascending' : 'descending') : 'none'));
 }
 $('accTable').querySelector('thead').addEventListener('click', e => {
   const th = e.target.closest('th'); if (!th) return;
-  if (sortK === th.dataset.k) sortDir = -sortDir; else { sortK = th.dataset.k; sortDir = ['sensitivity','specificity','lr_plus'].includes(sortK) ? -1 : 1; }
+  if (sortK === th.dataset.k) sortDir = -sortDir; else { sortK = th.dataset.k; sortDir = ['sensitivity','specificity','lr_plus','recent'].includes(sortK) ? -1 : 1; }
   runAcc();
 });
 ['aq','aRegion','aAcc'].forEach(id => $(id).addEventListener('input', runAcc));

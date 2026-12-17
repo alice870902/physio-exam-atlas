@@ -1,0 +1,626 @@
+{
+ "_about": "近年研究：2015 年以後發表的系統性回顧／統合分析（PubMed 檢索 2026-12-17）。數值照論文原文抄錄、不換算；與 Physiotutors 原頁數字並列、不覆蓋。檢索式、逐字比對腳本與對照表在私人資料夾，不進本 repo。",
+ "checked": "2026-12-17",
+ "criteria": "2015 年以後的系統性回顧／統合分析",
+ "tests": {
+  "lachman-test": {
+   "rows": [
+    {
+     "pmid": "26854045",
+     "cite": "Huang 2016",
+     "journal": "Acta Orthop Traumatol Turc",
+     "doi": "10.3944/AOTT.2016.14.0283",
+     "n": "16 篇",
+     "scope": "全部 ACL 斷裂",
+     "note": "",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "摘要",
+     "sn": "87.1%",
+     "sn_ci": "0.84-0.90",
+     "lrn": "0.17",
+     "lrn_ci": "0.11-0.25"
+    },
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、所有斷裂型態",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "89 %",
+     "sn_ci": "0.76, 0.98"
+    },
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、完全斷裂",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "96 %",
+     "sn_ci": "0.90, 1.00"
+    },
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、部分斷裂",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "68 %",
+     "sn_ci": "0.25, 0.98"
+    },
+    {
+     "pmid": "27693100",
+     "cite": "Décary 2017",
+     "journal": "Phys Ther Sport",
+     "doi": "10.1016/j.ptsp.2016.08.002",
+     "n": "17 篇系統性回顧",
+     "scope": "ACL 損傷",
+     "note": "依 6 篇系統性回顧",
+     "flags": [
+      "回顧的回顧"
+     ],
+     "level": "摘要",
+     "lrp": "10.2",
+     "lrn": "0.2"
+    },
+    {
+     "pmid": "35949377",
+     "cite": "Tanaka 2022",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "10.26603/001c.36434",
+     "n": "8 篇",
+     "scope": "急性受傷後",
+     "note": "各測試 LR 只畫在森林圖（圖 5），沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.79",
+     "sn_ci": "0.74 – 0.83",
+     "sp": "0.91",
+     "sp_ci": "0.87–0.94"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "整體",
+     "note": "雙變量模型；排除合併其他韌帶傷；LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "81%",
+     "sn_ci": "73-87",
+     "sp": "85%",
+     "sp_ci": "73-92",
+     "lrp": "5.72",
+     "lrp_ci": "2.82; 10.80",
+     "lrn": "0.24",
+     "lrn_ci": "0.15; 0.35"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "完全斷裂",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "68%",
+     "sn_ci": "54-79",
+     "sp": "79%",
+     "sp_ci": "51-93"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "非急性期（post-acute）",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "70%",
+     "sn_ci": "57-80",
+     "sp": "77%",
+     "sp_ci": "53-91"
+    },
+    {
+     "pmid": "35945782",
+     "cite": "Huang 2022",
+     "journal": "Medicine (Baltimore)",
+     "doi": "10.1097/MD.0000000000029263",
+     "n": "18 篇／2031 人",
+     "scope": "整體",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.76",
+     "sn_ci": "0.73-0.78",
+     "sp": "0.89",
+     "sp_ci": "0.87-0.91",
+     "lrp": "5.65",
+     "lrp_ci": "4.05-7.86",
+     "lrn": "0.28",
+     "lrn_ci": "0.23-0.36"
+    }
+   ],
+   "note": ""
+  },
+  "anterior-drawer-test": {
+   "rows": [
+    {
+     "pmid": "35949377",
+     "cite": "Tanaka 2022",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "10.26603/001c.36434",
+     "n": "8 篇",
+     "scope": "急性受傷後",
+     "note": "各測試 LR 只畫在森林圖（圖 5），沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.78",
+     "sn_ci": "0.73–0.83",
+     "sp": "0.91",
+     "sp_ci": "0.86–0.95"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "整體",
+     "note": "雙變量模型；排除合併其他韌帶傷；LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "83%",
+     "sn_ci": "77-88",
+     "sp": "85%",
+     "sp_ci": "64-95",
+     "lrp": "6.34",
+     "lrp_ci": "2.32; 15.30",
+     "lrn": "0.20",
+     "lrn_ci": "0.14; 0.30"
+    },
+    {
+     "pmid": "35945782",
+     "cite": "Huang 2022",
+     "journal": "Medicine (Baltimore)",
+     "doi": "10.1097/MD.0000000000029263",
+     "n": "18 篇／2031 人",
+     "scope": "整體",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.64",
+     "sn_ci": "0.61-0.68",
+     "sp": "0.87",
+     "sp_ci": "0.84-0.90",
+     "lrp": "3.57",
+     "lrp_ci": "2.13-5.96",
+     "lrn": "0.44",
+     "lrn_ci": "0.32-0.59"
+    }
+   ],
+   "note": ""
+  },
+  "lateral-pivot-shift-test": {
+   "rows": [
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、所有斷裂型態",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "79 %",
+     "sn_ci": "0.63, 0.91"
+    },
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、完全斷裂",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "86 %",
+     "sn_ci": "0.68, 0.99"
+    },
+    {
+     "pmid": "25763847",
+     "cite": "Leblanc 2015",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-015-3563-2",
+     "n": "8 篇",
+     "scope": "清醒狀態、部分斷裂",
+     "note": "只合併敏感度",
+     "flags": [],
+     "level": "摘要",
+     "sn": "67 %",
+     "sn_ci": "0.47, 0.83"
+    },
+    {
+     "pmid": "26854045",
+     "cite": "Huang 2016",
+     "journal": "Acta Orthop Traumatol Turc",
+     "doi": "10.3944/AOTT.2016.14.0283",
+     "n": "16 篇",
+     "scope": "全部 ACL 斷裂",
+     "note": "摘要只列特異度與 LR+",
+     "flags": [],
+     "level": "摘要",
+     "sp": "97.5%",
+     "sp_ci": "0.95-0.99",
+     "lrp": "16.00",
+     "lrp_ci": "7.34-34.87"
+    },
+    {
+     "pmid": "35949377",
+     "cite": "Tanaka 2022",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "10.26603/001c.36434",
+     "n": "8 篇",
+     "scope": "急性受傷後",
+     "note": "LR− 只畫在森林圖（圖 5），沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.55",
+     "sn_ci": "0.49–0.60",
+     "sp": "0.96",
+     "sp_ci": "0.91–0.98",
+     "lrp": "11.60"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "整體",
+     "note": "雙變量模型；排除合併其他韌帶傷；LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "55%",
+     "sn_ci": "47-62",
+     "sp": "94%",
+     "sp_ci": "88-97",
+     "lrp": "10.70",
+     "lrp_ci": "5.43; 19.30",
+     "lrn": "0.48",
+     "lrn_ci": "0.40; 0.56"
+    },
+    {
+     "pmid": "35945782",
+     "cite": "Huang 2022",
+     "journal": "Medicine (Baltimore)",
+     "doi": "10.1097/MD.0000000000029263",
+     "n": "18 篇／2031 人",
+     "scope": "整體",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.59",
+     "sn_ci": "0.56-0.62",
+     "sp": "0.97",
+     "sp_ci": "0.95-0.98",
+     "lrp": "13.99",
+     "lrp_ci": "9.96-19.64",
+     "lrn": "0.44",
+     "lrn_ci": "0.35-0.55"
+    }
+   ],
+   "note": ""
+  },
+  "lever-sign": {
+   "rows": [
+    {
+     "pmid": "30276010",
+     "cite": "Reiman 2018",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "",
+     "n": "8 篇（6 篇合併）",
+     "scope": "急性與慢性",
+     "note": "參考標準＝關節鏡",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "摘要",
+     "sn": "0.55",
+     "sn_ci": "0.22 to 0.84",
+     "sp": "0.89",
+     "sp_ci": "0.44 to 0.99",
+     "lrp": "9.2",
+     "lrp_ci": "0.70 to 46.1",
+     "lrn": "0.58",
+     "lrn_ci": "0.18 to 1.28"
+    },
+    {
+     "pmid": "30746288",
+     "cite": "Abruscato 2019",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "",
+     "n": "8 篇",
+     "scope": "整體",
+     "note": "",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "摘要",
+     "sn": "0.77",
+     "sp": "0.90",
+     "lrp": "6.60",
+     "lrn": "0.22"
+    },
+    {
+     "pmid": "35949377",
+     "cite": "Tanaka 2022",
+     "journal": "Int J Sports Phys Ther",
+     "doi": "10.26603/001c.36434",
+     "n": "8 篇",
+     "scope": "急性受傷後",
+     "note": "LR+ 只畫在森林圖（圖 5），沒有抽",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "0.82",
+     "sn_ci": "0.76–0.87",
+     "sp": "0.88",
+     "sp_ci": "0.82–0.93",
+     "lrn": "0.21"
+    },
+    {
+     "pmid": "35150292",
+     "cite": "Sokal 2022",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "doi": "10.1007/s00167-022-06898-4",
+     "n": "",
+     "scope": "整體",
+     "note": "雙變量模型；排除合併其他韌帶傷；LR 為作者由合併敏感度／特異度換算",
+     "flags": [],
+     "level": "全文",
+     "sn": "83%",
+     "sn_ci": "68-92",
+     "sp": "91%",
+     "sp_ci": "83-95",
+     "lrp": "9.66",
+     "lrp_ci": "5.01;17.30",
+     "lrn": "0.18",
+     "lrn_ci": "0.09; 0.34"
+    },
+    {
+     "pmid": "35945782",
+     "cite": "Huang 2022",
+     "journal": "Medicine (Baltimore)",
+     "doi": "10.1097/MD.0000000000029263",
+     "n": "18 篇／2031 人",
+     "scope": "整體",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.79",
+     "sn_ci": "0.75-0.83",
+     "sp": "0.92",
+     "sp_ci": "0.87-0.95",
+     "lrp": "9.56",
+     "lrp_ci": "2.76-33.17",
+     "lrn": "0.23",
+     "lrn_ci": "0.12-0.46"
+    },
+    {
+     "pmid": "38429720",
+     "cite": "Hu 2024",
+     "journal": "J Orthop Surg Res",
+     "doi": "10.1186/s13018-024-04635-w",
+     "n": "12 篇／1365 人",
+     "scope": "整體",
+     "note": "雙變量模型",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.810",
+     "sn_ci": "0.686-0.893",
+     "sp": "0.784",
+     "sp_ci": "0.583-0.904",
+     "lrp": "3.148",
+     "lrp_ci": "1.784-5.553",
+     "lrn": "0.210",
+     "lrn_ci": "0.084-0.528"
+    },
+    {
+     "pmid": "38310817",
+     "cite": "Hesmerg 2024",
+     "journal": "Knee",
+     "doi": "10.1016/j.knee.2024.01.003",
+     "n": "23 篇／2516 人",
+     "scope": "未麻醉",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "79.2%",
+     "sn_ci": "68.7-86.9",
+     "sp": "92.0%",
+     "sp_ci": "82.2-96.6"
+    },
+    {
+     "pmid": "38310817",
+     "cite": "Hesmerg 2024",
+     "journal": "Knee",
+     "doi": "10.1016/j.knee.2024.01.003",
+     "n": "23 篇／2516 人",
+     "scope": "麻醉下",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "86.6%",
+     "sn_ci": "68.0-95.2",
+     "sp": "93.4%",
+     "sp_ci": "84.5-97.3"
+    }
+   ],
+   "note": ""
+  },
+  "mcmurray-test": {
+   "rows": [
+    {
+     "pmid": "25724195",
+     "cite": "Smith 2015",
+     "journal": "Evid Based Med",
+     "doi": "10.1136/ebmed-2014-110160",
+     "n": "9 篇／1234 人",
+     "scope": "成人半月板破裂",
+     "note": "",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "摘要",
+     "sn": "61%",
+     "sn_ci": "45% to 74%",
+     "sp": "84%",
+     "sp_ci": "69%to 92%"
+    }
+   ],
+   "note": ""
+  },
+  "joint-line-tenderness": {
+   "rows": [
+    {
+     "pmid": "25724195",
+     "cite": "Smith 2015",
+     "journal": "Evid Based Med",
+     "doi": "10.1136/ebmed-2014-110160",
+     "n": "9 篇／1234 人",
+     "scope": "成人半月板破裂",
+     "note": "",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "摘要",
+     "sn": "83%",
+     "sn_ci": "73% to 90%",
+     "sp": "83%",
+     "sp_ci": "61% to 94%"
+    }
+   ],
+   "note": ""
+  },
+  "thessaly-test": {
+   "rows": [
+    {
+     "pmid": "25724195",
+     "cite": "Smith 2015",
+     "journal": "Evid Based Med",
+     "doi": "10.1136/ebmed-2014-110160",
+     "n": "9 篇／1234 人",
+     "scope": "Thessaly 20°",
+     "note": "原頁引用的是 Goossens 2015 單篇研究",
+     "flags": [],
+     "level": "摘要",
+     "sn": "75%",
+     "sn_ci": "53% to 89%",
+     "sp": "87%",
+     "sp_ci": "65% to 96%"
+    }
+   ],
+   "note": ""
+  },
+  "ottawa-knee-rules": {
+   "rows": [
+    {
+     "pmid": "27693100",
+     "cite": "Décary 2017",
+     "journal": "Phys Ther Sport",
+     "doi": "10.1016/j.ptsp.2016.08.002",
+     "n": "17 篇系統性回顧",
+     "scope": "膝部骨折篩檢",
+     "note": "依 2 篇系統性回顧",
+     "flags": [
+      "回顧的回顧"
+     ],
+     "level": "摘要",
+     "lrn": "0.05"
+    },
+    {
+     "pmid": "32222797",
+     "cite": "Sims 2020",
+     "journal": "Eur Radiol",
+     "doi": "10.1007/s00330-020-06804-x",
+     "n": "8 篇／7385 人",
+     "scope": "成人急性膝傷",
+     "note": "",
+     "flags": [],
+     "level": "摘要",
+     "sn": "0.99",
+     "sn_ci": "0.97 to 1.00",
+     "sp": "0.49",
+     "sp_ci": "0.47 to 0.51",
+     "lrp": "1.86",
+     "lrp_ci": "1.72 to 2.01",
+     "lrn": "0.07",
+     "lrn_ci": "0.02 to 0.24"
+    },
+    {
+     "pmid": "37215241",
+     "cite": "Kazemi 2023",
+     "journal": "Arch Acad Emerg Med",
+     "doi": "10.22037/aaem.v11i1.1934",
+     "n": "18 篇／6702 人",
+     "scope": "膝部外傷",
+     "note": "",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "摘要",
+     "sn": "0.98",
+     "sn_ci": "0.96-0.99",
+     "sp": "0.43",
+     "sp_ci": "0.42-0.45",
+     "lrp": "1.56",
+     "lrp_ci": "1.39-1.75",
+     "lrn": "0.12",
+     "lrn_ci": "0.05-0.26"
+    }
+   ],
+   "note": ""
+  },
+  "valgus-stress-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。"
+  },
+  "apleys-test": {
+   "rows": [],
+   "note": "找到的統合分析，摘要都沒有這個測試的數字（全文未查）。"
+  },
+  "hoovers-sign": {
+   "rows": [],
+   "note": "Patwal 2023 系統性回顧（PMID 36868109）涵蓋功能性無力的徵象，但摘要沒有 Hoover 的個別數字；PubMed Central 沒有全文，全文未查。"
+  }
+ }
+}

@@ -23,7 +23,7 @@
   "structure": "Tibiofemoral joint and patellofemoral joint. Reference values on the page: flexion 135°, extension 15°, internal rotation 20-30°, external rotation 30-40°.",
   "procedure": "Flexion: supine, hip flexed 90° and fixated at the distal femur, other hand on the distal tibia, flex maximally, assess end-feel. Extension: supine, leg flat, fixate the distal femur, grasp the distal tibia from medial (allows the screw-home mechanism) and extend. Rotation: supine, hip and knee 90°, lock the talocrural joint in maximal dorsiflexion and use the foot as lever for internal and external rotation. Patella: leg fully extended, glide medially with both thumbs, laterally with the index fingers, distally with index finger and thumb or the pisiform, proximally with index finger and thumb.",
   "positive": "Not a positive/negative test: compare range with reference values and the other side; note end-feel.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a", "reliability": "inter-rater 'acceptable to excellent' by vision or goniometer (van Trijffel et al. 2010); 'good to excellent' inter- and intra-rater with digital goniometers and smartphone inclinometers (Mehta et al. 2017); no numbers given"},
   "notes": "Reliability: van Trijffel et al. 2010 systematic review found acceptable to excellent inter-rater reliability for knee flexion/extension by vision or goniometer; Mehta et al. 2017 found digital goniometers and smartphone inclinometers good to excellent and consistently superior to analog devices. The page's end-feel table is not in the API text. Reference values cited from Soucie 2011 and McKay 2017.",
   "status": "ok"
  },
@@ -121,7 +121,7 @@
   "structure": "Knee joint capsule / suprapatellar pouch; medial and lateral parapatellar gutters.",
   "procedure": "Patient supine with the knee extended. Brush 2-3 times over the medial knee from distal to proximal, then with the other hand brush 2-3 times down the lateral side from proximal to distal.",
   "positive": "A wave of fluid appears and bulges on the medial-distal side of the knee.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Sturgill et al. 2009, inter-rater kappa 0.75 (agreement = same grade or one grade apart)"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Sturgill et al. 2009, inter-rater kappa 0.75 (agreement = same grade or one grade apart)", "reliability": "inter-rater κ 0.75 (Sturgill et al. 2009)"},
   "notes": "Page rates moderate clinical value. Alternative: patellar tap / ballottement test.",
   "status": "ok"
  },
