@@ -24,11 +24,15 @@
   "en": "Functional Tests, Scales and Exercise Prescription Tools",
   "slugs": [
    "timed-up-and-go-test",
+   "4-stage-balance-test",
    "falls-efficacy-scale",
    "harvard-step-test",
    "astrand-bike-test",
    "karvonen-formula",
-   "holten-diagram"
+   "borg-rating-of-perceived-exertion",
+   "holten-diagram",
+   "visual-analogue-scale",
+   "lower-extremity-functional-scale"
   ]
  },
  {

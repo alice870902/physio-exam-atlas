@@ -1,0 +1,22 @@
+[
+ {
+  "slug": "hoovers-sign",
+  "id": 30308,
+  "title": "Hoover's Sign",
+  "link": "https://www.physiotutors.com/wiki/hoovers-sign/",
+  "youtube_ids": [],
+  "purpose": "Bedside test to help distinguish functional (non-organic) leg weakness from weakness caused by a pyramidal-tract lesion (e.g. stroke). Use it when a patient reports weakness of one leg and the neurological findings do not fully add up; it does not replace a full neurological examination.",
+  "structure": "Automatic (involuntary) hip extension of one leg during resisted hip flexion of the other leg, compared with voluntary hip extension; looks for internal inconsistency between deliberate and automatic movement.",
+  "procedure": "Patient supine with both legs straight. First assess voluntary hip flexion and extension on both sides; the test is useful when one leg is weak (particularly voluntary hip extension) and the opposite leg is strong enough. Place one hand beneath the weak heel and the other on the front of the stronger thigh, ask the patient to lift the stronger leg against your downward resistance, and compare the weak leg's automatic downward pressure with its voluntary extension strength. Then switch: monitor beneath the stronger heel while resisting attempted lifting of the weak leg, and note whether the expected downward pressure is reduced or absent. Raising the contralateral leg by 10 cm was enough in one study (Kobori et al. 2007).",
+  "positive": "Positive: automatic extension of the weak leg is stronger than its voluntary extension, which supports functional weakness. Negative: no heel pressure during the contralateral lift, which fits organic weakness but can also occur when the sign is not informative. A positive sign supports a functional disorder; a negative sign does not rule it out.",
+  "accuracy": {
+   "sensitivity": "63% (95% CI 24-91)",
+   "specificity": "100% (95% CI 97-100)",
+   "lr_plus": "not reported",
+   "lr_minus": "not reported",
+   "source": "McWhirter et al. 2011 (prospective unblinded cohort; 337 suspected-stroke patients, 124 with leg weakness, 8 functional)"
+  },
+  "notes": "Text-only page (no video). The weakness is real for the patient and does not mean pretending; functional weakness can coexist with another neurological condition. The sensitivity is imprecise because only 8 functional cases were included. Interpretation is difficult with pain-limited movement, hemispatial neglect or insufficient strength in the opposite leg. In 33 patients with one-leg weakness the sign was non-diagnostic in 16 (strong hip extensors) and 2 (strong hip flexors) and misleading in 2 functional cases; it should not be used to infer whether symptoms are intentional (Sonoo 2004). The hip abductor sign classified all 33 correctly (small sample). Sonoo's modified manoeuvre (downward force on the lifted leg, upward force on the unlifted leg, like a break test) depends less on feeling the pressure; avoid asking for a voluntary downward press of the unlifted leg beforehand (Sonoo 2026). Combine with other positive signs: hip abductor sign, drift without pronation, dragging gait, give-way weakness, co-contraction (Stone et al. 2016). A review of 14 positive signs found variable sensitivity (8-100%) but high specificity (92-100%); class III evidence, only two blinded studies, none reporting inter-rater reliability (Daum et al. 2014). Misdiagnosis of functional neurological symptoms averaged 4% in studies since 1970 (Stone et al. 2005). Not to be confused with the respiratory Hoover's sign (inward movement of the lower rib margin on inspiration in obstructive airway disease).",
+  "status": "ok"
+ }
+]

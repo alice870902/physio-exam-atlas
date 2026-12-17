@@ -16,15 +16,15 @@
  {
   "slug": "patricks-test",
   "id": 8669,
-  "title": "Patrick's Test / FABER Test / Figure Four Test for Hip OA & SIJ Pain",
+  "title": "Patrick's Test / FABER Test / Figure Four Test",
   "link": "https://www.physiotutors.com/wiki/patricks-test/",
   "youtube_ids": ["89Qiht82zmg"],
-  "purpose": "Assess limited hip range in horizontal adduction (commonly limited in hip osteoarthritis) and provoke pain from the hip or the sacroiliac joint.",
-  "structure": "Hip joint (Flexion-ABduction-External Rotation position) and sacroiliac joint; pain usually felt in the Fortin area/posterior SIJ line for SIJ pain or in the groin for hip pain.",
-  "procedure": "Patient supine, examiner on the affected side. The patient flexes the ipsilateral knee and places the medial heel against the other knee. The examiner fixates the contralateral ASIS while the patient lowers the ipsilateral knee toward the table as far as possible, foot staying on the other knee. Finally the examiner applies overpressure at the ipsilateral knee of 15 kg for 5 seconds.",
-  "positive": "Reproduction of the patient's familiar pain (Fortin area/posterior SIJ line for SIJ, groin for hip).",
-  "accuracy": {"sensitivity": "50% (for SIJ pain)", "specificity": "56% (for SIJ pain)", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Schneider et al. 2020 (SIJ); reliability: intra-rater ICC 0.93 Ross et al. 2003, inter-rater kappa 0.47 Sutlive et al. 2008"},
-  "notes": "Page rates it weak clinical value both as a hip provocation test (low inter-rater reliability) and as an SIJ test. Also part of the Cluster of Sutlive for hip OA; listed as an adductor longus length test on the Ely's page.",
+  "purpose": "Pain provocation test for the hip and the sacroiliac joint (SIJ), and a quick measure of hip range of motion. The page sums it up as sensitive but not specific for pathology inside the hip joint, with no meaningful diagnostic value on its own for SIJ pain.",
+  "structure": "Hip joint in Flexion-ABduction-External Rotation (FABER) and the sacroiliac joint; groin or front-of-hip pain is read as hip, pain around the posterior SIJ line (Fortin area) as SIJ.",
+  "procedure": "Patient supine; examiner stands on the side to be tested. The patient flexes the knee of the tested leg and places the heel or lateral malleolus against the opposite knee (figure-four position). The examiner fixates the opposite ASIS while the patient lowers the tested knee towards the table as far as possible, the foot staying against the other knee. Finally the examiner applies overpressure of about 15 kg on the tested knee for 5 seconds.",
+  "positive": "Reproduction of the patient's familiar pain. Pain in the groin or front of the hip is usually interpreted as coming from the hip joint; pain over the back of the pelvis around the posterior SIJ line (Fortin area) as SIJ pain. A knee that stays clearly higher than on the other side, without pain, shows limited hip mobility.",
+  "accuracy": {"sensitivity": "57% (hip OA); 82% (intra-articular); 50% (SIJ)", "specificity": "77% (hip OA); low, no test in the study above 32% (intra-articular); 56% (SIJ)", "lr_plus": "1.9 (hip OA); 1.14 (SIJ)", "lr_minus": "0.61 (hip OA); 0.89 (SIJ)", "source": "Sutlive et al. 2008 (hip OA, radiographic); Maslowski et al. 2010 (intra-articular hip pathology); Schneider et al. 2020 (SIJ pain, intra-articular block); reliability: test-retest ICC 0.93 Ross et al. 2003"},
+  "notes": "Hip OA: a positive test raises the probability only a little; the Cluster of Sutlive does much better (at least 4 of its 5 findings: LR+ 24.3; Sutlive et al. 2008). Intra-articular hip pathology (e.g. FAI or a labral tear): it picks up most cases but is positive in many patients without it, so use it to screen, not to confirm (Maslowski et al. 2010). SIJ pain: in two studies with a diagnostic block as reference, neither FABER nor any other single SIJ test had worthwhile diagnostic value (Dreyfuss et al. 1996; Schneider et al. 2020). Reliability as a range-of-motion test: test-retest ICC 0.93 in healthy young men tested by an inexperienced examiner after a 15-minute instruction (Ross et al. 2003). Page revised by Physiotutors on 2026-12-07; the earlier version also gave inter-rater kappa 0.47 (Sutlive 2008), which is no longer on the page. Listed as an adductor longus length test on the Ely's page.",
   "status": "ok"
  },
  {

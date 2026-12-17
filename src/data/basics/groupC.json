@@ -1,0 +1,82 @@
+[
+ {
+  "slug": "4-stage-balance-test",
+  "id": 30303,
+  "title": "4-Stage Balance Test",
+  "link": "https://www.physiotutors.com/wiki/4-stage-balance-test/",
+  "youtube_ids": [],
+  "purpose": "Quick static balance screen for community-dwelling older adults, part of the CDC STEADI fall-prevention toolkit together with the Timed Up and Go test and the 30-second chair stand test. Used especially after a yes to a STEADI screening question (falls, feeling unsteady, worry about falling) to decide who needs a fuller fall-risk assessment and balance training.",
+  "structure": "Static standing balance with eyes open and without a cane or walker; needs only a stopwatch and about two minutes.",
+  "procedure": "Four progressively harder positions: feet side by side; semi-tandem (the instep of one foot touches the big toe of the other); tandem (one foot in front of the other, heel touching toes); one-leg stance. Describe and demonstrate each position, stand next to the patient and hold their arm while they take the position; when they are steady, let go and start the stopwatch, staying ready to help. If the position is held for 10 seconds without moving the feet or needing support, go on to the next one; if not, stop the test (CDC STEADI 2017).",
+  "positive": "Record the time held in each attempted position (up to 10 s) and the last position completed. CDC: an older adult who cannot hold the tandem stance for at least 10 seconds is at increased risk of falling; consider referral to physical therapy for gait and balance exercises or to an evidence-based fall-prevention program. Abnormal STEADI tests call for a multicomponent approach (medication, vision, feet, footwear, home safety; Coulter et al. 2024).",
+  "accuracy": {
+   "sensitivity": "not reported (for this test alone)",
+   "specificity": "not reported (for this test alone)",
+   "lr_plus": "not reported",
+   "lr_minus": "not reported",
+   "source": "CDC STEADI 2017 (10-s tandem threshold); STEADI toolkit as a whole: Nithman et al. 2019"
+  },
+  "notes": "Text-only page (no video). Reliability figures cover the 4-stage balance test, TUG and 30-s chair stand together: inter-rater ICC 0.84-1.00 and intra-rater ICC 0.77-1.00, in person and by video (Jasper et al. 2025); the related FICSIT balance scale had test-retest r = 0.66 over 3-4 months (Rossiter-Fornoff et al. 1995). Prediction: no single test showed strong post-test probability for falls in community-dwelling older adults (Lusardi et al. 2017); with up to 30 s per stance, shorter tandem and single-leg stance times were associated with falls over 6 months (de Abreu et al. 2024). STEADI as a whole (77 older adults): sensitivity 73-80% in community-dwellers and 56-62% in retirement-facility residents (Nithman et al. 2019) - figures for the whole toolkit, not this test alone. Passing does not exclude fall risk; 10 s may be too easy for fitter older adults (the authors suggested testing at least 23 s; de Abreu et al. 2024). Static balance only (no walking, turning, dual-task or reactive balance); combine with TUG, chair stand, fall history and medication review. ⚠ The text cites Loonlawong et al. 2022 (passing does not exclude fall risk), but that paper is missing from the page's reference list.",
+  "status": "ok"
+ },
+ {
+  "slug": "borg-rating-of-perceived-exertion",
+  "id": 30314,
+  "title": "Borg Rating of Perceived Exertion",
+  "link": "https://www.physiotutors.com/wiki/borg-rating-of-perceived-exertion/",
+  "youtube_ids": [],
+  "purpose": "Scale on which the patient rates how hard exercise feels (rating of perceived exertion, RPE); used to set and adjust exercise intensity without a lab test, monitor how a session is tolerated and make progress visible (cardiac and pulmonary rehabilitation, strength and conditioning, return to sport), also when heart rate is hard to interpret.",
+  "structure": "Perceived exertion of the whole body (breathing, muscle fatigue, general strain). Two versions: Borg RPE 6-20 (6 = no exertion, 20 = maximal exertion) and the Borg CR10 0-10 category-ratio scale, often used for breathlessness, muscle effort and pain during exercise.",
+  "procedure": "Show the scale with its verbal anchors and ask the patient to rate the overall effort of the whole body; explain there are no right or wrong answers. Ask during exercise (ideally at the end of each stage or at fixed time points) and again at the end of the session. Record the number with the exercise, load and time, and use the same scale version, instructions and timing every time. Do a few practice rounds first: ratings become more consistent after a learning period.",
+  "positive": "n/a (rating scale). Higher number = higher perceived effort. In 2,560 incremental exercise tests, RPE 10.8 matched the lactate threshold and 13.6 the individual anaerobic threshold on average; the authors suggested RPE 11-13 for less trained people and 13-15 for more intense but still aerobic training (Scherr et al. 2013). A review placed RPE 10-11 at the ventilatory threshold and 13-15 at the respiratory compensation threshold (Bok et al. 2022). Session-RPE (Foster et al. 2001): a modified 0-10 rating of the whole session collected 30 min after exercise, multiplied by session minutes = training load.",
+  "accuracy": {
+   "sensitivity": "n/a",
+   "specificity": "n/a",
+   "lr_plus": "n/a",
+   "lr_minus": "n/a",
+   "source": "n/a (rating scale; Borg 1982)"
+  },
+  "notes": "Text-only page (no video). ⚠ The 6-20 scale with its verbal anchors and the threshold figure are images, not in the page text, so the anchor wording is not reproduced here. Validity: RPE correlated with heart rate (r = 0.74) and blood lactate (r = 0.83) and was not significantly influenced by sex, age or exercise mode (Scherr et al. 2013). Reliability: ICC above 0.86 one week apart in a small cycling study of people with mild to moderate multiple sclerosis and 11 controls; correlation with oxygen uptake r = 0.69 (Cleland et al. 2016). Spinal cord injury: only low to very low confidence evidence, use with care (van der Scheer et al. 2018). Both versions correlated about 0.98 with workload during cycling (Borg & Kaijser 2006). RPE is subjective (mood, motivation, heat, training level), so compare a patient with their own earlier ratings. Helpful with beta-blockers, which make heart-rate targets unreliable (Eston & Connolly 1996). Children: the pictorial OMNI scale was more reliable than the Borg scale in adolescent girls (ICC 0.95 vs 0.78; Pfeiffer et al. 2002). Resistance training: OMNI-RES (Petro et al. 2025). Related: Karvonen formula.",
+  "status": "ok"
+ },
+ {
+  "slug": "visual-analogue-scale",
+  "id": 30360,
+  "title": "Visual Analogue Scale (VAS)",
+  "link": "https://www.physiotutors.com/wiki/visual-analogue-scale/",
+  "youtube_ids": [],
+  "purpose": "Quantify pain intensity at baseline, track change during treatment and compare a patient with themselves over time. One dimension only (intensity): it does not show how much pain interferes with daily life, sleep or mood.",
+  "structure": "Pain intensity on a horizontal line, usually 100 mm, left end 'no pain', right end 'worst pain imaginable'; for pain right now or over a defined period (e.g. the last 24 hours or the last week).",
+  "procedure": "Give a printed 100 mm line without numbers or tick marks. Define the time frame clearly (pain now, average pain, or worst pain in the last week). The patient draws a vertical mark; the distance in millimetres from the left end is the score (0-100). Use the same time frame and format at every visit, and check that a printed line is still exactly 100 mm.",
+  "positive": "n/a (rating scale). 0 = no pain, 100 mm = worst pain (some clinics report 0-10 cm). Cut-offs are debated: in 456 patients with chronic musculoskeletal pain, up to 3.4 (0-10 scale) was best described as mild, 3.5-7.4 as moderate and 7.5 or higher as severe, but the authors found no universally accepted cut-offs and doubted classifying a single score (Boonstra et al. 2014). Use the number mainly to follow change in the same patient.",
+  "accuracy": {
+   "sensitivity": "n/a",
+   "specificity": "n/a",
+   "lr_plus": "n/a",
+   "lr_minus": "n/a",
+   "source": "n/a (rating scale)"
+  },
+  "notes": "Text-only page (no video). Reliability: ICC 0.97 for paired scores in emergency-department acute pain, 90% of repeats within 9 mm, more reproducible at the extremes (Bijur et al. 2001); in neck pain, test-retest ICC 0.58-0.93 for the VAS and the NPRS with an MDC of 2.6-4.1 points (Modarresi et al. 2021). MCID: acute pain 9 mm (Kelly 1998) and 12 mm, not differing by severity (Kelly 2001); postoperative 9.9 mm (Myles et al. 2017); chronic pain on an 11-point NRS about 2 points or 30% (Farrar et al. 2001); neck pain 1.5-2.5 points (Modarresi et al. 2021). ⚠ For the neck-pain MDC (2.6-4.1) and clinically important difference (1.5-2.5) the page does not say whether 'points' are on a 0-10 or 0-100 scale, and the figures pool the VAS and the NPRS. Low back pain: a COSMIN-based review found no scale superior; all VAS properties were supported by no, low or very low quality evidence (Chiarotto et al. 2019). The ~10 mm differences from acute and postoperative studies are not a universal threshold; consider measurement error, absolute and percentage change and the patient's overall impression, and use two or more methods in chronic pain (Dworkin et al. 2008). Pair with a function measure; a spoken 0-10 NPRS is an alternative when a paper line cannot be used (one format per patient). Group analysis: Wilcoxon or Mann-Whitney is often enough without covariates; whether the VAS is ordinal or ratio is still debated (Heller et al. 2016).",
+  "status": "ok"
+ },
+ {
+  "slug": "lower-extremity-functional-scale",
+  "id": 30361,
+  "title": "Lower Extremity Functional Scale (LEFS)",
+  "link": "https://www.physiotutors.com/wiki/lower-extremity-functional-scale/",
+  "youtube_ids": [],
+  "purpose": "Patient-reported questionnaire on how much a lower-limb problem limits daily activities; used to describe baseline function, monitor change during rehabilitation and judge whether a change is real and meaningful. One tool for hip, knee, ankle and foot conditions.",
+  "structure": "20 daily activities (e.g. walking, climbing stairs, getting in and out of the bath, hopping or running) rated for difficulty because of the lower-limb problem. Developed and tested in 107 patients with lower extremity musculoskeletal dysfunction in 12 outpatient physical therapy clinics (Binkley et al. 1999).",
+  "procedure": "Give the questionnaire at the first visit and at fixed follow-ups (e.g. weekly or every four weeks). The patient rates the difficulty of each of the 20 activities; check that no item is left blank before the patient leaves. A 10-item short version (LEFS-10) correlated strongly with the 20-item version in knee osteoarthritis (rho = 0.92; Oliveira et al. 2026).",
+  "positive": "n/a (questionnaire). Each item 0-4, total 0-80, higher = better function; can be expressed as (score / 80) x 100%. Change: MDC 6 points (pooled, 90% confidence level) and MCID 9 points (original study and pooled review) (Binkley et al. 1999; Mehta et al. 2016).",
+  "accuracy": {
+   "sensitivity": "n/a",
+   "specificity": "n/a",
+   "lr_plus": "n/a",
+   "lr_minus": "n/a",
+   "source": "n/a (questionnaire)"
+  },
+  "notes": "Text-only page (no video). ⚠ The page gives a pooled MDC of 6 points but then says MDC values ranged 8.1-15.3 across reassessment intervals and patient groups (both attributed to Mehta et al. 2016); the pooled value lies below that whole range, so check the review before quoting an MDC. A later review found wide MDC and MCID ranges across 11 language versions, diagnoses and timeframes and advised interpreting them in context (Zhang et al. 2025): use the value for your population. Reliability: test-retest ICC 0.94 (Binkley et al. 1999); 0.85-0.99 across 27 studies (Mehta et al. 2016). Validity: SF-36 physical function r = 0.80, physical component score r = 0.64 (Binkley et al. 1999); above 0.7 with similar constructs (Mehta et al. 2016). Responsiveness: effect sizes consistently above 0.8; more sensitive to change than the SF-36 in the original study. Italian version ICC 0.91, AUC 0.97 for responsiveness (Cacchio et al. 2010); German version after hip or knee replacement ICC 0.98, no floor or ceiling effect for the total but floor effects for items 16-19 at baseline, and factor analysis suggested more than one construct (Naal et al. 2015). Lower extremity fractures: content validity inconsistent, very low quality evidence (Ratter et al. 2022). Pair with a pain measure and a performance test; add sport-specific assessment for high-level athletes; use the same version and language at every time point.",
+  "status": "ok"
+ }
+]

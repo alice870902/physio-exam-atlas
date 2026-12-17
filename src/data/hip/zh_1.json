@@ -98,11 +98,11 @@
  {
   "slug": "patricks-test",
   "title_zh": "Patrick's 測試（FABER／四字測試） Patrick's Test",
-  "purpose_zh": "評估髖關節水平內收 (horizontal adduction) 方向的活動受限（髖退化性關節炎常見），也可作為髖關節或薦髂關節 (sacroiliac joint, SIJ) 的疼痛誘發測試。",
-  "structure_zh": "髖關節（屈曲-外展-外轉 Flexion-ABduction-External Rotation 位置）與薦髂關節；SIJ 疼痛通常出現在 Fortin 區／SIJ 後關節線，髖關節疼痛則在鼠蹊。",
-  "procedure_zh": "病人仰臥，檢查者站患側。病人屈曲同側膝蓋，把腳跟內側靠在對側膝上。檢查者固定對側髂前上棘 (ASIS)，病人盡量把同側膝蓋往床面放下，腳底保持貼在對側膝上。最後檢查者在同側膝施加 15 公斤的加壓 (overpressure) 持續 5 秒。",
-  "positive_zh": "重現病人熟悉的疼痛（SIJ：Fortin 區／後關節線；髖：鼠蹊）。",
-  "notes_zh": "信度：Ross 等人 (2003) 施測者內 ICC 0.93（良好）；Sutlive 等人 (2008) 作為髖關節誘發測試的施測者間 kappa 僅 0.47，原頁因此認為作為誘發測試臨床價值弱。SIJ 診斷：Schneider 等人 (2020) 敏感度 50%、特異度 56%，臨床價值同樣弱。另為 Sutlive 組合 (Cluster of Sutlive) 的一部分；Ely's 測試頁面把它列為內收長肌 (adductor longus) 長度測試。",
+  "purpose_zh": "髖關節與薦髂關節 (sacroiliac joint, SIJ) 的疼痛誘發測試，也可快速評估髖關節活動度。原頁總結：對髖關節內病灶 (intra-articular hip pathology) 敏感但不特異；單獨用來診斷 SIJ 疼痛沒有實質價值。",
+  "structure_zh": "髖關節在屈曲-外展-外轉 (Flexion-ABduction-External Rotation, FABER) 位置，以及薦髂關節；鼠蹊或髖前方痛判為髖關節，骨盆後方、SIJ 後關節線（Fortin 區）附近痛判為 SIJ。",
+  "procedure_zh": "病人仰臥，檢查者站在受測側。病人屈曲受測側膝蓋，把腳跟或外踝靠在對側膝上，呈「4」字形。檢查者固定對側髂前上棘 (ASIS)，病人盡量把受測側膝蓋往床面放下，腳保持靠在對側膝上。最後檢查者在受測側膝施加約 15 公斤的加壓 (overpressure)，持續 5 秒。",
+  "positive_zh": "重現病人熟悉的疼痛即為陽性。鼠蹊或髖前方痛通常解讀為來自髖關節；骨盆後方、SIJ 後關節線（Fortin 區）附近痛解讀為 SIJ 疼痛。膝蓋明顯比對側高但不痛，代表髖關節活動度受限。",
+  "notes_zh": "髖退化性關節炎 (hip OA)：陽性只稍微提高機率；Sutlive 組合 (Cluster of Sutlive) 好得多，5 項中至少 4 項陽性時陽性概似比 24.3（Sutlive 等人 2008）。髖關節內病灶（如股髖夾擠 FAI、盂唇撕裂 labral tear）：多數病例會陽性，但很多沒有病灶的人也陽性，適合篩檢、不適合確診（Maslowski 等人 2010）。SIJ 疼痛：兩篇以診斷性阻斷注射為標準的研究中，FABER 與任何單一 SIJ 測試都沒有實質診斷價值（Dreyfuss 等人 1996；Schneider 等人 2020）。信度：作為活動度測試，健康年輕男性由受過 15 分鐘指導的新手檢查者施測，重測 ICC 0.93（Ross 等人 2003）。原頁 2026-12-07 改版；舊版另有 Sutlive 2008 施測者間 kappa 0.47，新版已無。Ely's 測試頁面把它列為內收長肌 (adductor longus) 長度測試。",
   "tags": [
    "退化性關節炎 OA",
    "薦髂關節 SIJ",

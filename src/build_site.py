@@ -41,7 +41,7 @@ THEMES = [
     {"id": "motor", "zh": "肌力、肌肉長度與動作控制", "en": "Strength, Muscle Length & Motor Control",
      "cats": ["*.scap", "*.length", "lumbar.instab", "cervical.motor"]},
     {"id": "neuro", "zh": "神經、神經動力學與卡壓", "en": "Nerve, Neurodynamics & Entrapment",
-     "cats": ["*.tos", "*.piri", "*.radic", "*.stenosis", "elbow.cubital", "ankle.nerve", "screen.cranial", "screen.umn", "wrist.cts", "wrist.ultt", "cervical.myelo"]},
+     "cats": ["*.tos", "*.piri", "*.radic", "*.stenosis", "elbow.cubital", "ankle.nerve", "screen.cranial", "screen.umn", "screen.fnd", "wrist.cts", "wrist.ultt", "cervical.myelo"]},
     {"id": "sij", "zh": "薦髂關節與骨盆", "en": "Sacroiliac Joint & Pelvis", "cats": ["*.sij"]},
     {"id": "rtp", "zh": "功能與回場測試", "en": "Functional & Return-to-Play Testing", "cats": ["*.rtp"]},
     {"id": "treat", "zh": "治療決策與運動治療", "en": "Treatment Decisions & Exercise",

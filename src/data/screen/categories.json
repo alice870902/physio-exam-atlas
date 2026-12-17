@@ -3,6 +3,8 @@
    "slugs": ["olfactory-nerve", "optic-nerve", "oculomotor-nerve", "trochlear-nerve", "abducens-nerve", "trigeminal-nerve", "facial-nerve", "vestibulocochlear-nerve", "glossopharyngeal-nerve", "vagus-nerve", "accessory-nerve", "hypoglossal-nerve"]},
   {"id": "umn", "zh": "上運動神經元徵象", "en": "Upper Motor Neuron Signs",
    "slugs": ["hoffmanns-sign", "inverted-supinator-sign", "babinski-sign"]},
+  {"id": "fnd", "zh": "功能性神經徵象：Hoover 徵象", "en": "Functional Neurological Signs: Hoover's Sign",
+   "slugs": ["hoovers-sign"]},
   {"id": "cspine", "zh": "頸椎骨折決策規則", "en": "Cervical Spine Fracture Rules",
    "slugs": ["canadian-c-spine-rules", "nexus-criteria"]},
   {"id": "spine", "zh": "胸腰椎壓迫性骨折篩檢", "en": "Thoracolumbar Compression Fracture Screening",
