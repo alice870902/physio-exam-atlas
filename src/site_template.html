@@ -223,8 +223,24 @@ td.rc a{color:var(--teal);font-weight:700}
 .recent td small{display:block;color:var(--muted);font-size:11.5px}
 .recent td.cite a{font-weight:700;color:var(--teal)}
 .recent td.nt{color:var(--muted);font-size:12px;max-width:220px}
-.recent .flag{display:inline-block;margin:4px 4px 0 0;padding:1px 8px;border-radius:999px;background:var(--orange-soft);color:var(--orange);font-size:11px}
-.recent .flag.ok{background:var(--teal-soft);color:var(--teal)}
+.flag{display:inline-block;margin:4px 4px 0 0;padding:1px 8px;border-radius:999px;background:var(--orange-soft);color:var(--orange);font-size:11px}
+.flag.ok{background:var(--teal-soft);color:var(--teal)}
+/* 主訴入口（2026-12-17 膝部試點）：部位面板最上方一排按鈕＋依據 */
+.cc{margin-bottom:12px}
+.cc[hidden]{display:none}
+.ccbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.ccbar .lbl{font-size:12.5px;color:var(--muted);margin-right:2px}
+.ccbar button{border:1px solid var(--line);background:var(--white);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:14px;line-height:1.3}
+.ccbar button:hover{border-color:var(--teal)}
+.ccbar button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--paper);font-weight:700}
+.cc>.source{font-size:12.5px;color:var(--muted);margin:0}
+.ccinfo{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.ccinfo h4{font-size:12.5px;color:var(--teal);font-family:var(--sans);font-weight:700;margin:0 0 6px}
+.ccinfo ul{margin:0 0 12px;padding-left:1.2em;font-size:14px}
+.ccinfo li{margin-bottom:6px}
+.ccinfo li a{color:var(--teal);white-space:nowrap}
+.ccinfo li small{display:block;color:var(--muted);font-size:12px}
+.ccinfo .source{font-size:12.5px;color:var(--muted);margin:0 0 4px}
 .calc{margin-top:14px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:10px}
 .calc .row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:14px}
 .calc input,.calc select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
@@ -345,7 +361,7 @@ footer{padding:32px 0 48px;color:var(--muted);font-size:13px;border-top:1px soli
       <div class="bar"><h3>依部位選擇測試</h3><small id="regionCount"></small></div>
       <div class="split">
         <div class="side"><h4>部位與主題</h4><div class="list" id="regionList"></div></div>
-        <div class="main"><div class="rows" id="regionRows"></div><div class="detail" id="regionDetail"></div></div>
+        <div class="main"><div class="cc" id="regionCC" hidden></div><div class="rows" id="regionRows"></div><div class="detail" id="regionDetail"></div></div>
       </div>
     </div>
   </div>
@@ -601,13 +617,46 @@ const regionP = makePanel($('regionRows'), $('regionDetail'));
 let curRegion = R[0].id, curCat = '';
 $('regionList').innerHTML = R.map(r => `<details data-r="${r.id}"><summary><button data-r="${r.id}"><span>${esc(r.zh)} ${esc(r.en)}</span><small>${r.n} 支</small></button></summary>
   <div class="sub"><button data-r="${r.id}" data-c=""><span>全部主題</span><small>${r.n}</small></button>${r.cats.map(c => `<button data-r="${r.id}" data-c="${c.id}"><span>${esc(c.zh)}</span><small>${c.n}</small></button>`).join('')}</div></details>`).join('');
+let curCC = '';
+function ccInfo(r, c){
+  const name = s => (byKey[r.id + '/' + s] || {}).name_zh || s;
+  const link = s => `<a href="#test-${r.id}/${esc(s)}" data-k="${r.id}/${esc(s)}">— ${esc(name(s))}</a>`;
+  return `<div class="ccinfo">
+    <h4>原頁依據（Physiotutors，中文轉述）</h4><ul>${c.basis.map(b => `<li>${esc(b.zh)} ${link(b.slug)}</li>`).join('')}</ul>
+    ${c.papers.length ? `<h4>論文依據（摘要，中文轉述）</h4><ul>${c.papers.map(p => `<li>${esc(p.zh)} <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">— ${esc(p.cite)}</a><small>${esc(p.journal)}・${esc(p.design)}</small>${p.flags.map(f => `<span class="flag">${esc(f)}</span>`).join('')}</li>`).join('')}</ul>` : ''}
+    ${c.note ? `<p class="source">${esc(c.note)}</p>` : ''}
+    <p class="source">下方列出這個主訴底下的 ${c.slugs.length} 個測試；再點一次同一個按鈕回到全部。</p></div>`;
+}
+function renderCC(rid){
+  const r = regionById[rid], el = $('regionCC');
+  if (!r.complaints || !r.complaints.length) { el.hidden = true; el.innerHTML = ''; return; }
+  const c = curCC ? r.complaints.find(x => x.id === curCC) : null;
+  el.hidden = false;
+  el.innerHTML = `<div class="ccbar"><span class="lbl">依主訴找測試</span>${r.complaints.map(x => `<button data-cc="${x.id}" aria-pressed="${x.id === curCC}">${esc(x.zh)}</button>`).join('')}</div>`
+    + (c ? ccInfo(r, c) : `<p class="source">試點（${esc(r.cc_checked)}）：每個主訴底下的測試只根據 Physiotutors 原頁句子或論文。${esc(r.cc_skipped)}</p>`);
+}
+function selectCC(id, pick){
+  const r = regionById[curRegion], c = (r.complaints || []).find(x => x.id === id);
+  if (!c || curCC === id) { curCC = ''; selectRegion(curRegion, ''); return; }
+  curCC = id; curCat = '';
+  $('regionList').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  const items = c.slugs.map(s => byKey[curRegion + '/' + s]).filter(Boolean);
+  $('regionCount').textContent = `${r.zh} · 主訴：${c.zh} · ${items.length} 個檢查`;
+  renderCC(curRegion);
+  regionP.set(items, pick);
+}
+$('regionCC').addEventListener('click', e => {
+  const b = e.target.closest('button[data-cc]'); if (b) { selectCC(b.dataset.cc); return; }
+  const a = e.target.closest('a[data-k]'); if (a && byKey[a.dataset.k]) { e.preventDefault(); regionP.show(byKey[a.dataset.k], true); }
+});
 function selectRegion(rid, cid, pick){
-  curRegion = rid; curCat = cid || '';
+  curRegion = rid; curCat = cid || ''; curCC = '';
   $('regionList').querySelectorAll('details').forEach(d => d.open = d.dataset.r === rid);
   $('regionList').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.r === rid && (b.dataset.c ?? '') === curCat));
   const items = T.filter(t => t.region === rid && (!curCat || t.cat === curCat));
   const r = regionById[rid], c = curCat ? r.cats.find(x => x.id === curCat) : null;
   $('regionCount').textContent = `${r.zh}${c ? ' · ' + c.zh : ''} · ${items.length} 個檢查`;
+  renderCC(rid);
   regionP.set(items, pick);
 }
 $('regionList').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; e.preventDefault(); selectRegion(b.dataset.r, b.dataset.c || ''); });
@@ -672,6 +721,7 @@ function route(){
   const h = decodeURIComponent(location.hash.replace(/^#/, ''));
   let m;
   if ((m = h.match(/^region-([a-z]+)$/)) && regionById[m[1]]) { selectRegion(m[1], ''); $('roadmap').scrollIntoView(); return; }
+  if ((m = h.match(/^cc-([a-z]+)\/([a-z]+)$/)) && regionById[m[1]]) { selectRegion(m[1], ''); selectCC(m[2]); $('roadmap').scrollIntoView(); return; }
   if ((m = h.match(/^test-(?:([a-z]+)\/)?(.+)$/))) {
     const t = m[1] ? byKey[m[1] + '/' + m[2]] : T.find(x => x.slug === m[2]);
     if (t) { selectRegion(t.region, t.cat, t); setTimeout(() => $('regionDetail').scrollIntoView({ block: 'start' }), 0); return; }

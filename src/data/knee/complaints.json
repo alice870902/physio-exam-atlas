@@ -1,0 +1,124 @@
+{
+ "_about": "主訴入口（2026-12-17 膝部試點）：每個主訴底下的測試與依據，只取自 Physiotutors 原頁句子（中文轉述）或論文摘要（中文轉述，附 PMID）。英文原句與逐字比對腳本在私人資料夾，不進本 repo。",
+ "checked": "2026-12-17",
+ "skipped": "卡住、鎖住、扭轉時痛：Physiotutors 原頁與 2015 年後的統合分析都沒有把這個主訴對到測試，暫不列。",
+ "complaints": [
+  {
+   "id": "unstable",
+   "zh": "急性扭傷後不穩、腿軟",
+   "cats": [
+    "acl",
+    "rotatory"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "lateral-pivot-shift-test",
+     "zh": "陽性時常會出現「喀」一聲，病人常說這就是他認得的「腿軟」感。"
+    },
+    {
+     "slug": "jolt-test",
+     "zh": "病人可能會說，這個感覺就是他活動時的「腿軟」感。"
+    },
+    {
+     "slug": "losee-test",
+     "zh": "陽性＝膝關節向前半脫位，病人會認出這個動作就是他平常感到的不穩。"
+    },
+    {
+     "slug": "giving-way-test",
+     "zh": "站姿操作，對肌肉發達或會主動防衛的病人，可能比非承重測試更容易誘發腿軟感；但沒有和參考標準比較過，沒有準確度數字。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "35799147",
+     "cite": "Allott 2022",
+     "journal": "BMC Musculoskelet Disord",
+     "design": "系統性回顧（6 篇）、無合併數字",
+     "zh": "急性創傷中心評估疑似 ACL 斷裂時，常用鬆弛度測試、關節積液、無法繼續活動，以及受傷當下有「啪」一聲與腿軟的病史；準確度因評估方法與評估者差異很大。",
+     "flags": []
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "akp",
+   "zh": "膝前痛（上下樓、蹲）",
+   "cats": [
+    "pf"
+   ],
+   "slugs": [
+    "patellar-tendon-palpation",
+    "royal-london-hospital-test-knee"
+   ],
+   "basis": [
+    {
+     "slug": "patellofemoral-pain-diagnosis",
+     "zh": "髕股疼痛症候群通常指跑步、蹲、上下樓梯等活動時的膝前痛。"
+    },
+    {
+     "slug": "patellofemoral-pain-diagnosis",
+     "zh": "問病人蹲下時膝前痛不痛，是目前最好的測試；有這個表現的人 80% 是髕股疼痛。"
+    },
+    {
+     "slug": "patellofemoral-pain-diagnosis",
+     "zh": "髕股疼痛是排除性診斷：其他可能的病變都排除後才下這個診斷。"
+    },
+    {
+     "slug": "knee-pain-differential-diagnosis-itbs-pfps-jumpers-knee",
+     "zh": "髂脛束症候群是尖銳、局部的膝外側痛；髕股疼痛或髕骨肌腱病變則是較偏前方、可能較瀰漫的痛。"
+    },
+    {
+     "slug": "decline-step-down-test",
+     "zh": "髕股疼痛的典型症狀之一是下樓梯時膝前痛。"
+    },
+    {
+     "slug": "clarkes-sign",
+     "zh": "其他常用來評估髕股疼痛症候群的測試：髕骨恐懼測試、動態髕骨恐懼測試、下斜板下階測試。"
+    },
+    {
+     "slug": "hoffas-test",
+     "zh": "髕下脂肪墊夾擠是可能的膝前痛來源，常被忽略。"
+    },
+    {
+     "slug": "patellofemoral-pain-cluster",
+     "zh": "Cook 2010：收縮時痛、蹲時痛、髕骨周圍壓痛三項中兩項陽性，LR+ 4、LR− 0.5；信賴區間很寬，原頁評為臨床價值弱。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "30135903",
+     "cite": "Leibbrandt 2017",
+     "journal": "S Afr J Physiother",
+     "design": "系統性回顧（2 篇系統性回顧、9 篇診斷研究）整理成的診斷清單、無合併數字",
+     "zh": "功能測試中深蹲的敏感度最高；上下樓梯痛、久坐痛也有用；建議納入深蹲、股四頭肌等長收縮、髕骨邊緣觸診三項取二的組合，以及髕骨傾斜測試。",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ]
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "xray",
+   "zh": "急性外傷：要不要照 X 光",
+   "cats": [],
+   "slugs": [
+    "ottawa-knee-rules",
+    "pittsburgh-decision-rule"
+   ],
+   "basis": [
+    {
+     "slug": "ottawa-knee-rules",
+     "zh": "基層用來判斷哪些膝部受傷需要照 X 光的工具。"
+    },
+    {
+     "slug": "pittsburgh-decision-rule",
+     "zh": "同樣是判斷哪些膝部受傷需要照 X 光，以減少不必要的 X 光。"
+    }
+   ],
+   "papers": [],
+   "note": "渥太華規則的 2015 年後統合分析在該測試的「近年研究」；匹茲堡規則這次沒有找到 2015 年後的統合分析。"
+  }
+ ]
+}

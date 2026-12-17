@@ -146,11 +146,39 @@ def load_region(r):
     return [{k: c[k] for k in ("id", "zh", "en")} | {"n": len(c["slugs"])} for c in cats], tests
 
 
+def load_complaints(r, tests):
+    """主訴入口（2026-12-17 膝部試點）：src/data/<region>/complaints.json，由私人資料夾的 make_complaints.py 產生。
+    每個主訴的測試＝cats 裡所有測試＋slugs；依據句的 slug 也必須在本區。沒有這個檔的部位回傳 {}。"""
+    f = BASE / "data" / r["id"] / "complaints.json"
+    if not f.exists():
+        return {}
+    d = json.load(open(f, encoding="utf-8"))
+    in_region = [x["slug"] for x in tests]
+    cats = {x["cat"] for x in tests}
+    out = []
+    for c in d["complaints"]:
+        for cid in c["cats"]:
+            if cid not in cats:
+                raise SystemExit(f"{r['id']}/complaints.json: {c['id']} 的分類不存在: {cid}")
+        for s in c["slugs"] + [b["slug"] for b in c["basis"]]:
+            if s not in in_region:
+                raise SystemExit(f"{r['id']}/complaints.json: {c['id']} 的測試不在本區: {s}")
+        if not c["basis"] and not c["papers"]:
+            raise SystemExit(f"{r['id']}/complaints.json: {c['id']} 沒有任何依據")
+        for p in c["papers"]:
+            if not p["pmid"].isdigit():
+                raise SystemExit(f"{r['id']}/complaints.json: {c['id']} 的 {p['cite']} 沒有 PMID")
+        slugs = [x["slug"] for x in tests if x["cat"] in c["cats"]] + [s for s in c["slugs"]]
+        slugs = list(dict.fromkeys(slugs))
+        out.append({k: c[k] for k in ("id", "zh", "basis", "papers", "note")} | {"slugs": slugs})
+    return {"complaints": out, "cc_checked": d["checked"], "cc_skipped": d.get("skipped", "")}
+
+
 def main():
     regions, tests = [], []
     for r in REGIONS:
         cats, t = load_region(r)
-        regions.append(r | {"cats": cats, "n": len(t)})
+        regions.append(r | {"cats": cats, "n": len(t)} | load_complaints(r, t))
         tests.extend(t)
     # a slug may legitimately appear in two regions (myotomes-lower-limb: knee + lumbar; 5 fracture/UMN pages: knee/lumbar + screen; ULTT1: wrist + cervical; 5 TOS pages: thoracic + shoulder); keys stay unique per region
     keys = [f"{t['region']}/{t['slug']}" for t in tests]
@@ -180,6 +208,7 @@ def main():
         "with_video": sum(1 for t in tests if t["youtube_ids"]),   # text-only wiki pages have no embedded video
         "with_recent": sum(1 for t in tests if t.get("recent", {}).get("rows")),
         "with_rel": sum(1 for t in tests if t["rel"]),
+        "complaints": sum(len(r.get("complaints", [])) for r in regions),
     }
     sample = next(t for t in tests if t["slug"] == SAMPLE_SLUG)
     data = {"regions": regions, "themes": themes, "tests": tests, "stats": stats, "sample": sample["region"] + "/" + sample["slug"]}
