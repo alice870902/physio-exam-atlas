@@ -1,0 +1,351 @@
+{
+ "_about": "主訴入口（2026-12-18 肩部）：每個主訴底下的測試與依據，只取自 Physiotutors 原頁句子（中文轉述）或論文摘要（中文轉述，附 PMID）。英文原句與逐字比對腳本在私人資料夾，不進本 repo。",
+ "checked": "2026-12-18",
+ "skipped": "",
+ "complaints": [
+  {
+   "id": "stiff",
+   "zh": "肩膀僵、角度變小",
+   "cats": [],
+   "slugs": [
+    "frozen-shoulder-diagnosis",
+    "shoulder-passive-range-of-motion",
+    "shoulder-active-range-of-motion",
+    "coracoid-pain-test",
+    "shoulder-shrug-sign",
+    "scapulohumeral-rythm"
+   ],
+   "basis": [
+    {
+     "slug": "shoulder-assessment",
+     "zh": "肩痛粗分三類，第一類：被動角度受限、痛直接來自盂肱關節（冰凍肩或退化性關節炎）。"
+    },
+    {
+     "slug": "shoulder-assessment",
+     "zh": "做被動角度時，要和健側比較角度與末端感覺。"
+    },
+    {
+     "slug": "frozen-shoulder-diagnosis",
+     "zh": "僵硬疼痛的肩膀：主動與被動角度都明顯且等量受限，但阻抗測試時痛很少；僵的原因可能是組織，也可能是關節（退化性關節炎、骨折、少見的盂肱關節後脫位卡住）。"
+    },
+    {
+     "slug": "frozen-shoulder-diagnosis",
+     "zh": "先在 0° 位置和健側比較外轉：少了至少一半或小於 30° 算陽性；另外至少兩個平面要比健側少至少 25%。"
+    },
+    {
+     "slug": "frozen-shoulder-diagnosis",
+     "zh": "盛行率在 55 歲達高峰；在女性、糖尿病與甲狀腺功能異常的病人、以及對側得過冰凍肩的人較高。"
+    },
+    {
+     "slug": "shoulder-active-range-of-motion",
+     "zh": "冰凍肩預期主動與被動角度都大幅減少、痛很少，特別是外展 0° 下的外轉與上舉。"
+    },
+    {
+     "slug": "coracoid-pain-test",
+     "zh": "原頁認為這個測試特別適合分辨真冰凍肩與假冰凍肩，以及其他會造成肩膀僵的問題；但只有一篇研究驗證過。"
+    },
+    {
+     "slug": "shoulder-shrug-sign",
+     "zh": "聳肩徵象用來診斷冰凍肩與肩關節退化性關節炎，原頁認為適合用來排除這兩種情況。"
+    },
+    {
+     "slug": "scapulohumeral-rythm",
+     "zh": "肩胛骨動得比肱骨多＝反向肩肱節律，冰凍肩可能看到。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "37737049",
+     "cite": "Schiltz 2023",
+     "journal": "Eur J Phys Rehabil Med",
+     "design": "系統性回顧（9 篇）、無合併數字",
+     "zh": "冰凍肩的臨床診斷標準目前沒有共識；喙突疼痛測試（患側對健側比較）與被動外轉擴張測試在各自的原始研究中敏感度與特異度都很好，但各研究用的工具差異太大，無法互相比較。",
+     "flags": []
+    },
+    {
+     "pmid": "26711472",
+     "cite": "Raynor 2016",
+     "journal": "J Shoulder Elbow Surg",
+     "design": "系統性回顧（21 篇；文獻檢索到 2012 年 1 月）、摘要沒有合併數字",
+     "zh": "慢性、非外傷性肩痛的病史特徵：有糖尿病或甲狀腺疾病時，沾黏性肩關節囊炎的可能性較高；有脫臼病史、年齡大於 75 歲或有膝關節退化性關節炎時，盂肱關節炎的可能性較高。",
+     "flags": []
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "arc",
+   "zh": "舉手時痛（中段最痛）",
+   "cats": [
+    "saps",
+    "rc"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "shoulder-assessment",
+     "zh": "第二類：被動角度不受限，但外展時有痛弧，通常代表肩峰下疼痛症候群（包含旋轉肌袖病變，可能合併二頭肌腱病變與滑囊炎）。"
+    },
+    {
+     "slug": "painful-arc-sign",
+     "zh": "痛弧是肩峰下疼痛症候群的典型徵象：通常在外展 60°–120° 之間痛，開始與末端較不痛；外展 170°–180° 才痛則見於肩鎖關節問題。"
+    },
+    {
+     "slug": "painful-arc-sign",
+     "zh": "單獨使用時既不敏感也不特異（Hegedus 2012：53%／76%），原頁評為臨床價值弱。"
+    },
+    {
+     "slug": "subacromial-pain-syndrome-cluster",
+     "zh": "肩峰下疼痛症候群（舊稱肩峰下夾擠）是肩痛最常見的原因；它是統稱，包含旋轉肌袖肌腱病變、部分撕裂與滑囊炎。"
+    },
+    {
+     "slug": "subacromial-pain-syndrome-cluster",
+     "zh": "Michener 2009 五項測試組合：3 項以上陽性 LR+ 2.93，少於 3 項 LR− 0.34；驗後機率改變小，原頁評為臨床價值低。"
+    },
+    {
+     "slug": "shoulder-active-range-of-motion",
+     "zh": "旋轉肌袖病變可能看到外展 60°–120° 的痛弧與肩胛運動異常；但肩胛運動異常和肩痛的關係，證據不一致。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "26711472",
+     "cite": "Raynor 2016",
+     "journal": "J Shoulder Elbow Surg",
+     "design": "系統性回顧（21 篇；文獻檢索到 2012 年 1 月）、摘要沒有合併數字",
+     "zh": "慢性、非外傷性肩痛的病史特徵：有高膽固醇血症、親屬有旋轉肌袖疾病、過度搬重、過肩工作、手持震動工具工作，或年齡大於 60 歲時，旋轉肌袖撕裂的可能性較高。",
+     "flags": []
+    }
+   ],
+   "note": "Neer、Hawkins-Kennedy、痛弧、空罐、落臂等測試的 2015 年後統合分析，在各測試的「近年研究」。"
+  },
+  {
+   "id": "instab",
+   "zh": "脫臼過、覺得會滑出去",
+   "cats": [
+    "instab"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "shoulder-assessment",
+     "zh": "第三類：被動角度不受限、也沒有痛弧的其他肩部問題，包括肩關節不穩定、肩鎖／胸鎖關節問題。"
+    },
+    {
+     "slug": "apprehension-test",
+     "zh": "臨床上的不穩定出現在角度末端：病人在末端角度出現恐懼、怕半脫位。"
+    },
+    {
+     "slug": "apprehension-test",
+     "zh": "陽性＝外轉角度越大時，病人說怕脫出；原頁評為適合確認前側不穩定（Hegedus 2012：65.6%／95.4%）。"
+    },
+    {
+     "slug": "relocation-test",
+     "zh": "復位測試接在恐懼測試之後做；兩個一起用時診斷前側不穩定表現好，單獨用只有中等臨床價值。"
+    },
+    {
+     "slug": "shoulder-active-range-of-motion",
+     "zh": "脫臼過的病人做外轉角度檢查時要小心。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "29356622",
+     "cite": "Dhir 2018",
+     "journal": "Sports Health",
+     "design": "系統性回顧（5 篇診斷研究＋2 篇預測研究）、摘要沒有合併數字",
+     "zh": "後側不穩定：jerk test、Kim test、後側夾擠徵象、O'Brien 測試單獨使用的證據都弱；建議把完整的病史與理學檢查結果合起來判斷。",
+     "flags": []
+    }
+   ],
+   "note": "前側不穩定方面 2015 年後沒有找到統合分析；恐懼測試、復位測試卡片上的近年數字是診斷 SLAP，不是前側不穩定。"
+  },
+  {
+   "id": "acj",
+   "zh": "肩頂痛",
+   "cats": [
+    "ac"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "shoulder-assessment",
+     "zh": "第三類：被動角度不受限、也沒有痛弧的其他肩部問題，包括肩關節不穩定、肩鎖／胸鎖關節問題。"
+    },
+    {
+     "slug": "cross-body-adduction-test",
+     "zh": "陽性＝肩頂、肩鎖關節附近痛；作者不建議單獨用來診斷。"
+    },
+    {
+     "slug": "painful-arc-sign",
+     "zh": "外展 170°–180° 的痛見於肩鎖關節問題。"
+    },
+    {
+     "slug": "ac-joint-pain",
+     "zh": "Cadogan 2013 五項特徵：反覆動作引起、痛沒有傳到手肘以下、肩鎖關節腫厚、被動盂肱外展不引起典型痛、外展 90° 外轉不引起典型痛；4 項以上特異度 95%、LR+ 4.98，少於 2 項敏感度 96%、LR− 0.09；信賴區間寬，原頁評為中等臨床價值。"
+    },
+    {
+     "slug": "ac-joint-pain",
+     "zh": "痛傳到手肘以下時，基本上可以排除肩鎖關節（這一項敏感度 100%）。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "29210329",
+     "cite": "Krill 2018",
+     "journal": "Phys Sportsmed",
+     "design": "系統性回顧、用單篇研究數字推算測試組合，無合併數字",
+     "zh": "沒有任何測試組合（串聯或並聯）能讓驗後機率有超過小幅的改變；只有 Paxinos 徵象＋O'Brien 測試這個組合有小、有時重要的影響。",
+     "flags": []
+    },
+    {
+     "pmid": "26711472",
+     "cite": "Raynor 2016",
+     "journal": "J Shoulder Elbow Surg",
+     "design": "系統性回顧（21 篇；文獻檢索到 2012 年 1 月）、摘要沒有合併數字",
+     "zh": "慢性、非外傷性肩痛的病史特徵：舉重的人肩鎖關節炎的可能性較高。",
+     "flags": []
+    }
+   ],
+   "note": "肩鎖關節各測試 2015 年後沒有找到統合分析。"
+  },
+  {
+   "id": "thrower",
+   "zh": "過肩投擲運動員深部痛",
+   "cats": [
+    "labrum"
+   ],
+   "slugs": [
+    "posterior-impingement-test",
+    "glenohumeral-internal-rotation-deficit"
+   ],
+   "basis": [
+    {
+     "slug": "posterior-impingement-test",
+     "zh": "過肩投擲運動員很常見的是內夾擠造成的後側肩痛：肩外展外轉時，肱骨大結節與旋轉肌袖關節面撞到後上方關節盂。"
+    },
+    {
+     "slug": "posterior-impingement-test",
+     "zh": "陽性＝病人說後方深部痛；陽性和運動員在過肩運動中逐漸出現後側肩痛時的旋轉肌袖下表面撕裂或後側盂唇撕裂有關；研究方法有缺陷，原頁評為臨床價值弱。"
+    },
+    {
+     "slug": "anterior-slide-test",
+     "zh": "SLAP 主要發生在過肩投擲運動員；單獨的 SLAP 少見，多合併旋轉肌袖撕裂與不穩定。"
+    },
+    {
+     "slug": "glenohumeral-internal-rotation-deficit",
+     "zh": "盂肱內轉不足（GIRD）可能造成肩夾擠，是頻繁投擲、長期過度負荷下，後側結構的運動特異性適應。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "35997579",
+     "cite": "Dean 2023",
+     "journal": "Am J Sports Med",
+     "design": "統合分析（18 篇）；摘要沒有個別數字、PubMed Central 沒有全文",
+     "zh": "SLAP 病灶：兩個測試的組合中，O'Brien＋crank 最敏感、Yergason＋anterior slide 最特異；串聯（都陽性才算）提高特異度，並聯（任一陽性就算）提高敏感度。",
+     "flags": []
+    }
+   ],
+   "note": "SLAP 各測試的 2015 年後統合分析在各測試的「近年研究」。投擲運動員肩痛的病史特徵，用同一標準 2015 年後沒有找到統合分析。"
+  },
+  {
+   "id": "anterior",
+   "zh": "肩前、二頭肌溝痛",
+   "cats": [],
+   "slugs": [
+    "speeds-test",
+    "yergasons-test",
+    "upper-cut-test",
+    "3-pack-examination",
+    "slap-lesion-cluster-2"
+   ],
+   "basis": [
+    {
+     "slug": "speeds-test",
+     "zh": "Speed 測試陽性＝病人說痛在二頭肌溝（長頭肌腱進入關節囊處）；原頁評為臨床價值低。"
+    },
+    {
+     "slug": "yergasons-test",
+     "zh": "Yergason 測試原本設計來測把長頭肌腱固定在二頭肌溝裡的橫韌帶；Micheroli 2015：二頭肌病變敏感度 32%、特異度 88%。"
+    },
+    {
+     "slug": "upper-cut-test",
+     "zh": "Kibler 2009：偵測二頭肌腱病變敏感度 79%、特異度 78%，是該研究中最準的測試；原頁評為中等臨床價值。"
+    },
+    {
+     "slug": "3-pack-examination",
+     "zh": "MRI 無法準確診斷二頭肌–盂唇複合體病變，關節鏡也看不到關節外的二頭肌隧道病變；O'Brien 測試與二頭肌隧道觸診排除這類病變的準確度好，但只有一篇研究評估這個組合，原頁評為中等臨床價值。"
+    },
+    {
+     "slug": "slap-lesion-cluster-2",
+     "zh": "手臂放中立位，觸診二頭肌溝裡關節外段的長頭肌腱。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "31243466",
+     "cite": "Bélanger 2019",
+     "journal": "J Rehabil Med",
+     "design": "統合分析（30 篇，22 篇是理學測試）",
+     "zh": "理學測試的準確度在各研究間差異很大；唯一有價值的是 Yergason 用來確認近端長頭肌腱病變（不含 SLAP）：LR+ 2.56、LR− 0.70；高解析超音波用來確認可靠；證據不足以推薦個別測試。",
+     "flags": []
+    },
+    {
+     "pmid": "28479256",
+     "cite": "Rosas 2017",
+     "journal": "J Shoulder Elbow Surg",
+     "design": "系統性回顧、用單篇研究數字推算測試組合，無合併數字",
+     "zh": "以關節鏡或關節切開為標準，最佳組合是 uppercut 測試＋二頭肌腱壓痛：並聯敏感度 88.4%、串聯特異度 93.8%。",
+     "flags": []
+    },
+    {
+     "pmid": "36114842",
+     "cite": "Courage 2023",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "design": "統合分析（7 篇、448 人）；摘要只有範圍",
+     "zh": "臨床測試只能用來確認或排除其中一邊，超音波兩邊都可靠；敏感度方面 Neer 與 Speed 屬中等，特異度方面 belly press、lift-off、Kibler 測試高。",
+     "flags": []
+    }
+   ],
+   "note": "「肱二頭肌長頭肌腱」分類裡的 biceps squeeze test、biceps crease interval 是測遠端二頭肌斷裂，沒有列進這個主訴。"
+  },
+  {
+   "id": "numb",
+   "zh": "肩痛合併手麻、手臂症狀",
+   "cats": [
+    "tos"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "shoulder-assessment",
+     "zh": "肩痛要和頸椎小面關節轉移痛、頸脊髓病變、頸神經根病變區分；合併頸痛時要進一步檢查頸部。"
+    },
+    {
+     "slug": "thoracic-outlet-syndrome-explained",
+     "zh": "胸廓出口症候群不是 ICD 診斷、而是症狀群，要先排除其他會造成手臂神經或血管症狀的病變（例如頸神經根病變、腕隧道症候群）；98% 是神經型、2% 是血管壓迫。"
+    },
+    {
+     "slug": "neurological-thoracic-outlet-syndrome",
+     "zh": "周邊症狀：手臂或手的麻、痛、感覺異常、血管運動變化、無力（嚴重時肌肉萎縮）；舉手過頭，或手臂下垂（常見於開車、走路／跑步）常會加重。"
+    },
+    {
+     "slug": "neurological-thoracic-outlet-syndrome",
+     "zh": "依 Illig 2016 標準，神經型 TOS 要符合四項中的三項：局部表現、周邊表現、沒有其他較可能的診斷（例如頸椎間盤疾病、肩部疾病、腕隧道症候群）、測試注射有反應；很多項目很主觀，診斷效度仍有爭議。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "30871714",
+     "cite": "Dessureault-Dober 2018",
+     "journal": "J Manipulative Physiol Ther",
+     "design": "系統性回顧（4 篇）、無法合併",
+     "zh": "納入的研究沒有用相同的測試、品質差、異質性高，無法合併；目前很少證據支持用臨床測試診斷胸廓出口症候群。",
+     "flags": []
+    }
+   ],
+   "note": "頸神經根病變的測試（例如 Spurling 測試）在「頸椎」部位。胸廓出口各測試 2015 年後沒有找到統合分析。"
+  }
+ ]
+}
