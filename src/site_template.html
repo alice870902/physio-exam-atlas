@@ -623,7 +623,7 @@ function ccInfo(r, c){
   const link = s => `<a href="#test-${r.id}/${esc(s)}" data-k="${r.id}/${esc(s)}">— ${esc(name(s))}</a>`;
   return `<div class="ccinfo">
     <h4>原頁依據（Physiotutors，中文轉述）</h4><ul>${c.basis.map(b => `<li>${esc(b.zh)} ${link(b.slug)}</li>`).join('')}</ul>
-    ${c.papers.length ? `<h4>論文依據（摘要，中文轉述）</h4><ul>${c.papers.map(p => `<li>${esc(p.zh)} <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">— ${esc(p.cite)}</a><small>${esc(p.journal)}・${esc(p.design)}</small>${p.flags.map(f => `<span class="flag">${esc(f)}</span>`).join('')}</li>`).join('')}</ul>` : ''}
+    ${c.papers.length ? `<h4>論文依據（中文轉述）</h4><ul>${c.papers.map(p => `<li>${esc(p.zh)} <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.pmid)}/" target="_blank" rel="noopener">— ${esc(p.cite)}</a><small>${esc(p.journal)}・${esc(p.design)}・讀到：${esc(p.read || '摘要')}</small>${p.flags.map(f => `<span class="flag">${esc(f)}</span>`).join('')}</li>`).join('')}</ul>` : ''}
     ${c.note ? `<p class="source">${esc(c.note)}</p>` : ''}
     <p class="source">下方列出這個主訴底下的 ${c.slugs.length} 個測試；再點一次同一個按鈕回到全部。</p></div>`;
 }

@@ -1,0 +1,454 @@
+{
+ "_about": "主訴入口（2026-12-18 髖部）：每個主訴底下的測試與依據，只取自 Physiotutors 原頁句子（中文轉述）或論文摘要／全文（中文轉述，附 PMID）。英文原句與逐字比對腳本在私人資料夾，不進本 repo。",
+ "checked": "2026-12-18",
+ "skipped": "",
+ "complaints": [
+  {
+   "id": "intra",
+   "zh": "鼠蹊部深處痛、卡卡或彈響",
+   "cats": [],
+   "slugs": [
+    "faddir-test",
+    "anterior-labral-tear-test",
+    "posterior-labral-tear-test",
+    "mccarthy-test",
+    "foot-progression-angle-walking-test",
+    "thomas-test",
+    "patricks-test"
+   ],
+   "basis": [
+    {
+     "slug": "groin-pain-classification",
+     "zh": "Doha 共識：鼠蹊痛一律要考慮髖關節來源（特別是病史或檢查可疑時），包括 FAI 與盂唇撕裂。"
+    },
+    {
+     "slug": "faddir-test",
+     "zh": "FAI 很常是沒有症狀的發現，髖關節形態改變不一定造成症狀——運動員也一樣；但研究顯示 FAI 病人日後關節炎的風險較高。"
+    },
+    {
+     "slug": "faddir-test",
+     "zh": "FADDIR 陽性＝重現病人熟悉的髖／鼠蹊痛；原頁結論是可用來篩檢排除 FAI，但不能靠它診斷。"
+    },
+    {
+     "slug": "faddir-test",
+     "zh": "原頁列出評估 FAI／盂唇撕裂的其他常用測試：Thomas、前側盂唇撕裂、後側盂唇撕裂、McCarthy、足部前進角步行測試。"
+    },
+    {
+     "slug": "mccarthy-test",
+     "zh": "McCarthy 測試：重現病人的髖痛、有沒有彈響都算陽性；從來沒有正式的準確度研究。"
+    },
+    {
+     "slug": "anterior-labral-tear-test",
+     "zh": "前側盂唇撕裂測試：重現症狀（有沒有彈響都算）或出現疼痛為陽性；沒有任何信度或效度研究。"
+    },
+    {
+     "slug": "posterior-labral-tear-test",
+     "zh": "後側盂唇撕裂測試：重現病人熟悉的鼠蹊痛（有沒有彈響都算）為陽性；同樣沒有信效度研究。"
+    },
+    {
+     "slug": "patricks-test",
+     "zh": "Patrick（FABER）誘發鼠蹊或髖前側痛，通常解讀為來自髖關節；對髖關節內病變敏感但不特異，宜用來篩檢、不宜用來確認。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "25515771",
+     "cite": "Reiman 2015",
+     "journal": "Br J Sports Med",
+     "design": "系統性回顧與統合分析（統合分析 9 篇）",
+     "zh": "FADDIR 合併敏感度 0.94–0.99、屈曲內轉測試 0.96，作者認為只有篩檢價值；有足夠且夠好研究、能指引臨床決策的髖部理學檢查很少。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "40692936",
+     "cite": "Dhillon 2025",
+     "journal": "Arthrosc Sports Med Rehabil",
+     "design": "系統性回顧（15 篇、1378 髖）、無合併數字",
+     "zh": "關節炎前期的髖關節內病變（盂唇撕裂、FAI、微不穩定），各理學檢查的敏感度與特異度差異很大：盂唇撕裂以 FADIR 敏感度最高（100%）、FABER 特異度最高（100%）；FAI 以 IROP 敏感度最高（91%），特異度最高的 FADIR 也只有 47%。",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "read": "摘要"
+    },
+    {
+     "pmid": "33930328",
+     "cite": "Wright 2021",
+     "journal": "Arch Phys Med Rehabil",
+     "design": "系統性回顧、摘要沒有合併數字",
+     "zh": "病史中，關節內病變以「摩擦音（crepitus）」最有意義（LR+ 3.56）。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "FAI／盂唇方面，2015 年後的統合分析只找到 Reiman 2015，合併數字在 FADDIR 卡片的「近年研究」。"
+  },
+  {
+   "id": "lateral",
+   "zh": "大腿外側（大轉子）痛",
+   "cats": [],
+   "slugs": [
+    "greater-trochanter-palpation",
+    "single-leg-stance-test",
+    "fader-test",
+    "add-test",
+    "resisted-external-derotation-test"
+   ],
+   "basis": [
+    {
+     "slug": "greater-trochanter-palpation",
+     "zh": "臀肌腱病變屬於大轉子疼痛症候群（GTPS），是外側髖痛的鑑別診斷之一。"
+    },
+    {
+     "slug": "greater-trochanter-palpation",
+     "zh": "觸診是 Grimaldi 2016 研究中最敏感的測試（80%／46.7%），LR− 0.43，原頁評為適合用來排除。"
+    },
+    {
+     "slug": "single-leg-stance-test",
+     "zh": "單腳站 30 秒內重現大轉子區的外側痛（NPRS 至少 2/10）為陽性；在同一研究中最特異（38%／100%），原頁評為適合用來確認。"
+    },
+    {
+     "slug": "fader-test",
+     "zh": "FADER 加上阻抗等長內轉（FADER-R）：44%／93.3%；陽性能提高信心，陰性對驗後機率影響不大。"
+    },
+    {
+     "slug": "add-test",
+     "zh": "ADD 加上阻抗等長外展（ADD-R）：38%／93.3%；排除的能力有限。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "37561820",
+     "cite": "Kinsella 2024",
+     "journal": "J Orthop Sports Phys Ther",
+     "design": "系統性回顧與統合分析（6 篇、272 人）",
+     "zh": "外側髖痛的病人：臀肌腱觸診陰性、接著抗阻髖外展也陰性，GTPS 的驗後機率從 59% 降到 14%；兩項都陽性則升到 96%。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "Kinsella 2024 個別測試的合併數字只在期刊全文（需付費），尚未讀到。"
+  },
+  {
+   "id": "buttock",
+   "zh": "屁股痛、坐著加重、往腿後放射",
+   "cats": [
+    "piri"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "piriformis-test",
+     "zh": "梨狀肌症候群現稱深臀症候群（DGS）：坐骨神經在臀下空間受到非椎間盤性的壓迫，造成臀部痛；壓迫來源不只梨狀肌。"
+    },
+    {
+     "slug": "piriformis-test",
+     "zh": "常見症狀：髖或臀部痛、臀部與大轉子後方壓痛；痛常像坐骨神經痛、多為單側，髖屈曲合併膝伸直時旋轉會加重；其他還有坐不住 20–30 分鐘、跛行、患肢感覺異常或喪失、夜間痛白天改善。"
+    },
+    {
+     "slug": "seated-piriformis-stretch-test",
+     "zh": "做這些測試前，先檢查並排除更常見、也能解釋症狀的腰椎與薦髂關節問題。"
+    },
+    {
+     "slug": "active-piriformis-test",
+     "zh": "主動梨狀肌測試：78%／80%（Martin 2013，內視鏡證實的坐骨神經壓迫）；只有這一篇研究。"
+    },
+    {
+     "slug": "seated-piriformis-stretch-test",
+     "zh": "坐姿梨狀肌伸展測試：52%／90%（同一篇研究）；原頁評為適合用來確認。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "28836092",
+     "cite": "Hopayian 2018",
+     "journal": "Eur J Orthop Surg Traumatol",
+     "design": "系統性回顧（納入病例、橫斷面與盛行率研究）、無合併數字",
+     "zh": "最常見的臨床特徵：臀部痛、坐著加重、坐骨大切跡附近有壓痛、任何增加梨狀肌張力的動作會痛，以及直膝抬腿受限；這些症狀與測試的準確度目前無法下結論，直膝抬腿正常也不能排除。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "32246173",
+     "cite": "Kizaki 2020",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "design": "系統性回顧（14 篇、853 人）、描述性、無合併數字",
+     "zh": "深臀症候群的定義＝非椎間盤性、坐骨神經病變、壓迫在深臀空間；一般診斷流程：病史（後側髖痛、神經根樣放射痛、坐不住 30 分鐘）、理學檢查（深臀空間壓痛、坐姿梨狀肌測試陽性、Pace 徵象陽性）與影像。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "梨狀肌／深臀症候群的測試，2015 年後沒有找到統合分析。"
+  },
+  {
+   "id": "ischial",
+   "zh": "坐骨結節附近痛",
+   "cats": [
+    "posthip"
+   ],
+   "slugs": [],
+   "basis": [
+    {
+     "slug": "puranen-orava-test",
+     "zh": "慢性近端腿後肌腱病變在運動員身上不好評估；Cacchio 2012 的研究對象是症狀至少 6 個月的運動員。"
+    },
+    {
+     "slug": "puranen-orava-test",
+     "zh": "Puranen-Orava 測試：76%／82%；是第一篇、也是唯一一篇研究。"
+    },
+    {
+     "slug": "bent-knee-stretch-test",
+     "zh": "Bent-knee stretch 測試：84%／87%（同樣來自 Cacchio 2012 這一篇）。"
+    },
+    {
+     "slug": "sign-of-the-buttock",
+     "zh": "Sign of the buttock：直膝抬腿受限後屈膝，若髖屈曲仍無法再增加＝陽性，提示坐骨滑囊炎、腫瘤、臀部膿瘍或髖關節病變；若是再屈曲時痛，可能是近端腿後肌腱病變。"
+    },
+    {
+     "slug": "long-stride-walking-test",
+     "zh": "坐骨股骨夾擠（IFI）：痛在坐骨外側，出現在步態推蹬／擺盪前期、髖末端伸直時，有些病人會往同側腿放射；大步走誘發、小步走緩解為陽性。後側髖痛的鑑別本來就難，IFI 至今仍有爭議。"
+    }
+   ],
+   "papers": [],
+   "note": "近端腿後肌腱病變與坐骨股骨夾擠的測試，2015 年後都沒有找到統合分析。"
+  },
+  {
+   "id": "sij",
+   "zh": "下背／臀部痛、在薦髂關節附近",
+   "cats": [
+    "sij"
+   ],
+   "slugs": [
+    "patricks-test"
+   ],
+   "basis": [
+    {
+     "slug": "sacroiliac-joint-pain-exercises",
+     "zh": "薦髂關節痛＝後上髂棘 2 公分內的痛，常轉移到臀部（Fortin 區）。"
+    },
+    {
+     "slug": "sacroiliac-joint-pain-exercises",
+     "zh": "薦髂關節的動作太小，觸診或特殊測試都無法判斷活動過多或不足，這類測試信度也差；能測的是疼痛（誘發）。"
+    },
+    {
+     "slug": "patricks-test",
+     "zh": "Patrick 測試若痛在骨盆後方、後側薦髂關節線附近（Fortin 區），通常解讀為薦髂關節痛；但以診斷性阻斷為標準的兩篇研究中，FABER 與其他任何單一薦髂關節測試都沒有實用的診斷價值。"
+    },
+    {
+     "slug": "cluster-of-laslett",
+     "zh": "Laslett 組合：4 項誘發測試中 2 項以上陽性；前兩項都陽性就不用再做；少於 2 項陽性或全部陰性，則可排除或至少不太像薦髂關節痛。病人症狀不會向中央化（McKenzie）時特異度更高。"
+    },
+    {
+     "slug": "yeoman-test",
+     "zh": "發炎性薦髂關節炎可能是僵直性脊椎炎、乾癬性關節炎或發炎性腸道疾病相關關節炎的表現，要靠病史、抽血與 MRI 診斷；Yeoman 測試沒有驗證過。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "design": "診斷準確度系統性回顧（62 篇；同質的研究才合併）",
+     "zh": "持續下背痛的病人：3 個以上薦髂關節疼痛誘發測試陽性，LR+ 2.44、LR− 0.31（合併 6 篇、276 人）；作者把 LR+ ≥2、LR− ≤0.5 視為有參考價值。摘要寫的「分別」順序與全文表 1 相反，這裡照表 1。",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "read": "摘要＋全文"
+    },
+    {
+     "pmid": "34210160",
+     "cite": "Saueressig 2021",
+     "journal": "J Orthop Sports Phys Ther",
+     "design": "系統性回顧與統合分析（5 篇）",
+     "zh": "疼痛誘發測試組合：LR+ 2.13、LR− 0.33；作者假設薦髂關節痛盛行率 20% 時，陽性後 35%、陰性後 8%——陽性不足以確認，陰性較能排除。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "Han 2023 的判讀是 3 個以上誘發測試陽性，和本頁 Laslett 的「4 項中 2 項以上」不同；各測試的合併數字在卡片的「近年研究」。"
+  },
+  {
+   "id": "oa",
+   "zh": "髖部僵硬、早上僵、年紀較大",
+   "cats": [],
+   "slugs": [
+    "hip-osteoarthritis-diagnosis",
+    "cluster-of-sutlive",
+    "patricks-test",
+    "trendelenburg-sign",
+    "hip-passive-range-of-motion"
+   ],
+   "basis": [
+    {
+     "slug": "hip-osteoarthritis-diagnosis",
+     "zh": "Altman 1991 臨床分類標準（敏感度 86%、特異度 75%）：髖痛＋內轉少於 15° 且屈曲 115° 以下；或髖痛＋內轉 15° 以上、內轉時痛、晨僵少於 60 分鐘、年齡大於 50 歲。"
+    },
+    {
+     "slug": "hip-osteoarthritis-diagnosis",
+     "zh": "晨僵少於 60 分鐘是區分退化性關節炎與類風濕性關節炎的重要因素（後者通常更久）。"
+    },
+    {
+     "slug": "hip-osteoarthritis-diagnosis",
+     "zh": "X 光表現和病人的痛與受限程度，相關性不如以往認為的強；Kim 2015 兩個大型世代中，X 光有髖關節炎的髖只有 20% 常常會痛。"
+    },
+    {
+     "slug": "cluster-of-sutlive",
+     "zh": "單側髖痛的病人用 Sutlive 五項組合：5 項中 3 項陽性 LR+ 5.2；4 項陽性 LR+ 24.3，但信賴區間很寬（4.4–142.1）。"
+    },
+    {
+     "slug": "trendelenburg-sign",
+     "zh": "髖關節炎常合併外展肌無力；Trendelenburg 徵象 55%／70%，作者認為不適合用來找早期髖關節炎。"
+    },
+    {
+     "slug": "patricks-test",
+     "zh": "Patrick 對 X 光上的髖關節炎，陽性只稍微提高機率（Sutlive 2008：57%／77%、LR+ 1.9）。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "31846019",
+     "cite": "Metcalfe 2019",
+     "journal": "JAMA",
+     "design": "系統性回顧（6 篇、1110 人）；3 篇以上研究都有的發現才合併",
+     "zh": "以髖或鼠蹊痛到基層就醫的病人，34% X 光有髖關節炎。摘要列出最有用的發現：蹲下時後側痛（LR 6.1）、被動外展或內收時鼠蹊痛（5.7）、外展肌無力（4.5）、被動內收減少（4.2）、內轉減少（3.2）；被動內收正常最能排除（LR− 0.25）。全文表格顯示：除了內轉減少，這幾項各只來自單篇研究。病史方面，晨僵少於 60 分鐘 LR+ 1.5–1.7、年齡大於 50 歲 1.3。",
+     "flags": [],
+     "read": "摘要＋全文"
+    },
+    {
+     "pmid": "33930328",
+     "cite": "Wright 2021",
+     "journal": "Arch Phys Med Rehabil",
+     "design": "系統性回顧、摘要沒有合併數字",
+     "zh": "病史對鑑別髖痛很重要，有時勝過理學檢查。髖關節炎方面最有意義的是：OA 家族史（LR+ 2.13）、膝 OA 病史（2.06）、鼠蹊或大腿前側痛（2.51–3.86）、自覺一側或兩側髖活動受限（2.87）、持續下背或臀部痛（6.50）、同側鼠蹊痛（3.63）、篩檢問卷（3.87–13.29）。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "Altman 標準本身在 2015 年後沒有找到統合分析；Metcalfe 2019 評的是個別病史與檢查發現。"
+  },
+  {
+   "id": "instab",
+   "zh": "覺得髖關節會滑掉、不穩",
+   "cats": [],
+   "slugs": [
+    "hip-prone-instability-test",
+    "heer-test",
+    "ab-heer-test",
+    "foot-progression-angle-walking-test"
+   ],
+   "basis": [
+    {
+     "slug": "heer-test",
+     "zh": "髖微不穩定是年輕病人較新的臨床診斷；可能有外傷或非外傷起因，機轉推測是結構異常下反覆的軸向或旋轉負荷。除了詳細病史，常用 Beighton 分數評估全身關節鬆弛。"
+    },
+    {
+     "slug": "ab-heer-test",
+     "zh": "AB-HEER 測試：80.6%／89.4%（Hoppe 2017），陽性＝髖前側痛。"
+    },
+    {
+     "slug": "heer-test",
+     "zh": "HEER 測試：71%／85.1%（同一篇研究），陽性＝髖前側痛。"
+    },
+    {
+     "slug": "hip-prone-instability-test",
+     "zh": "俯臥不穩定測試：33.9%／97.9%（同一篇研究），重現髖前側痛為陽性；這是第一篇驗證研究，原頁提醒謹慎使用。"
+    },
+    {
+     "slug": "foot-progression-angle-walking-test",
+     "zh": "足部前進角步行測試：外八走（外轉）誘發症狀較符合不穩定，內八走誘發較符合 FAI。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "35441843",
+     "cite": "Cohen 2023",
+     "journal": "Knee Surg Sports Traumatol Arthrosc",
+     "design": "系統性回顧（9 篇、189 人，全是第 IV 級研究）、描述性、無合併數字",
+     "zh": "病史最常見的是髖前側痛（78%）與走路時主觀的不穩感（81%）；理學檢查最常見的是髖伸直合併外轉時前側恐懼感（65%）。89% 是女性；最常見原因是醫源性（關節囊不足或 cam 過度切除，62%）與軟組織鬆弛（31%）。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "42535431",
+     "cite": "Hatch 2026",
+     "journal": "Arthroscopy",
+     "design": "系統性回顧（23 篇）；整理診斷標準，不是準確度研究",
+     "zh": "髖微不穩定的診斷標準差異很大、沒有共通的架構；最常被引用的是關節鏡下容易牽開（14 篇）、HEER 測試陽性（13 篇）與俯臥外轉測試陽性（8 篇）。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "30501384",
+     "cite": "Reiman 2019",
+     "journal": "J Orthop Sports Phys Ther",
+     "design": "系統性回顧（7 篇；髖不穩定的臨床測試只有 2 篇）、無合併數字",
+     "zh": "俯臥不穩定測試讓陽性驗後機率中度提高 38%；作者認為需要更多高品質研究，診斷定義與參考標準也還沒有共識。",
+     "flags": [],
+     "read": "摘要"
+    }
+   ],
+   "note": "髖微不穩定的測試，2015 年後沒有找到統合分析；原頁的數字都來自 Hoppe 2017 這一篇。"
+  },
+  {
+   "id": "athlete",
+   "zh": "運動員鼠蹊痛",
+   "cats": [
+    "groin"
+   ],
+   "slugs": [
+    "groin-pain-classification",
+    "external-rotation-stinchfield-test"
+   ],
+   "basis": [
+    {
+     "slug": "groin-pain-classification",
+     "zh": "Doha 共識把運動員鼠蹊痛分三大類：一、四個明確的臨床實體（內收肌、髂腰肌、腹股溝、恥骨相關）；二、髖關節相關；三、其他原因（骨科、神經、風濕、泌尿、腸胃、皮膚、腫瘤、外科）。"
+    },
+    {
+     "slug": "groin-pain-classification",
+     "zh": "四個實體都要病史中患處疼痛、運動時加重；再用觸診、阻抗測試與伸展分類，阻抗時的痛要出現在受影響的構造（例如阻抗內收時痛在內收肌群，而不是腹股溝）。"
+    },
+    {
+     "slug": "groin-pain-classification",
+     "zh": "腹股溝相關：腹股溝管區局部痛與壓痛、摸不到疝氣，腹肌阻抗或 Valsalva／咳嗽／打噴嚏時加重。恥骨相關：恥骨聯合與鄰近骨頭局部壓痛。"
+    },
+    {
+     "slug": "straight-leg-sit-up-test",
+     "zh": "核心肌損傷（運動恥骨痛，俗稱運動疝氣）歸在恥骨相關：腹壁變弱或撕裂、沒有腹壁疝氣，合併內收長肌與腹直肌恥骨附著處損傷。Kurowicki 2020 提出的 3 個測試單獨使用價值都有限，要配合病史與超音波；也要和 FAI、腰椎或薦髂關節的轉移痛鑑別。"
+    }
+   ],
+   "papers": [
+    {
+     "pmid": "27153868",
+     "cite": "de Sa 2016",
+     "journal": "Br J Sports Med",
+     "design": "系統性回顧（73 篇、4655 人，都是需要手術的病人）、描述性、無合併數字",
+     "zh": "需要手術的運動員鼠蹊痛，關節內與關節外原因各半；前五大原因：FAI 32%、運動恥骨痛 24%、內收肌相關 12%、腹股溝相關 10%、盂唇病變 5%。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "26031646",
+     "cite": "Mosler 2015",
+     "journal": "Br J Sports Med",
+     "design": "系統性回顧與統合分析（17 篇）；比較有／無鼠蹊痛的運動員，不是診斷準確度研究",
+     "zh": "合併資料有強證據：有髖／鼠蹊痛的運動員，內收擠壓測試會痛且力量較低、髖內轉與屈膝外倒角度較小；外轉角度則與沒有痛的人相同。",
+     "flags": [],
+     "read": "摘要"
+    },
+    {
+     "pmid": "42590015",
+     "cite": "Frans-Jozef 2026",
+     "journal": "J Clin Med",
+     "design": "系統性回顧（3 篇診斷研究，都高偏誤風險）、敘述性整合、無合併數字",
+     "zh": "髂腰肌相關鼠蹊痛：HEC（髖外轉－屈曲－抬向天花板）測試準確度最高（敏感度 94%、特異度 88%），與阻抗坐姿髖屈曲並列；仰躺誘發測試敏感度高、特異度差；作者強調這些只是初步估計。本站沒有這兩個測試的頁面。",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "read": "摘要"
+    }
+   ],
+   "note": "核心肌損傷的 3 個測試，2015 年後沒有找到統合分析。"
+  }
+ ]
+}
