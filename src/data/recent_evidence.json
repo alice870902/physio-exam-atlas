@@ -1570,6 +1570,372 @@
    "rows": [],
    "note": "2015 年後沒有找到統合分析。",
    "checked": "2026-12-18"
+  },
+  "gaenslens-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 4 篇（213 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比；LR+ 小於 1、LR− 大於 1（原表如此）",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "47.9",
+     "sn_ci": "38.7–57.2",
+     "sp": "47.9",
+     "sp_ci": "37.5–58.4",
+     "lrp": "0.85",
+     "lrp_ci": "0.56–1.28",
+     "lrn": "1.12",
+     "lrn_ci": "0.77–1.62"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "sacral-thrust-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 3 篇（168 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "57.3",
+     "sn_ci": "45.9–68.2",
+     "sp": "48.8",
+     "sp_ci": "37.9–59.9",
+     "lrp": "1.13",
+     "lrp_ci": "0.73–1.75",
+     "lrn": "0.87",
+     "lrn_ci": "0.52–1.44"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "thigh-thrust-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 5 篇（415 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "54.1",
+     "sn_ci": "48.1–60.1",
+     "sp": "53.7",
+     "sp_ci": "44.9–62.3",
+     "lrp": "1.13",
+     "lrp_ci": "0.83–1.55",
+     "lrn": "0.91",
+     "lrn_ci": "0.67–1.22"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "sacroiliac-compression-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 2 篇（83 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "48.6",
+     "sn_ci": "31.9–65.6",
+     "sp": "71.7",
+     "sp_ci": "56.5–84.0",
+     "lrp": "1.79",
+     "lrp_ci": "1.03–3.11",
+     "lrn": "0.74",
+     "lrn_ci": "0.52–1.05"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "patricks-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 3 篇（319 人）",
+     "scope": "薦髂關節是下背痛來源（不是髖關節炎或髖關節內病變）",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "76.4",
+     "sn_ci": "70.2–81.8",
+     "sp": "32.3",
+     "sp_ci": "23.3–42.5",
+     "lrp": "1.05",
+     "lrp_ci": "0.69–1.60",
+     "lrn": "0.86",
+     "lrn_ci": "0.30–2.48"
+    }
+   ],
+   "note": "髖關節炎與髖關節內病變方面 2015 年後沒有找到統合分析；Pacheco-Carrillo 2016（PMID 27150967）、Dhillon 2025（PMID 40692936）兩篇系統性回顧含這個測試，沒有合併數字。表中是診斷薦髂關節痛的數字。",
+   "checked": "2026-12-18"
+  },
+  "distraction-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 2 篇（82 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "41.7",
+     "sn_ci": "25.5–59.2",
+     "sp": "80.4",
+     "sp_ci": "66.1–90.6",
+     "lrp": "2.18",
+     "lrp_ci": "1.08–4.38",
+     "lrn": "0.73",
+     "lrn_ci": "0.54–0.99"
+    }
+   ],
+   "note": "",
+   "checked": "2026-12-18"
+  },
+  "gillet-test": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 2 篇（134 人）",
+     "scope": "薦髂關節是下背痛來源",
+     "note": "數字是百分比；LR− 大於 1（原表如此）",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "67.5",
+     "sn_ci": "56.4–77.3",
+     "sp": "45.5",
+     "sp_ci": "31.2–60.2",
+     "lrp": "1.01",
+     "lrp_ci": "0.80–1.28",
+     "lrn": "1.08",
+     "lrn_ci": "0.75–1.55"
+    }
+   ],
+   "note": "Ribeiro 2021 統合分析（PMID 33896601）只合併信度（同一檢查者 Gillet κ = 0.46），納入研究都沒有驗證效度；Klerx 2020 系統性回顧（PMID 31744776）也找不到品質夠的效度研究。",
+   "checked": "2026-12-18"
+  },
+  "cluster-of-laslett": {
+   "rows": [
+    {
+     "pmid": "37096189",
+     "cite": "Han 2023",
+     "journal": "EClinicalMedicine",
+     "doi": "10.1016/j.eclinm.2023.101960",
+     "n": "合併 6 篇（276 人）",
+     "scope": "薦髂關節是下背痛來源；3 個以上疼痛誘發測試陽性（本頁的判讀是 4 項中 2 項以上）",
+     "note": "數字是百分比",
+     "flags": [
+      "PubMed 未標 SR/MA"
+     ],
+     "level": "全文",
+     "sn": "80.5",
+     "sn_ci": "72.0–87.4",
+     "sp": "68.1",
+     "sp_ci": "60.4–75.2",
+     "lrp": "2.44",
+     "lrp_ci": "1.50–3.98",
+     "lrn": "0.31",
+     "lrn_ci": "0.21–0.47"
+    },
+    {
+     "pmid": "34210160",
+     "cite": "Saueressig 2021",
+     "journal": "J Orthop Sports Phys Ther",
+     "doi": "10.2519/jospt.2021.10469",
+     "n": "納入 5 篇",
+     "scope": "薦髂關節痛；疼痛誘發測試組合",
+     "note": "摘要只給 LR；PubMed Central 沒有全文",
+     "flags": [],
+     "level": "摘要",
+     "lrp": "2.13",
+     "lrp_ci": "1.2, 3.9",
+     "lrn": "0.33",
+     "lrn_ci": "0.11, 0.72"
+    }
+   ],
+   "note": "Petersen 2017 系統性回顧（PMID 28499364）也整理這個組合，作者選擇不合併。",
+   "checked": "2026-12-18"
+  },
+  "faddir-test": {
+   "rows": [
+    {
+     "pmid": "25515771",
+     "cite": "Reiman 2015",
+     "journal": "Br J Sports Med",
+     "doi": "10.1136/bjsports-2014-094302",
+     "n": "統合分析 9 篇",
+     "scope": "FAI／髖臼唇撕裂",
+     "note": "摘要只給合併敏感度的範圍（依分析不同），沒有特異度；PubMed Central 沒有全文、期刊網站全文需付費，未讀到",
+     "flags": [
+      "原頁已引用"
+     ],
+     "level": "摘要",
+     "sn": "0.94–0.99"
+    }
+   ],
+   "note": "另有四篇系統性回顧沒有合併數字：Caliesch 2020（PMID 32411383，只看 cam／pincer 型態）、Shanmugaraj 2020（PMID 31855915）、Dhillon 2025（PMID 40692936）、Fernandes 2022 回顧的回顧（PMID 34534982）。",
+   "checked": "2026-12-18"
+  },
+  "hip-osteoarthritis-diagnosis": {
+   "rows": [],
+   "note": "2015 年後沒有找到評這套標準的統合分析。Metcalfe 2019 系統性回顧（PMID 31846019）評的是個別病史與檢查發現，只在 3 篇以上研究都有時才合併，正文與表格沒有提到 Altman 標準（補充表未讀）；Wright 2021 系統性回顧（PMID 33930328）只談病史。",
+   "checked": "2026-12-18"
+  },
+  "hip-prone-instability-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Reiman 2019（PMID 30501384）、Dhillon 2025（PMID 40692936）兩篇系統性回顧含這個測試，沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "ab-heer-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Dhillon 2025 系統性回顧（PMID 40692936）含這個測試，沒有合併數字；Reiman 2019 系統性回顧（PMID 30501384）整理髖不穩定的臨床測試，摘要沒有列出是哪幾個。",
+   "checked": "2026-12-18"
+  },
+  "heer-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Hatch 2026 系統性回顧（PMID 42535431）整理髖微不穩定的診斷標準，這個測試是最常被引用的標準之一，但不是準確度研究；Reiman 2019 系統性回顧（PMID 30501384）摘要沒有列出含哪幾個測試。",
+   "checked": "2026-12-18"
+  },
+  "foot-progression-angle-walking-test": {
+   "rows": [],
+   "note": "2015 年後只找到 Caliesch 2020 系統性回顧（PMID 32411383），每個測試都只有單篇研究、沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "external-rotation-stinchfield-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "trendelenburg-sign": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "single-leg-stance-test": {
+   "rows": [],
+   "note": "Kinsella 2024 統合分析（PMID 37561820）可能含這個測試，但摘要只給「臀肌腱觸診→抗阻髖外展」先後組合的驗後機率，沒有個別測試的數字；PubMed Central 沒有全文、期刊網站全文需付費，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "greater-trochanter-palpation": {
+   "rows": [],
+   "note": "Kinsella 2024 統合分析（PMID 37561820）可能含這個測試，但摘要只給「臀肌腱觸診→抗阻髖外展」先後組合的驗後機率，沒有個別測試的數字；PubMed Central 沒有全文、期刊網站全文需付費，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "fader-test": {
+   "rows": [],
+   "note": "Kinsella 2024 統合分析（PMID 37561820）可能含這個測試，但摘要只給「臀肌腱觸診→抗阻髖外展」先後組合的驗後機率，沒有個別測試的數字；PubMed Central 沒有全文、期刊網站全文需付費，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "add-test": {
+   "rows": [],
+   "note": "Kinsella 2024 統合分析（PMID 37561820）可能含這個測試，但摘要只給「臀肌腱觸診→抗阻髖外展」先後組合的驗後機率，沒有個別測試的數字；PubMed Central 沒有全文、期刊網站全文需付費，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "resisted-external-derotation-test": {
+   "rows": [],
+   "note": "Kinsella 2024 統合分析（PMID 37561820）可能含這個測試，但摘要只給「臀肌腱觸診→抗阻髖外展」先後組合的驗後機率，沒有個別測試的數字；PubMed Central 沒有全文、期刊網站全文需付費，未讀到數字。",
+   "checked": "2026-12-18"
+  },
+  "active-piriformis-test": {
+   "rows": [],
+   "note": "2015 年後只找到兩篇系統性回顧，都沒有合併數字：Hopayian 2018（PMID 28836092，梨狀肌症候群的臨床特徵）、Kizaki 2020（PMID 32246173，深臀症候群的定義與診斷流程）。",
+   "checked": "2026-12-18"
+  },
+  "seated-piriformis-stretch-test": {
+   "rows": [],
+   "note": "2015 年後只找到兩篇系統性回顧，都沒有合併數字：Hopayian 2018（PMID 28836092，梨狀肌症候群的臨床特徵）、Kizaki 2020（PMID 32246173，深臀症候群的定義與診斷流程）。",
+   "checked": "2026-12-18"
+  },
+  "fair-test": {
+   "rows": [],
+   "note": "2015 年後只找到兩篇系統性回顧，都沒有合併數字：Hopayian 2018（PMID 28836092，梨狀肌症候群的臨床特徵）、Kizaki 2020（PMID 32246173，深臀症候群的定義與診斷流程）。",
+   "checked": "2026-12-18"
+  },
+  "heel-contralateral-knee-maneuver": {
+   "rows": [],
+   "note": "2015 年後只找到兩篇系統性回顧，都沒有合併數字：Hopayian 2018（PMID 28836092，梨狀肌症候群的臨床特徵）、Kizaki 2020（PMID 32246173，深臀症候群的定義與診斷流程）。",
+   "checked": "2026-12-18"
+  },
+  "long-stride-walking-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Kizaki 2020 系統性回顧（PMID 32246173）談深臀症候群的定義與診斷流程，沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "ischiofemoral-impingement-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。Kizaki 2020 系統性回顧（PMID 32246173）談深臀症候群的定義與診斷流程，沒有合併數字。",
+   "checked": "2026-12-18"
+  },
+  "puranen-orava-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "bent-knee-stretch-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "modified-bent-knee-stretch-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "resisted-cross-body-sit-up-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
+  },
+  "straight-leg-sit-up-test": {
+   "rows": [],
+   "note": "2015 年後沒有找到統合分析。",
+   "checked": "2026-12-18"
   }
  }
 }

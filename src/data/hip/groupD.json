@@ -107,7 +107,7 @@
   "structure": "Sacroiliac joint motion between PSIS and S2.",
   "procedure": "Examiner behind the standing patient palpates both PSIS (level of the S2 spinous process). For the right SIJ: right thumb on the right PSIS, left thumb on S2. The patient flexes the right hip to 90°.",
   "positive": "In a normal SIJ the PSIS drops below S2; in a 'blocked' or hypomobile SIJ the PSIS does not drop or moves only minimally.",
-  "accuracy": {"sensitivity": "43%", "specificity": "68%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Dreyfuss et al. 1996; reliability kappa 0.22"},
+  "accuracy": {"sensitivity": "43%", "specificity": "68%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Dreyfuss et al. 1996; reliability kappa 0.22", "reliability": "κ 0.22"},
   "notes": "Low reliability; value questionable. Physiotutors advise abandoning SIJ dysfunction tests in favour of provocation tests such as the Cluster of Laslett. Related: standing bent-over (Vorlauf) test, Shimpi prone SIJ test, SIJ nutation/counternutation.",
   "status": "ok"
  },

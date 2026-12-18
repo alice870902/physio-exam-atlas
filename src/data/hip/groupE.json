@@ -9,7 +9,7 @@
   "structure": "Medial malleoli compared after resetting the pelvis.",
   "procedure": "Patient supine; apply slight traction so both legs are positioned alike. Palpate the distal medial malleoli, have the patient flex hips and knees and lift the pelvis off the table, then passively extend the knees, bring the feet together and compare malleolar heights with the thumbs.",
   "positive": "Different malleolar levels indicate asymmetry.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Gomez-Aguilar et al. 2021 inter-rater kappa 0.52 (moderate)"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Gomez-Aguilar et al. 2021 inter-rater kappa 0.52 (moderate)", "reliability": "inter-rater κ 0.52 (Gomez-Aguilar et al. 2021)"},
   "notes": "About 90% of people have a leg length inequality (mean 5.2 mm); anatomic inequality is usually not clinically significant until about 20 mm (Knutson 2005). Part of basic hip assessment with AROM and PROM.",
   "status": "ok"
  },
@@ -107,7 +107,7 @@
   "structure": "Hamstrings.",
   "procedure": "Sitting, one knee flexed against the chest to stabilize the pelvis, the other knee extended; the patient flexes the trunk and tries to touch the toes of the extended leg. Repeat on the other side.",
   "positive": "Unable to reach at least the toes = tight hamstrings.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Ayala et al. 2012 intra-rater ICC 0.97; a change of 5.59° indicates real change"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Reliability only: Ayala et al. 2012 intra-rater ICC 0.97; a change of 5.59° indicates real change", "reliability": "intra-rater ICC 0.97 (Ayala et al. 2012)"},
   "notes": "Related length tests: Ober's, Ely's, Phelps, 90-90 SLR, Kendall, tripod sign, Thomas.",
   "status": "ok"
  },
@@ -219,7 +219,7 @@
   "structure": "Proximal hamstring tendons at the ischial tuberosity.",
   "procedure": "Standing, the patient actively stretches the hamstrings with the hip flexed about 90°, knee fully extended and the foot supported on the bench.",
   "positive": "Exacerbation of the patient's familiar symptoms.",
-  "accuracy": {"sensitivity": "76%", "specificity": "82%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (symptoms ≥ 6 months, expert diagnosis confirmed by MRI; intra- and inter-rater reliability > 0.8)"},
+  "accuracy": {"sensitivity": "76%", "specificity": "82%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (symptoms ≥ 6 months, expert diagnosis confirmed by MRI; intra- and inter-rater reliability > 0.8)", "reliability": "intra- and inter-rater > 0.8 (Cacchio et al. 2012)"},
   "notes": "Moderate clinical value; first and only study. Related: sign of the buttock, bent knee stretch, modified bent knee stretch.",
   "status": "ok"
  },
@@ -233,7 +233,7 @@
   "structure": "Proximal hamstring tendons.",
   "procedure": "Patient supine. The examiner maximally flexes the hip and knee, then slowly straightens the knee.",
   "positive": "Exacerbation of the patient's familiar symptoms.",
-  "accuracy": {"sensitivity": "84%", "specificity": "87%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (reliability > 0.8)"},
+  "accuracy": {"sensitivity": "84%", "specificity": "87%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (reliability > 0.8)", "reliability": "> 0.8 (Cacchio et al. 2012)"},
   "notes": "Moderate clinical value pending confirmation; first and only study. Page text ends with a leftover video sign-off sentence. Related: sign of the buttock, modified bent knee stretch, Puranen-Orava.",
   "status": "ok"
  },
@@ -247,7 +247,7 @@
   "structure": "Proximal hamstring tendons.",
   "procedure": "Patient supine with legs extended. The examiner holds the symptomatic leg behind the heel and at the knee, maximally flexes hip and knee, then rapidly straightens the knee.",
   "positive": "Exacerbation of the patient's familiar symptoms.",
-  "accuracy": {"sensitivity": "89%", "specificity": "91%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (reliability > 0.8)"},
+  "accuracy": {"sensitivity": "89%", "specificity": "91%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Cacchio et al. 2012 (reliability > 0.8)", "reliability": "> 0.8 (Cacchio et al. 2012)"},
   "notes": "Moderate clinical value pending confirmation; first and only study. Related: sign of the buttock, bent knee stretch, Puranen-Orava.",
   "status": "ok"
  },

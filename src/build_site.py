@@ -136,7 +136,7 @@ def load_region(r):
                 "acc": {k: acc.get(k, "not reported") for k in ("sensitivity", "specificity", "lr_plus", "lr_minus", "source")},
                 "num": {k: first_number(acc.get(k, "")) for k in ("sensitivity", "specificity", "lr_plus", "lr_minus")},
                 "has_acc": has_value(acc.get("sensitivity", "")),
-                "rel": acc.get("reliability", ""),   # kappa／ICC 等信度，照 Physiotutors 原頁；目前只有膝部填了（2026-12-17 試點）
+                "rel": acc.get("reliability", ""),   # kappa／ICC 等信度，照 Physiotutors 原頁；目前填了膝部、肩部、髖部
                 "zh": {k: z[k + "_zh"] for k in ("purpose", "structure", "procedure", "positive", "notes")},
                 "en": {k: a.get(k, "") for k in ("purpose", "structure", "procedure", "positive", "notes")},
                 "tags": z.get("tags", []),
