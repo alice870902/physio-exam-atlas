@@ -65,7 +65,7 @@
   "structure": "Lumbar segments under posterior-anterior pressure, with and without active extensor muscle stabilization.",
   "procedure": "Part 1: patient prone with the legs over the end of the bench, feet on the floor; apply PA pressure to each lumbar segment to provoke pain. Part 2: if painful, the patient lifts the feet off the floor and PA pressure is repeated.",
   "positive": "Pain provoked in part 1 is reduced in part 2 (patient can actively stabilize), which also suggests suitability for a stabilization exercise programme.",
-  "accuracy": {"sensitivity": "not reported (described as weak)", "specificity": "not reported (described as weak)", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Fritz et al. 2005; Ferrari et al. 2015 review; inter-rater kappa 0.46-0.87 (Hicks 2003, Schneider 2008, Rabin 2013)"},
+  "accuracy": {"sensitivity": "not reported (described as weak)", "specificity": "not reported (described as weak)", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Fritz et al. 2005; Ferrari et al. 2015 review; inter-rater kappa 0.46-0.87 (Hicks 2003, Schneider 2008, Rabin 2013)", "reliability": "inter-rater κ 0.46-0.87 (Hicks 2003, Schneider 2008, Rabin 2013)"},
   "notes": "Poor diagnostic test for radiographic instability per the page, but a component of the Hicks stabilization CPR. SOURCE NOTE: this page embeds the same YouTube ID as the passive lumbar extension test page. Related: passive lumbar extension, interspinous gap change, low midline sill sign.",
   "status": "ok (shares video ID with passive-lumbar-extension-test)"
  },
@@ -79,7 +79,7 @@
   "structure": "Lumbar spine under passive extension/traction.",
   "procedure": "Patient prone. Both legs are passively raised about 30 cm from the bench and gently pulled.",
   "positive": "Severe low back pain, a feeling of heaviness in the lower back, or a feeling that the lower back is about to 'come off'.",
-  "accuracy": {"sensitivity": "84.2% (Kasai 2006); 43% (Ferrari 2014)", "specificity": "90.4% (Kasai 2006); 86% (Ferrari 2014)", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Kasai et al. 2006; Ferrari et al. 2014; inter-rater kappa 0.76 (Rabin et al. 2013)"},
+  "accuracy": {"sensitivity": "84.2% (Kasai 2006); 43% (Ferrari 2014)", "specificity": "90.4% (Kasai 2006); 86% (Ferrari 2014)", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Kasai et al. 2006; Ferrari et al. 2014; inter-rater kappa 0.76 (Rabin et al. 2013)", "reliability": "inter-rater κ 0.76 (Rabin et al. 2013)"},
   "notes": "Page rates it moderately useful; the best diagnostic value for instability is a cluster of subjective and objective findings. SOURCE NOTE: same YouTube ID as the prone instability test page. Related: prone instability, interspinous gap change, low midline sill sign.",
   "status": "ok (shares video ID with prone-instability-test)"
  },
@@ -135,7 +135,7 @@
   "structure": "Lumbopelvic movement control. Context on the page: only 10% of low back pain is specific; of the 90% non-specific, about a third is non-mechanical (central/psychosocial) and 70% mechanical, movement- or posture-dependent.",
   "procedure": "1) Waiter's bow: hip hinge with neutral spine. 2) Posterior pelvic tilt (lumbar flexion). 3) Single-leg stance: feet one third of the inter-trochanteric distance apart, stand on one leg, measure lateral shift (norm 8 cm; > 2 cm side difference abnormal). 4) Sitting knee extension with corrected lordosis and no lumbar flexion. 5) Forward and backward rocking in four-point kneeling without extending/flexing the low back. 6) Prone knee bend: heel to buttock without moving the back. Standardized instructions; re-explain and demonstrate once if misunderstood.",
   "positive": "Inability to perform a test correctly (loss of conscious lumbar movement control) as illustrated by the correct/incorrect images.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a; Luomajoki et al. 2007: intra- and inter-rater kappa > 0.6, no difference between novice and experienced raters, clear difference between patients and healthy subjects"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a; Luomajoki et al. 2007: intra- and inter-rater kappa > 0.6, no difference between novice and experienced raters, clear difference between patients and healthy subjects", "reliability": "intra- and inter-rater κ > 0.6 (Luomajoki et al. 2007)"},
   "notes": "Correct/incorrect example images are not in the API text. Also cites O'Sullivan 2000. Related: MCI signs & symptoms, local stabilizers assessment.",
   "status": "ok"
  },
@@ -177,7 +177,7 @@
   "structure": "Lumbopelvic load transfer / force closure of the sacroiliac joint.",
   "procedure": "Patient supine, legs straight and relaxed in lateral rotation, feet 20 cm apart; raise each leg in turn 5 cm off the couch without bending the knee. If painful or difficult, repeat with manual compression of both ASIS or with a sacroiliac belt. Scoring 0-5 per side (0 no difficulty, 5 unable); a summed score of 0 is negative, 1-10 positive.",
   "positive": "Difficulty/pain lifting the leg that is abolished by pelvic compression (reduced force closure). In excessive force closure the test is usually negative and compression may provoke (O'Sullivan et al. 2007).",
-  "accuracy": {"sensitivity": "87%", "specificity": "94%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Mens et al. 2001 (healthy vs posterior pelvic pain since pregnancy; test-retest reliability 0.87 at 1 week)"},
+  "accuracy": {"sensitivity": "87%", "specificity": "94%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Mens et al. 2001 (healthy vs posterior pelvic pain since pregnancy; test-retest reliability 0.87 at 1 week)", "reliability": "test-retest 0.87 at 1 week (Mens et al. 2001)"},
   "notes": "Page rates high clinical value. Scores correlate with pelvic joint mobility (Mens 1999) and with Quebec Back Pain Disability Scale (Mens 2002, usable as severity scale). Mens & Pool-Goudzwaard 2017: transversus abdominis is excessively active during ASLR in long-lasting pregnancy-related PGP, so there is no rationale for TrA-activation exercises. SOURCE NOTE: the page's header section is titled 'Yeoman Test | Sacroiliitis Examination' (copy error).",
   "status": "ok (header title copy error on source)"
  },
@@ -191,7 +191,7 @@
   "structure": "PSIS movement relative to the sacrum during forward bending; counternutation normally starts around 60° flexion.",
   "procedure": "Patient standing; palpate both PSIS and ask the patient to bend forward; judge whether both PSIS move symmetrically.",
   "positive": "The PSIS on one side moves further cranially (earlier) = hypomobile side.",
-  "accuracy": {"sensitivity": "17%", "specificity": "79%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Levangie 1999; inter-rater kappa 0.32 (Riddle et al. 2002)"},
+  "accuracy": {"sensitivity": "17%", "specificity": "79%", "lr_plus": "not reported", "lr_minus": "not reported", "source": "Levangie 1999; inter-rater kappa 0.32 (Riddle et al. 2002)", "reliability": "inter-rater κ 0.32 (Riddle et al. 2002)"},
   "notes": "Weak value; Physiotutors advise abandoning SIJ dysfunction tests in favour of provocation tests such as the Cluster of Laslett (hip module). SOURCE NOTE: the page embeds the same YouTube ID as the Gillet test page (hip module). Related: Shimpi prone SIJ test, Gillet, SIJ nutation/counternutation.",
   "status": "ok (shares video ID with gillet-test in hip module)"
  },

@@ -93,7 +93,7 @@
   "structure": "Lumbar spine; skin marks relative to the PSIS line.",
   "procedure": "Patient upright. Draw a horizontal line between the two PSIS and mark a second point 15 cm above it. The patient bends forward as far as possible with knees extended; re-measure the distance.",
   "positive": "Not a positive/negative test: the increase in distance quantifies flexion.",
-  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a; Rezvani et al. 2012: intra-rater reliability r 0.97 (excellent), correlation with radiographic measurement r 0.67 (moderate)"},
+  "accuracy": {"sensitivity": "not reported", "specificity": "not reported", "lr_plus": "not reported", "lr_minus": "not reported", "source": "n/a; Rezvani et al. 2012: intra-rater reliability r 0.97 (excellent), correlation with radiographic measurement r 0.67 (moderate)", "reliability": "intra-rater r 0.97 (Rezvani et al. 2012)"},
   "notes": "Page rates moderate clinical value. See source-inconsistency note on the Schober test record.",
   "status": "ok"
  },
